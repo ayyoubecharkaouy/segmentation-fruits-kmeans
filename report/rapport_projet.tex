@@ -1,0 +1,262 @@
+\documentclass[10pt,a4paper]{article}
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage[french]{babel}
+\frenchsetup{SmallCapsFigTabCaptions=false}
+\usepackage{lmodern}
+\usepackage[a4paper,left=16mm,right=16mm,top=14mm,bottom=14mm,
+  includeheadfoot,headheight=14pt,headsep=4mm,footskip=8mm]{geometry}
+\usepackage{graphicx,booktabs,amsmath,xcolor,caption,fancyhdr,microtype}
+\usepackage{hyperref}
+
+\definecolor{navy}{HTML}{17324D}
+\definecolor{teal}{HTML}{007F78}
+\definecolor{pale}{HTML}{EFF4F7}
+\hypersetup{colorlinks=true,urlcolor=teal,linkcolor=navy,
+  pdftitle={Segmentation de fruits en supermarche : K-means et espaces couleur},
+  pdfauthor={Ayyoub ECHARKAOUY},pdfsubject={Mini-projet de vision par ordinateur}}
+\graphicspath{{results/figures/}{results/robustness/}}
+\input{report/robustness_results.tex}
+\input{report/additional_results.tex}
+\pagestyle{fancy}
+\fancyhf{}
+\fancyhead[L]{\small\sffamily\color{navy}VISION PAR ORDINATEUR}
+\fancyhead[R]{\small\sffamily Projet 2 -- Rapport de synthèse}
+\fancyfoot[L]{\footnotesize\href{https://github.com/ayyoubecharkaouy/fruit-segmentation-kmeans}{Code et résultats : dépôt GitHub}}
+\fancyfoot[R]{\footnotesize\thepage/\pageref*{LastPage}}
+\renewcommand{\headrulewidth}{0.4pt}
+\renewcommand{\footrulewidth}{0pt}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{3pt}
+\setlength{\tabcolsep}{7pt}
+\renewcommand{\arraystretch}{1.08}
+\linespread{1.03}
+\captionsetup{font=small,labelfont=bf,justification=raggedright,hypcap=false,
+  singlelinecheck=false,skip=3pt}
+\setlength{\abovecaptionskip}{3pt}
+\setlength{\belowcaptionskip}{4pt}
+\makeatletter
+\renewcommand{\section}{\@startsection{section}{1}{0pt}{8pt}{4pt}
+  {\large\sffamily\bfseries\color{navy}}}
+\makeatother
+\newcommand{\resultbox}[1]{\par\smallskip\noindent
+  \colorbox{pale}{\parbox{\dimexpr\linewidth-2\fboxsep\relax}{#1}}\par\smallskip}
+\newcommand{\dec}[1]{\ensuremath{#1}}
+
+\begin{document}
+
+{\sffamily\color{navy}\fontsize{22}{25}\selectfont\bfseries
+Segmentation de fruits\\en supermarché\par}
+\vspace{3pt}
+{\large\sffamily K-means, espaces couleur et stabilité des résultats\par}
+\vspace{4pt}
+{\small Ayyoub \textsc{Echarkaouy} \hfill 8 décembre 2026}
+\vspace{2pt}
+
+\section{Objectif et données}
+Ce projet compare la segmentation de pommes, bananes et poivrons par K-means
+en \textbf{RGB, HSV circulaire et Lab}, pour $K=3$ à $6$. L'étude mesure
+la qualité des masques fruit/fond, l'effet du nombre de groupes et la stabilité
+entre graines, sur des images simples et des scènes de marché.
+
+\begingroup\centering
+\captionof{table}{Inventaire du jeu initial de l'étude K-means.}
+\label{tab:data}
+\begin{tabular}{lrrr}
+\toprule
+\textbf{Source} & \textbf{Images} & \textbf{Mise au point} & \textbf{Évaluation}\\
+\midrule
+Fruits-360, images simples & 30 & 20 & 10\\
+Fruits-360, scènes multiples & 18 & 13 & 5\\
+Kaggle, bananier et piments & 3 & 2 & 1\\
+\midrule
+\textbf{Total} & \textbf{51} & \textbf{35} & \textbf{16}\\
+\bottomrule
+\end{tabular}
+\par\endgroup
+Les scènes ne traversent pas les partitions.
+\textbf{15 masques manuels} LabelMe servent de références : 10 de mise au
+point et 5 d'évaluation. Le fond vaut 0 et les produits 255.
+
+\section{Méthode de segmentation}
+Le prétraitement corrige l'orientation EXIF, convertit les profils ICC vers
+sRGB et limite le grand côté à 512 pixels en conservant les proportions.
+Sans profil, sRGB est supposé. Les pixels sont normalisés dans $[0,1]$.
+
+\begingroup\centering
+\captionof{table}{Représentation des pixels : une ligne par pixel.}
+\label{tab:spaces}
+\begin{tabular}{ll}
+\toprule
+\textbf{Espace} & \textbf{Caractéristiques utilisées}\\
+\midrule
+RGB & $(R,G,B)$\\
+HSV circulaire & $(S\cos(2\pi H),\;S\sin(2\pi H),\;V)$\\
+Lab & $(L^*/100,\;a^*/100,\;b^*/100)$ ; D65, observateur $2^\circ$\\
+\bottomrule
+\end{tabular}
+\par\endgroup
+K-means est ajusté sur \textbf{tous les pixels de chaque image}, avec
+$K\in\{3,4,5,6\}$, initialisation \texttt{k-means++}, 10 initialisations,
+300 itérations au maximum et, dans le protocole initial, graine 42 :
+\textbf{$51\times3\times4=612$ configurations}.
+
+Dans la règle initiale, le groupe majoritaire sur une bande périphérique de 2\,\%
+est considéré comme fond ; les autres forment le masque des produits. Les reconstructions
+utilisent la moyenne RGB des pixels de chaque groupe.
+
+\begingroup\centering
+\includegraphics[width=0.94\linewidth]{img001_comparaison_espaces_k3_seed42.png}
+\captionof{figure}{Pomme sur fond blanc : comparaison des trois représentations,
+pour $K=3$ et la graine 42. Les groupes sont reconstruits en couleurs RGB.}
+\label{fig:spaces}
+\par\endgroup
+\resultbox{\small\textbf{Distinction essentielle.} Un groupe de couleur n'est pas
+une catégorie de fruit : une pomme verte et un poivron vert peuvent partager
+la même couleur. Les scores de masque ne mesurent pas la reconnaissance des catégories.}
+
+\clearpage
+
+\section{Résultats du protocole initial}
+Le choix initial de l'espace et de $K$ repose sur les \textbf{10 références de mise
+au point}. L'IoU et le Dice comparent le masque prédit $P$ au masque manuel $R$ :
+\[
+\operatorname{IoU}=\frac{|P\cap R|}{|P\cup R|},\qquad
+\operatorname{Dice}=\frac{2|P\cap R|}{|P|+|R|}.
+\]
+L'inertie ne se compare qu'au sein d'une même représentation. La silhouette
+est estimée sur au plus 2\,000 pixels ; elle évalue la séparation des groupes,
+sans garantir la qualité du masque.
+
+\begin{minipage}[t]{0.49\linewidth}
+\vspace{0pt}
+\captionof{table}{IoU moyenne sur les 10 références de mise au point.}
+\label{tab:tuning}
+\centering\small
+\begin{tabular}{crrr}
+\toprule
+$K$ & \textbf{RGB} & \textbf{HSV circ.} & \textbf{Lab}\\
+\midrule
+3 & 0,6647 & 0,6159 & \textbf{0,6790}\\
+4 & 0,6341 & 0,6126 & 0,6654\\
+5 & 0,6620 & 0,6086 & 0,6597\\
+6 & 0,6608 & 0,6558 & 0,6629\\
+\bottomrule
+\end{tabular}
+\end{minipage}\hfill
+\begin{minipage}[t]{0.47\linewidth}
+\vspace{0pt}
+\captionof{table}{Évaluation finale : Lab, $K=3$, graine 42.}
+\label{tab:final}
+\centering\small
+\begin{tabular}{lrr}
+\toprule
+\textbf{Image} & \textbf{IoU} & \textbf{Dice}\\
+\midrule
+img007 & 0,9700 & 0,9848\\
+img009 & 0,9711 & 0,9853\\
+img020 & 0,9162 & 0,9563\\
+img027 & 0,9806 & 0,9902\\
+img041 & 0,9045 & 0,9499\\
+\midrule
+\textbf{Moyenne} & \textbf{0,9485} & \textbf{0,9733}\\
+\bottomrule
+\end{tabular}
+\end{minipage}
+
+\vspace{5pt}
+La meilleure IoU de mise au point correspond à \textbf{Lab, $K=3$}.
+Cette configuration et la règle du fond ont été fixées avant de mesurer
+les cinq références finales. L'écart-type final vaut 0,0353 pour l'IoU
+et 0,0187 pour le Dice.
+
+\begingroup\centering
+\includegraphics[width=0.97\linewidth]{img055_Lab_comparaison_k3_a_k6_seed42.png}
+\captionof{figure}{Effet de $K$ sur un piment en Lab. Ajouter des groupes
+détaille surtout les nuances du fond ; $K$ ne représente pas le nombre de fruits.}
+\label{fig:k}
+\par\endgroup
+
+\begingroup\centering
+\includegraphics[width=0.82\linewidth]{img032_Lab_k3_comparaison_masques.png}
+\captionof{figure}{Échec sur une scène de végétation : le groupe majoritaire
+au contour ne suffit pas à séparer les pommes du feuillage.}
+\label{fig:failure}
+\par\endgroup
+
+\resultbox{\small\textbf{Portée des scores.} Les cinq références finales
+comprennent quatre fonds blancs et une scène sur fond sombre, sans piment
+ni végétation. Ces résultats ne démontrent pas une robustesse en scène complexe.}
+
+\clearpage
+
+\section{Stabilité et amélioration du fond}
+\textbf{Cinq graines (0, 1, 7, 21, 42)} donnent 600 partitions et 1\,800 masques
+sur les 10 images de mise au point, avec les mêmes paramètres K-means.
+La référence commune de \texttt{img051} conserve les 32 polygones de pommes
+et ajoute 12 polygones de bananes visibles. Les résultats initiaux sont archivés.
+
+La variante multigroupe retient les groupes occupant chacun au moins
+10\,\% de la bande et de chromaticité Lab moyenne $C^*\leq12$.
+Il faut au moins deux candidats, incluant le groupe majoritaire, et conserver
+au moins un autre groupe. Seules leurs composantes reliées au bord réel, avec
+huit voisins, deviennent fond. Sinon, la règle initiale s'applique.
+Ces seuils heuristiques sont communs aux trois espaces.
+
+\begingroup\centering
+\captionof{table}{\StudySpace{}, $K=\StudyK$ : moyenne des graines par image, puis des \StudyNImages{} images.
+L'écart-type est calculé entre graines par image, puis moyenné.}
+\label{tab:rules}
+\small
+\begin{tabular}{lrrr}
+\toprule
+\textbf{Règle de fond} & \textbf{IoU} & \textbf{Dice} & \textbf{Écart-type IoU}\\
+\midrule
+\StudyMethodRows
+\bottomrule
+\end{tabular}
+\par\endgroup
+La meilleure moyenne retient \textbf{\StudySpace{}, $K=\StudyK$ et les fonds neutres connectés}.
+Lab, $K=3$, reste proche (IoU 0,8189) ; cet écart ne démontre pas une supériorité
+générale de $K=4$. La graine d'utilisation est fixée à 42.
+
+\begingroup\centering
+\includegraphics[width=0.83\linewidth]{stability.png}
+\captionof{figure}{Stabilité : ARI des quatre autres graines par rapport à 42,
+et variation IoU avec la règle des fonds neutres. Un ARI élevé indique des
+groupes reproductibles, sans garantir la justesse du masque.}
+\label{fig:stability}
+\par\endgroup
+
+\begingroup\centering
+\includegraphics[width=0.86\linewidth]{img055_background_comparison.png}
+\captionof{figure}{Même partition Lab, $K=3$, graine 42 : la règle multigroupe
+retire plusieurs nuances du fond gris et améliore le masque du piment.}
+\label{fig:background}
+\par\endgroup
+
+\section{Conclusion et limites}
+Le choix des groupes de fond est décisif : à \StudySpace{}, $K=\StudyK$,
+l'IoU de mise au point passe de \StudyBaselineIoU{} à \StudyIoU{} sur les mêmes
+références. La végétation reste un échec. Les cinq anciennes références donnent
+\StudyRetrospectiveIoU{} d'IoU et \StudyRetrospectiveDice{} de Dice, en réévaluation
+rétrospective sur cinq graines. Elles ne constituent pas un nouveau test indépendant.
+
+\resultbox{\small\textbf{Complément : \AdditionalImages{} nouvelles photos, \AdditionalConfigurations{} configurations.}
+Sur \AdditionalAcceptedRefs{} références approximatives acceptées, les meilleures IoU par image
+sont \AdditionalAppleIoU{} (\texttt{ext003}) et \AdditionalBananaIoU{} (\texttt{ext010}).
+Ce bilan est exploratoire ; l'indépendance des scènes reste à confirmer.}
+
+\vspace{2pt}
+{\footnotesize\textbf{Sources.}
+Résultats : \texttt{results/tables/} et \texttt{results/robustness/}.
+Données : \href{https://github.com/fruits-360/fruits-360-100x100}{Fruits-360 simple},
+\href{https://github.com/fruits-360/fruits-360-multi}{Fruits-360 multi} et
+\href{https://www.kaggle.com/datasets/mdwaqarazam/agricultural-crops-image-classification}{Kaggle Agricultural crops},
+\href{https://www.kaggle.com/datasets/shuvokumarbasak4004/chili-plant-disease-detection}{Kaggle Chili Plant}.
+Méthodes : \href{https://scikit-learn.org/stable/modules/generated/sklearn.cluster.KMeans.html}{scikit-learn, KMeans}
+et \href{https://scikit-learn.org/stable/modules/generated/sklearn.metrics.adjusted_rand_score.html}{ARI},
+\href{https://scikit-image.org/docs/stable/api/skimage.color.html}{conversions couleur},
+\href{https://docs.scipy.org/doc/scipy/reference/generated/scipy.ndimage.binary_propagation.html}{propagation binaire, SciPy}.}
+\label{LastPage}
+\end{document}

@@ -2,13 +2,43 @@
 
 ## État actuel
 
-**51 images sont inventoriées : 35 de mise au point et 16 d'évaluation.** Le jeu comprend les 48 images Fruits-360 obtenues après rééquilibrage et 3 ajouts Kaggle. Les effectifs actifs sont enregistrés dans `preparation_status.json` et les images correspondantes dans `metadata.csv`. La [fiche d'organisation](ORGANISATION.md) décrit les noms corrigés et les ajouts.
+**Le jeu initial contient 51 images : 35 de mise au point et 16 d'évaluation.** Il comprend les 48 images Fruits-360 obtenues après rééquilibrage et 3 ajouts Kaggle. Les effectifs initiaux sont enregistrés dans `preparation_status.json` et les images correspondantes dans `metadata.csv`. La [fiche d'organisation](ORGANISATION.md) décrit les noms corrigés et les ajouts.
+
+**Un complément de 24 photos est conservé séparément**, dans `evaluation_external/`, soit 75 photos pour l'étude K-means et son extension exploratoire. Les deux photos de démonstration de `data/test/` appartiennent au diagnostic de reconnaissance distinct. Les 24 nouvelles photos ont été comparées dans les trois espaces pour K de 3 à 6 : les 288 configurations et les figures sont regroupées dans `results/additional_comparison/`. Les propositions de masques non acceptées ne sont pas utilisées pour les scores IoU/Dice.
 
 Une première inspection du jeu initial montre 30 images individuelles sur fond blanc, une photo d'étal de pommes (`img031`), neuf photos de pommiers (`img032` à `img040`) et cinq photos de bananes sur fond sombre (`img041` à `img045`). Pour corriger cette surreprésentation des pommes, une [mise à jour vers 48 images](REBALANCEMENT.md) est disponible : 5 photos par produit et 3 scènes mixtes, en plus des 30 images individuelles. Elle s'applique avec `python scripts/rebalance_data.py`, depuis la racine du projet. `rebalance_status.json` indique si elle a effectivement réussi.
 
 L'inspection d'une planche ne remplace pas la revue détaillée des originaux ni les annotations de pixels ; `review_status` reste à vérifier.
 
 ## Télécharger les données
+
+### Complément séparé pour une future évaluation
+
+```bash
+python scripts/prepare_additional_data.py
+```
+
+Cette commande vise **24 nouvelles photos Fruits-360 Multi**, au plus huit par produit cible, dans `data/evaluation_external/images/`. Les catégories sont d'abord déduites des noms sources et doivent être vérifiées visuellement. La commande fige la révision du dépôt, contrôle les empreintes Git, exclut les fichiers déjà sélectionnés ainsi que les doublons exacts et les copies aux pixels préparés identiques, puis crée `candidates.csv` et `apercu_nouvelles_images.jpg`. Une relance reprend les téléchargements vérifiés. Les anciennes images, les annotations et les tableaux restent inchangés.
+
+`download_status.json` indique l'effectif réellement disponible et les erreurs ; un échec réseau ne signifie pas que les images sont présentes. Si une catégorie manque de nouvelles photos admissibles, le lot est signalé comme partiel plutôt que complété avec davantage de pommes.
+
+Après les tentatives réseau d'un fichier, un échec individuel est enregistré dans `failed_files` et le script poursuit avec les autres candidats. Après trois fichiers consécutifs en échec, il s'arrête pour éviter de multiplier les attentes sur une connexion indisponible. La même commande reprend les images manquantes sans retélécharger celles déjà enregistrées. Un lot incomplet à cause du réseau est distingué d'un manque d'images dans la source.
+
+Ces candidates ne sont pas automatiquement inscrites dans le manifeste d'évaluation. Il reste à examiner les scènes et les quasi-doublons, confirmer les produits visibles, puis créer les masques. `independence_confirmed` reste à `non` jusque-là. L'origine commune Fruits-360 ne garantit pas que les prises de vue soient indépendantes des anciennes. Le lot vise des photographies de produits ; les fonds et éclairages réels sont à renseigner après inspection. La licence et l'attribution Fruits-360 accompagnent le lot.
+
+Dans `candidates.csv`, `fruit_types` indique le produit cible utilisé pour constituer le lot, et non une liste exhaustive du contenu. L'aperçu affiche donc « Cible : banane », par exemple, même si la photo comporte aussi une orange. Pour le masque de référence, annoter les parties visibles de toutes les pommes, bananes et poivrons/piments présents. Les autres produits restent hors du masque cible. Cette convention ne fournit pas à K-means les catégories : le regroupement utilise uniquement les caractéristiques couleur.
+
+### Propositions d'annotations et vérification
+
+Les annotations `ext001.json` et `ext002.json` sont conservées. Pour `ext003` à `ext024`, des propositions de contours ont été tracées par inspection visuelle des images orientées. Les coordonnées sont enregistrées dans `data/evaluation_external/manual_outline_proposals.json`. Certaines formes arrondies sont approximées par des ellipses polygonalisées : ces limites doivent être affinées avant leur utilisation comme références. Aucun modèle K-means ou de reconnaissance n'a produit ces contours.
+
+`python scripts/render_annotation_drafts.py` exporte les tracés absents vers `data/evaluation_external/annotations/`, sans écraser les JSON déjà présents. Il vérifie les dimensions après orientation EXIF et produit les masques ainsi que les superpositions dans `data/evaluation_external/reviews/`. Six planches `apercu_annotations_01.jpg` à `apercu_annotations_06.jpg` permettent d'examiner les 24 photos. Les contours orange sont approximatifs ; les contours cyan sont également des propositions à contrôler. Les polygones décrivent des régions de pixels : leurs numéros ne constituent pas des comptages d'objets.
+
+Le statut de revue est enregistré séparément dans `annotation_reviews.json`. Les nouvelles propositions restent `draft_pending_user_review` et ne sont pas ajoutées au manifeste d'évaluation. Les cas sous plastique, les petits fruits flous, les occlusions et les espaces entre produits nécessitent un contrôle particulier. Les autres produits visibles sont exclus selon l'identification visuelle et les indications de source, à confirmer dans les cas ambigus. Aucun nouveau score IoU/Dice n'est publié à partir de ces propositions.
+
+Après acceptation visuelle explicite d'une proposition, `python scripts/evaluate_web_export.py ext003` permet une comparaison exploratoire de ses douze configurations. La commande lit `results/labels/ext003_segmentations.zip` et le CSV exportés par Streamlit, contrôle leur correspondance avec la photo préparée et vérifie l'empreinte de la référence acceptée. Le masque manuel est réduit par plus proche voisin. La même règle initiale de fond majoritaire au contour de 2 % s'applique aux douze cartes ; aucune sélection de groupes n'utilise le masque manuel. Les fichiers `results/tables/ext003_overlap_scores.csv` et `results/figures/ext003_comparaison_masques.png` présentent ces diagnostics. Les contours approximatifs limitent la précision des scores ; ces comparaisons n'entrent pas dans l'évaluation indépendante et ne changent pas la configuration figée.
+
+### Jeu initial
 
 Depuis la racine du projet :
 

@@ -12,7 +12,9 @@ Le projet doit répondre à trois questions :
 2. Comment le choix de K influence-t-il la segmentation ?
 3. Quelles sont les limites de la couleur lorsque plusieurs fruits ont une apparence proche ?
 
-**Périmètre étendu :** une reconnaissance supervisée de pommes, bananes et poivrons est implémentée en complément de l'étude K-means. Elle utilise un inventaire et des photos de diagnostic distincts, décrits dans [data/recognition/README.md](data/recognition/README.md). Les piments sont inclus dans la catégorie poivron. Aucun modèle préentraîné ni nouvel outil externe n'est nécessaire.
+**Extension facultative :** une reconnaissance supervisée de pommes, bananes et poivrons est conservée séparément de l'étude demandée. Son inventaire et ses limites sont décrits dans [data/recognition/README.md](data/recognition/README.md). Les piments y sont inclus dans la catégorie poivron. L'interface présente la comparaison K-means, suivie d'une image facultative avec contours et catégories prédits par le classifieur local. Ces prédictions restent expérimentales et ne remplacent pas l'évaluation de segmentation.
+
+**Évaluation de généralisation :** le [protocole par scènes](data/recognition_benchmark/README.md) réentraîne de nouveaux poids sur une partition distincte, choisit les paramètres sur la validation, puis fige le modèle avant le test. Il mesure les détections correctes, les oublis et les faux positifs, y compris sur des compositions sans cible. Les annotations d'objets non exhaustives restent à vérifier. Cette expérience ne démontre pas encore une reconnaissance fiable sur toute scène naturelle.
 
 > K-means produit des groupes de pixels de couleurs proches. Un numéro de cluster n'est pas une classe de fruit. Reconnaître automatiquement « pomme », « banane » ou « poivron » nécessite une étape supplémentaire d'association ou de classification. Une pomme verte et un poivron vert peuvent appartenir au même groupe de couleur.
 
@@ -53,25 +55,30 @@ Rédiger le rapport et préparer la démonstration
 | --- | --- |
 | Python | Implémentation du pipeline |
 | NumPy | Manipulation des pixels et des tableaux |
-| scikit-image | Lecture, redimensionnement et conversions couleur |
+| Pillow | Lecture, profils ICC, orientation et redimensionnement |
+| scikit-image | Conversions couleur et analyse des images |
 | scikit-learn | K-means et mesures de qualité des clusters |
 | Matplotlib | Comparaisons visuelles et graphiques |
 | pandas | Tableaux et export CSV |
-| Jupyter | Exploration et présentation des expériences |
+| Streamlit | Démonstration interactive des comparaisons |
 
 Utiliser un environnement virtuel et enregistrer les versions des dépendances réellement installées. OpenCV reste facultatif ; s'il est utilisé, convertir explicitement ses images BGR en RGB.
 
-### Arborescence cible
+### Organisation des livrables
 
 ```text
 mini-projet/
 ├── PIPELINE_PROJET.md
 ├── README.md
 ├── requirements.txt
+├── requirements-web.txt
+├── streamlit_app.py
+├── RAPPORT_PROJET.md
 ├── data/
 │   ├── raw/                 # Images originales, conservées intactes
 │   ├── processed/           # Images préparées
 │   ├── masks/               # Annotations de référence
+│   ├── evaluation_external/ # 24 nouvelles photos et propositions d'annotations
 │   └── metadata.csv         # Source, conditions, catégorie, partition
 ├── src/
 │   ├── preprocessing.py
@@ -79,18 +86,23 @@ mini-projet/
 │   ├── segmentation.py
 │   ├── evaluation.py
 │   ├── visualization.py
-│   └── run_experiments.py
+│   ├── segmentation_metrics.py
+│   └── web_inference.py
+├── scripts/
+│   ├── compare_additional_images.py
+│   └── summarize_additional_comparison.py
 ├── results/
 │   ├── figures/
 │   ├── labels/              # Cartes de clusters
-│   ├── metrics.csv
-│   └── config.json
+│   ├── tables/              # Mesures des expériences initiales
+│   ├── robustness/          # Stabilité et règles de fond
+│   └── additional_comparison/ # Synthèse des 24 nouvelles photos
 └── report/
-    ├── rapport.md
-    └── presentation.pdf
+    ├── rapport_projet.tex
+    └── rapport_projet.pdf   # Synthèse en trois pages
 ```
 
-Cette arborescence est une cible de travail ; ce document ne suppose pas que ces fichiers existent déjà.
+Les cartes et archives volumineuses de `results/labels/` sont régénérables et exclues de Git. Le README décrit les commandes de reproduction.
 
 ## 4. Étape 1 — Constituer le jeu d'images
 
@@ -272,6 +284,8 @@ Pour calculer une IoU ou un Dice, il faut transformer la carte de clusters en ma
 
 Si une règle plus élaborée utilise des seuils de couleur, les calculer à partir des pixels RGB d'origine des clusters, avec les mêmes conventions pour tous les espaces. Un éventuel nettoyage morphologique doit être évalué séparément, avec conservation des scores avant nettoyage.
 
+**Étude complémentaire réalisée :** `src/robustness_study.py` compare cette règle avec un seul groupe connecté au bord, puis avec plusieurs groupes neutres connectés au bord. Les candidats neutres occupent chacun au moins 10 % de la bande et ont une chromaticité Lab moyenne C* ≤ 12. Le groupe majoritaire doit être inclus ; il faut au moins deux candidats et conserver au moins un autre groupe. Sinon, la règle initiale s'applique. La même méthode est comparée pour RGB, HSV circulaire et Lab. Ces seuils sont heuristiques. Les références originales sont conservées ; la copie complète de `img051` et son approbation sont dans `data/segmentation_annotations/`.
+
 Une union de clusters choisie manuellement reste possible pour une démonstration, mais doit être signalée comme **sélection manuelle**. Si les masques de référence servent à choisir la meilleure union de clusters, le score obtenu est une **borne optimiste**, pas une mesure de segmentation automatique.
 
 **Sortie attendue :** planches comparatives lisibles et règle explicite d'interprétation des clusters.
@@ -307,6 +321,8 @@ En cas d'ajustement sur un sous-échantillon, `inertia_` concerne ce sous-échan
 La MSE utilise toujours la reconstruction par moyenne RGB décrite à l'étape 5 et le RGB dans `[0, 1]`. Elle apporte un critère commun sans annotation, mais favorise naturellement l'objectif RGB : l'utiliser comme diagnostic de quantification, pas comme arbitre unique de la segmentation.
 
 Pour l'ARI, comparer des partitions clairement définies. L'ARI entre un masque binaire et K clusters peut être calculé, mais pénalise aussi la fragmentation d'un même fruit en plusieurs couleurs. Pour mesurer la stabilité entre graines, l'ARI entre deux cartes de clusters à K fixé évite tout appariement des numéros. Voir la [documentation de l'ARI](https://scikit-learn.org/stable/modules/generated/sklearn.metrics.adjusted_rand_score.html).
+
+**Exécution disponible :** cinq graines (0, 1, 7, 21, 42) sur les dix références de mise au point, soit 600 partitions et 1 800 masques pour trois règles. L'ARI compare les quatre autres graines à 42 ; les scores de masque sont d'abord moyennés par image. `results/robustness/frozen_protocol.json` fixe les choix avant la réévaluation des cinq anciennes références. Ces images déjà observées fournissent un diagnostic rétrospectif. Le futur test indépendant est préparé dans `data/evaluation_external/` et attend de nouvelles photos annotées.
 
 > Ne pas choisir le meilleur espace uniquement grâce à son inertie ou à sa silhouette. Ces scores décrivent la géométrie propre à chaque représentation. La qualité visuelle et les mesures sur des références communes sont nécessaires pour juger la segmentation.
 
@@ -403,22 +419,24 @@ Une présentation dans un notebook suffit ; une interface web n'est pas nécessa
 
 ## 14. Checklist de fin
 
-- [ ] Les trois représentations RGB, HSV circulaire et Lab sont implémentées et documentées.
-- [ ] Les valeurs de K de 3 à 6 sont toutes comparées.
-- [ ] Les mêmes images et paramètres communs sont utilisés pour chaque espace.
-- [ ] Les conversions couleur et les plages numériques sont vérifiées.
-- [ ] La représentation HSV circulaire et la pondération Lab sont décrites ; les variantes complémentaires restent séparées.
-- [ ] Les graines, versions des dépendances et paramètres sont enregistrés.
-- [ ] Les cartes de clusters et les visualisations sont exportées.
-- [ ] Le tableau d'évaluation contient les résultats par image et leur synthèse.
-- [ ] Les inerties sont rapportées par pixel et les métriques invalides sont signalées.
-- [ ] Les IoU/Dice indiquent clairement comment les clusters deviennent un masque.
-- [ ] Les sélections manuelles ou optimistes sont identifiées.
-- [ ] Les conclusions distinguent segmentation par couleur et reconnaissance du type de fruit.
-- [ ] Le rapport explique les différences observées, les limites et les cas d'échec.
-- [ ] Le README donne la procédure permettant de reproduire les expériences.
+- [x] Les trois représentations RGB, HSV circulaire et Lab sont implémentées et documentées.
+- [x] Les valeurs de K de 3 à 6 sont toutes comparées.
+- [x] Les mêmes images et paramètres communs sont utilisés pour chaque espace.
+- [x] Les conversions couleur et les plages numériques sont vérifiées.
+- [x] La représentation HSV circulaire et la pondération Lab sont décrites ; les variantes complémentaires restent séparées.
+- [x] Les graines, versions des dépendances et paramètres sont enregistrés.
+- [x] Les cartes de clusters et les visualisations sont exportées.
+- [x] Le tableau d'évaluation contient les résultats par image et leur synthèse.
+- [x] Les inerties sont rapportées par pixel et les métriques invalides sont signalées.
+- [x] Les IoU/Dice indiquent clairement comment les clusters deviennent un masque.
+- [x] Les sélections manuelles ou optimistes sont identifiées.
+- [x] Les conclusions distinguent segmentation par couleur et reconnaissance du type de fruit.
+- [x] Le rapport explique les différences observées, les limites et les cas d'échec.
+- [x] Le README donne la procédure permettant de reproduire les expériences.
 
-**Première action concrète :** collecter un petit lot de 6 à 10 images variées et faire fonctionner la chaîne complète sur une image, avant de lancer l'ensemble des expériences.
+**État du sujet demandé : terminé.** Les trois livrables figurent dans le rapport, les tableaux et les figures. La démonstration Streamlit permet de comparer les trois espaces et K de 3 à 6. Les 51 images initiales donnent 612 configurations ; les 24 nouvelles photos donnent 288 configurations exploratoires. L'étude de stabilité est conservée séparément.
+
+**Complément restant, hors critères de fin du sujet :** l'acceptation des autres propositions de masques et une éventuelle évaluation sur des scènes dont l'indépendance est confirmée. Les nouveaux scores IoU/Dice sont limités aux références acceptées dans le journal de revue. Ce travail complémentaire n'est pas présenté comme une validation indépendante achevée.
 
 ## 15. Références et lectures utiles
 

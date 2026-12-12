@@ -1,6 +1,6 @@
 # Rapport — Segmentation et reconnaissance de fruits
 
-Étude K-means et extension de reconnaissance supervisée — résultats disponibles au 19 novembre 2026.
+Étude K-means et extension de reconnaissance supervisée — résultats disponibles au 8 décembre 2026.
 
 ## 1. Objectif et périmètre
 
@@ -8,7 +8,7 @@ Dans le contexte d'une caisse automatique, reconnaître des produits sans code-b
 
 Trois représentations sont comparées avec K-means : **RGB, HSV circulaire et Lab**, pour **K = 3, 4, 5 et 6**. Les questions étudiées sont l'effet de l'espace couleur, l'effet du nombre de groupes et les limites liées au fond et à l'éclairage.
 
-La partie K-means produit des groupes de pixels et un masque binaire « produit / fond ». Les numéros de groupes sont arbitraires et peuvent changer d'une expérience à l'autre. **Une extension supervisée attribue ensuite les catégories pomme, banane et poivron aux régions localisées** ; son protocole et ses limites sont décrits en section 9.
+La partie K-means produit des groupes de pixels et un masque binaire « produit / fond ». Les numéros de groupes sont arbitraires et peuvent changer d'une expérience à l'autre. L'étude initiale est présentée dans les sections 2 à 6 ; la section 7 ajoute les répétitions entre graines et une règle de fond révisée. **Une extension supervisée attribue les catégories pomme, banane et poivron aux régions localisées** ; son protocole et ses limites sont décrits dans les annexes A et B.
 
 ## 2. Données, partitions et annotations
 
@@ -236,9 +236,93 @@ Ces scores sont élevés, mais concernent **seulement cinq images : quatre sur f
 
 Cette différence ne démontre pas une amélioration entre apprentissage et test : K-means est ajusté indépendamment par image, et les compositions des deux ensembles de références diffèrent. Le test final ne compare pas les IoU de toutes les représentations sur ces cinq images ; il mesure la configuration retenue. Ses résultats sont **exploratoires** et ne valident pas une caisse automatique en situation réelle.
 
-## 7. Reproduction et fichiers produits
+<!-- ROBUSTNESS_RESULTS_START -->
+## 7. Stabilité et sélection du fond
 
-### 7.1. Environnement
+L’étude complémentaire compare **600 partitions** (10 images de mise au point × 3 espaces × 4 valeurs de K × 5 graines) et **1800 masques** issus de trois règles. Les graines sont `[0, 1, 7, 21, 42]` ; les autres paramètres K-means restent identiques.
+
+Les annotations initiales et leurs résultats sont conservés. Pour cette nouvelle étude, `img051` utilise une référence complémentaire comprenant les parties visibles des pommes et des bananes : 32 anciens polygones et 12 ajouts. Son approbation et son empreinte sont enregistrées dans [review.json](data/segmentation_annotations/review.json). Les nouveaux scores ne sont donc pas directement comparables aux anciennes moyennes : la comparaison ci-dessous emploie les mêmes références complètes pour toutes les règles.
+
+### 7.1. Règles comparées
+
+- **Un groupe majoritaire :** règle initiale, bande périphérique de 2 %.
+- **Un groupe connecté :** seuls les pixels de ce groupe reliés au bord réel de l’image sont retirés, avec une connexité à huit voisins.
+- **Plusieurs fonds neutres connectés :** les groupes candidats occupent chacun au moins 10 % de la bande et ont une chromaticité Lab moyenne C* ≤ 12. Le groupe majoritaire doit en faire partie ; il faut au moins deux candidats et conserver au moins un autre groupe. Seules leurs composantes reliées au bord réel sont retirées. Sinon, la règle initiale est appliquée. Les seuils sont des choix heuristiques fixes pour cette étude, pas des garanties de séparation du fond.
+
+La configuration retenue est **Lab, K = 4**, avec la règle « plusieurs fonds neutres connectés ». Les valeurs suivantes concernent les **mêmes 10 images et 5 graines**, à espace et K fixés. On moyenne d’abord les graines par image, puis les images.
+
+| Règle | IoU moyenne | Dice moyen | Écart-type IoU entre graines, moyen par image |
+| --- | ---: | ---: | ---: |
+| Un groupe majoritaire | 0,6714 | 0,7032 | 0,000107 |
+| Un groupe, connecté au bord | 0,6706 | 0,7034 | 0,000101 |
+| Plusieurs fonds neutres connectés | 0,8200 | 0,8587 | 0,001027 |
+
+### 7.2. Stabilité des groupes et cas difficiles
+
+L’ARI compare chaque partition à celle de la graine 42, sans dépendre des numéros des groupes. La comparaison de la graine 42 avec elle-même est exclue : **40 comparaisons par couple espace/K**. Pour la configuration retenue, l’ARI moyen est **0,9866** et le minimum est **0,9159**. Un ARI élevé indique des groupes reproductibles, mais ne garantit pas un bon masque. Les graines ne sont pas des images indépendantes ; leur variation ne fournit pas un intervalle de généralisation.
+
+![Stabilité des groupes et des masques](results/robustness/stability.png)
+
+Les deux piments illustrent l’intérêt de retirer plusieurs nuances d’un fond gris. Cette correction n’élimine pas les échecs dans la végétation : le feuillage et les fruits peuvent partager des couleurs et toucher les limites de l’image.
+
+![Comparaison sur fond gris à groupes identiques](results/robustness/img055_background_comparison.png)
+
+Bilan par fond pour **Lab, K = 4**, moyenné par image et comparé sur les mêmes références :
+
+| Fond | Images | IoU, un groupe | IoU, fonds neutres connectés |
+| --- | ---: | ---: | ---: |
+| blanc_pretraite | 5 | 0,9615 | 0,9615 |
+| etal | 2 | 0,8877 | 0,8877 |
+| uni_clair | 2 | 0,0590 | 0,8017 |
+| vegetation | 1 | 0,0133 | 0,0133 |
+
+### 7.3. Réévaluation et futur test indépendant
+
+Le choix espace/K/règle est enregistré dans [frozen_protocol.json](results/robustness/frozen_protocol.json) avant la lecture des références d’évaluation. La graine d’utilisation reste fixée à 42, sans rechercher celle donnant le meilleur score.
+
+La réévaluation des **5 anciennes références** donne une IoU moyenne de **0,9466** et un Dice moyen de **0,9723**, après moyenne des graines par image. Ces images ont déjà été observées dans le projet : ce bilan est rétrospectif et conserve les limites de composition du petit ensemble initial.
+
+**Aucune nouvelle photo indépendante n’est disponible actuellement.** Le manifeste `data/evaluation_external/manifest.csv` est vide. `evaluate_external_segmentation.py` vérifie la configuration figée, les déclarations d’indépendance et les doublons exacts, puis évalue les futures images annotées. Il ne publie aucun score si ce jeu est vide. Ces vérifications ne certifient pas l’absence de vues voisines : le choix de scènes nouvelles reste à assurer lors de la collecte.
+
+Les tableaux détaillés et les versions sont conservés dans [results/robustness](results/robustness). Méthodes : [ARI, scikit-learn](https://scikit-learn.org/stable/modules/generated/sklearn.metrics.adjusted_rand_score.html) et [propagation binaire, SciPy](https://docs.scipy.org/doc/scipy/reference/generated/scipy.ndimage.binary_propagation.html).
+<!-- ROBUSTNESS_RESULTS_END -->
+
+<!-- ADDITIONAL_COMPARISON_START -->
+### 7.4. Complément : comparaison exploratoire de 24 nouvelles photos
+
+Le complément contient **24 photos Fruits-360 Multi**, organisées en huit cibles « pomme », huit « banane » et huit « poivron ». Ces libellés de sélection ne décrivent pas nécessairement tous les produits présents. Les 51 anciennes images, les références et les scores initiaux sont conservés.
+
+Les trois représentations et K = 3 à 6 donnent **288 configurations** à graine 42. Le prétraitement et les paramètres restent ceux de la comparaison initiale. Les photos JPEG reconnues comme MPO sont lues sur leur vue principale, après orientation EXIF. Les exports existants sont réutilisés seulement après contrôle des pixels préparés, des paramètres, des cartes de groupes et de la MSE.
+
+**Mesures internes :** chaque photo compte une fois dans la moyenne. La MSE RGB compare la fidélité des reconstructions dans un espace commun. L’inertie ne se compare qu’au sein d’une même représentation ; la silhouette dépend aussi de la représentation et de sa pondération. Elle utilise au plus 2 000 pixels par image.
+
+| K | MSE RGB, espace RGB | MSE RGB, HSV circulaire | MSE RGB, Lab |
+| --- | ---: | ---: | ---: |
+| 3 | 0,0120 | 0,0214 | 0,0174 |
+| 4 | 0,0086 | 0,0155 | 0,0125 |
+| 5 | 0,0069 | 0,0120 | 0,0099 |
+| 6 | 0,0057 | 0,0107 | 0,0083 |
+
+![Comparaison moyenne des 24 nouvelles photos](results/additional_comparison/internal_comparison.png)
+
+`ext002`**Évaluation des masques :** seules les annotations dont l’acceptation est enregistrée dans le journal de revue sont utilisées, soit **3 images** : , `ext003`**Évaluation des masques :** seules les annotations dont l’acceptation est enregistrée dans le journal de revue sont utilisées, soit **3 images** : , `ext010`. La règle est identique pour les douze configurations : groupe majoritaire sur la bande périphérique de 2 % considéré comme fond. Le masque manuel sert uniquement à mesurer l’IoU et le Dice, jamais à sélectionner les groupes retirés.
+
+| Image | Configuration donnant la plus grande IoU sur cette image | IoU | Dice |
+| --- | --- | ---: | ---: |
+| ext002 | Lab, K = 3 | 0,1049 | 0,1899 |
+| ext003 | Lab, K = 3 | 0,8689 | 0,9298 |
+| ext010 | HSV circulaire, K = 3 | 0,2346 | 0,3801 |
+
+Ces maxima sont descriptifs, calculés après comparaison sur chaque image ; ils ne sont pas les scores d’un modèle sélectionné puis testé indépendamment. Sur `ext003`, Lab, K = 3 sépare relativement bien les pommes de la caisse. Sur `ext010`, même la meilleure configuration conserve de nombreux pixels des coings et du plateau : la règle du fond et la proximité des couleurs expliquent cet échec. Augmenter K n’assure donc pas un meilleur masque, même si la reconstruction devient plus fidèle.
+
+**Limites :** 21 annotations restent hors des scores car leur acceptation n’est pas enregistrée. Les références utilisées sont approximatives et le petit sous-ensemble ne représente pas les 24 photos. L’indépendance des scènes n’est pas certifiée ; ce complément constitue une comparaison exploratoire et ne remplace pas le protocole figé. Le manifeste du test indépendant reste inchangé.
+
+Reproduction : `python scripts/compare_additional_images.py`, puis `python scripts/summarize_additional_comparison.py`. Les tableaux et figures par image sont dans [results/additional_comparison](results/additional_comparison).
+<!-- ADDITIONAL_COMPARISON_END -->
+
+## 8. Reproduction et fichiers produits
+
+### 8.1. Environnement
 
 Les versions relevées dans l'environnement du projet lors de la rédaction sont :
 
@@ -256,7 +340,7 @@ Les versions relevées dans l'environnement du projet lors de la rédaction sont
 
 Les dépendances d'exécution sont `Pillow`, `numpy`, `pandas`, `scikit-image`, `scikit-learn`, `matplotlib`, `scipy` et `joblib`. Les modules `PIL` et `skimage` correspondent respectivement aux distributions `Pillow` et `scikit-image`. LabelMe est utilisé pour l'annotation manuelle ; les fichiers JSON enregistrent les polygones nécessaires à la reconstruction des masques.
 
-### 7.2. Exécutions
+### 8.2. Exécutions
 
 La reproduction du traitement repose sur les commandes suivantes, exécutées depuis la racine du projet dans un environnement disposant des dépendances, des images originales et des métadonnées :
 
@@ -267,6 +351,18 @@ python src/segmentation.py
 python src/evaluation.py
 python src/visualization.py
 ```
+
+L'étude complémentaire utilise les annotations approuvées et conserve les résultats initiaux :
+
+```bash
+python src/robustness_study.py
+python src/robustness_visualization.py
+python scripts/update_robustness_report.py
+python src/evaluate_external_segmentation.py
+make -C report
+```
+
+Les partitions compatibles sont mises en cache dans `results/labels/robustness/`. Après un clonage sans cartes de groupes, l'étude complémentaire peut recalculer ses partitions directement. Pour segmenter une nouvelle photo avec la configuration figée : `python src/segment_image.py chemin/photo.jpg`. Les résultats se trouvent dans `results/segmentation_predictions/` ; aucune catégorie de fruit n'est prédite par cette commande.
 
 Le script `evaluation.py` recalcule les scores et les résumés à partir des cartes de groupes enregistrées. Le script `visualization.py` régénère les six figures de comparaison et de diagnostic, sans réajuster K-means. Les fonctions `create_color_space_comparison()`, `create_k_comparison()` et `create_mask_comparison()` produisent respectivement les comparaisons entre espaces, l'effet de K et les comparaisons entre masques de référence et masques prédits.
 
@@ -283,21 +379,21 @@ Le script `evaluation.py` recalcule les scores et les résumés à partir des ca
 | [final_overlap_summary.csv](results/tables/final_overlap_summary.csv) | Moyennes, écarts-types et effectifs finaux |
 | [results/figures](results/figures) | Les six figures de synthèse et de diagnostic |
 
-## 8. Conclusion et limites de l'étude K-means
+## 9. Conclusion et limites de l'étude K-means
 
 Les trois représentations regroupent les couleurs et reconstruisent les images avec K couleurs. RGB obtient la plus faible MSE RGB moyenne dans les configurations étudiées, tandis que Lab, K = 3 obtient la meilleure IoU moyenne sur les 10 références de mise au point **avec la règle de fond employée**. Le choix de K et la sélection des groupes doivent donc être interprétés avec la mesure et l'objectif visés.
 
 Le résultat principal est que **la qualité du masque dépend autant de la sélection des groupes que du regroupement des couleurs**. Augmenter K peut surtout détailler le fond. Retirer plusieurs groupes peut corriger un fond présentant des ombres, mais aussi supprimer le fruit quand ses groupes sont présents sur le contour.
 
-Le prototype atteint une IoU finale moyenne de **0,9485** et un Dice moyen de **0,9733** sur cinq références relativement simples. Les échecs sur les piments et la végétation restent essentiels pour interpréter ces valeurs. La sélection d'un petit nombre d'images annotées, l'absence de végétation dans les cinq références finales et l'absence de répétitions avec d'autres graines limitent la portée des conclusions.
+Le protocole initial atteint une IoU finale moyenne de **0,9485** et un Dice moyen de **0,9733** sur cinq références relativement simples. L'étude complémentaire mesure désormais la variation entre cinq graines et améliore les deux piments sur fond gris. La végétation reste un cas d'échec. Le faible nombre d'images annotées et l'absence de végétation dans les cinq références finales limitent la portée des conclusions.
 
 La précision des polygones, notamment pour les tiges, les reflets et les zones très fines, peut aussi modifier les scores. L'exemple `img001` exclut la tige dans sa référence ; une convention détaillée et une vérification de sa cohérence sur toutes les annotations renforceraient l'évaluation. Les profils absents, les changements de domaine et les licences non renseignées des ajouts sont également des limites de ce jeu de données.
 
-Pour prolonger ce travail, les priorités seraient d'annoter davantage de scènes difficiles dans une nouvelle évaluation réservée, de tester la stabilité sur plusieurs graines et d'étudier une sélection du fond utilisant davantage d'informations que la présence sur le contour. Toute nouvelle règle devrait être réglée sur les images de mise au point, puis testée sur des images finales qui n'ont pas servi à ses choix. L'extension de reconnaissance décrite ci-dessous ajoute cette classification, avec un protocole distinct et des limites de localisation et de généralisation.
+La priorité restante est d'évaluer la configuration figée sur de nouvelles scènes annotées, sans adapter les seuils à leurs résultats. Le protocole et le dossier de collecte sont prêts ; cette évaluation attend des photos indépendantes. L'extension de reconnaissance décrite ci-dessous ajoute une classification, avec un protocole distinct et des limites de localisation et de généralisation.
 
-## 9. Reconnaissance supervisée : premier prototype
+## Annexe A. Reconnaissance supervisée : premier prototype
 
-### 9.1. Objectif et partition propre à la classification
+### A.1. Objectif et partition propre à la classification
 
 L'extension implémentée dans [recognition.py](src/recognition.py) localise plusieurs régions dans une image et associe à chacune `pomme`, `banane` ou `poivron`. Les piments sont regroupés dans `poivron`. Une région peut recevoir `indetermine` lorsque le score maximal est inférieur à 0,45.
 
@@ -311,7 +407,7 @@ Les catégories des images simples proviennent des métadonnées. Les objets de 
 | poivron | 13 | 40 |
 | pomme | 12 | 43 |
 
-### 9.2. Localisation, description et apprentissage
+### A.2. Localisation, description et apprentissage
 
 ```text
 Image → orientation et sRGB → estimation du fond → régions connexes
@@ -336,7 +432,7 @@ Le modèle retenu est `random_forest_compact`, une forêt de 150 arbres utilisan
 
 L'inférence ne consulte ni les catégories des métadonnées ni les références manuelles ni les noms des images pour choisir les catégories. Les coordonnées des boîtes sont reconverties dans la photo orientée à sa résolution originale. Les scores sont des moyennes de sorties des arbres, et ne constituent pas des probabilités de réussite validées sur de nouvelles situations.
 
-### 9.3. Essais sur les deux images externes
+### A.3. Essais sur les deux images externes
 
 Les catégories présentes dans les deux images sont pomme, banane et poivron. Les références de [annotations.json](data/test/annotations.json) servent uniquement à l'évaluation. Pour l'image simple, neuf boîtes approximatives ont été établies par inspection visuelle. L'image complexe ne dispose pas d'une référence exhaustive par objet.
 
@@ -364,13 +460,13 @@ La présence exacte des catégories est correcte pour une image sur deux. Le F1 
 
 Ces images n'ont pas servi à ajuster les poids du modèle. Elles ont cependant été examinées pendant le diagnostic du développement, et leur effectif est limité à deux. Elles constituent des exemples exploratoires, pas un test aveugle permettant d'affirmer une généralisation indépendante. Leur provenance photographique ou synthétique n'est pas documentée.
 
-### 9.4. Conservation du premier prototype
+### A.4. Conservation du premier prototype
 
 Le modèle, son inventaire et les résultats de cette première expérience sont conservés dans [before_region_correction](results/recognition/before_region_correction). L'option `--method legacy` de l'apprentissage reproduit cette famille de classifieurs. La version active est décrite dans la section suivante.
 
-## 10. Reconnaissance révisée par régions
+## Annexe B. Reconnaissance révisée par régions
 
-### 10.1. Méthode et données
+### B.1. Méthode et données
 
 La version active, [region_recognition.py](src/region_recognition.py), utilise les bibliothèques du projet et des classifieurs entraînés localement. Aucun modèle préentraîné, détecteur téléchargé ou service distant n'est utilisé.
 
@@ -382,7 +478,7 @@ Les 100 régions positives proviennent toujours de 36 images. Le fichier [backgr
 
 Le rejet utilise 58 caractéristiques couleur/LBP. Ses variantes d'éclairage, saturation, netteté et contour restent avec leur scène pendant la validation. Le seuil maximise l'exactitude équilibrée sur les prédictions tenues à l'écart. Ce rejet peut supprimer des fruits ; il n'est appliqué qu'aux scènes complexes.
 
-### 10.2. Validation et choix du prototype
+### B.2. Validation et choix du prototype
 
 La validation exclut un `scene_id` entier à chaque tour. La règle de catégorie évaluée est la même qu'à l'inférence : retenir le score maximal du classifieur. Ces mesures concernent les régions déjà délimitées, sans évaluer la localisation automatique.
 
@@ -397,7 +493,7 @@ C = 0,3 confond les pommes de l'exemple externe à fond simple avec des poivrons
 
 Les paramètres, empreintes des inventaires et versions des bibliothèques figurent dans [fruit_classifier.json](models/fruit_classifier.json). Les tableaux actifs sont enregistrés dans [region_correction](results/recognition/region_correction). Les scores probabilistes internes du SVM ne sont pas validés comme probabilités de réussite sur des scènes externes.
 
-### 10.3. Diagnostic sur les deux photos
+### B.3. Diagnostic sur les deux photos
 
 ![Comparaison des méthodes de reconnaissance](results/recognition/region_correction/comparison.png)
 
@@ -407,7 +503,7 @@ Sur la scène complexe, plusieurs pommes sont désormais reconnues, ainsi que de
 
 Les images actives sont [test_img001](results/recognition/user_tests/test_img001_recognition.png) et [test_img002](results/recognition/user_tests/test_img002_recognition.png). Le bilan détaillé est disponible dans [evaluation_summary.json](results/recognition/region_correction/evaluation_summary.json). Les résultats restent exploratoires et limités par la diversité des scènes, le petit nombre de données et l'absence d'exemples négatifs représentatifs de nombreux autres produits.
 
-### 10.4. Exécution
+### B.4. Exécution
 
 ```bash
 python scripts/prepare_recognition_dataset.py
