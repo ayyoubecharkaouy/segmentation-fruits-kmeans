@@ -66,6 +66,23 @@ class StreamlitAppTests(unittest.TestCase):
         self.assertEqual(result['localisation'], 'complete_kmeans_regions_v1')
         self.assertEqual(result['model_sha256'], hashlib.sha256(model.read_bytes()).hexdigest())
 
+    def test_learned_foreground_candidate_uses_its_model_and_keeps_kmeans(self):
+        model = ROOT / 'models/fruit_learned.joblib'
+        if not model.exists():
+            self.skipTest('Candidat à fond appris absent.')
+        page = AppTest.from_file(str(ROOT / 'streamlit_app.py')).run(timeout=30)
+        self.assertNotEqual(page.radio[1].value, 'Fond appris (candidat)')
+        page.radio[1].set_value('Fond appris (candidat)').run()
+        page.selectbox[0].select('Piment sur fond gris').run()
+        page.multiselect[0].set_value([3]).run()
+        page.button[0].click().run(timeout=60)
+        self.assertFalse(page.exception)
+        self.assertEqual(len(page.warning), 0)
+        self.assertEqual(set(page.dataframe[0].value['Espace']), {'RGB','HSV_circulaire','Lab'})
+        result = page.session_state['segmentation_analysis']['payloads'][0]['recognition']['result']
+        self.assertEqual(result['localisation'], 'learned_foreground_spatial_instances_v1')
+        self.assertEqual(result['model_sha256'], hashlib.sha256(model.read_bytes()).hexdigest())
+
     def test_labels_can_be_disabled_without_changing_comparison(self):
         page = AppTest.from_file(str(ROOT / 'streamlit_app.py')).run(timeout=30)
         page.selectbox[0].select('Piment sur fond gris').run()

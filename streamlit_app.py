@@ -20,6 +20,8 @@ import general_recognition as scene_engine
 import balanced_recognition as balanced_engine
 import recognition_support as support_engine
 import object_recognition as object_engine
+import learned_recognition as learned_engine
+LEARNED_IMPORTED_SOURCE = learned_engine.source_hash()
 
 OBJECTS_REFIT_MODEL = ROOT / 'models/fruit_objects_refit.joblib'
 
@@ -28,6 +30,8 @@ st.set_page_config(page_title='Segmentation de fruits · K-means', page_icon='�
 
 @st.cache_resource(show_spinner=False)
 def get_recognition_model(model_path, fingerprint):
+    if Path(model_path) == learned_engine.MODEL:
+        return learned_engine.load_learned_classifier(model_path)
     if Path(model_path) in (object_engine.MODEL, OBJECTS_REFIT_MODEL):
         return object_engine.load_object_classifier(model_path)
     return load_classifier(model_path)
@@ -153,6 +157,33 @@ def display_recognition_benchmark():
     selection_path = folder / 'selection.json'
     st.subheader('Évaluation de la reconnaissance par scènes')
     st.write('La sélection du modèle utilise la validation. Le test mesure ensuite les fruits corrects, les oublis et les fausses détections.')
+    learned_folder = ROOT / 'results/recognition/recommendations'
+    learned_audit = learned_folder / 'paired_audit.json'
+    if learned_audit.exists() and learned_engine.MODEL.exists():
+        audit = json.loads(learned_audit.read_text())
+        protocol = ROOT / 'data/recognition_stage2/protocol.json'
+        valid = (protocol.is_file() and balanced_engine.MODEL.is_file()
+                 and audit['model_sha256'] == hashlib.sha256(learned_engine.MODEL.read_bytes()).hexdigest()
+                 and audit['source_sha256'] == learned_engine.source_hash()
+                 and audit['protocol_sha256'] == hashlib.sha256(protocol.read_bytes()).hexdigest()
+                 and audit['baseline_sha256'] == hashlib.sha256(balanced_engine.MODEL.read_bytes()).hexdigest()
+                 and audit['baseline_guard_sha256'] == hashlib.sha256((ROOT / 'src/recognition_support.py').read_bytes()).hexdigest())
+        if valid:
+            st.markdown('**Candidat « Fond appris » : comparaison sur les mêmes images**')
+            st.dataframe(pd.read_csv(learned_folder / 'paired_summary.csv').round(4), hide_index=True, width='stretch')
+            st.caption('F1 micro : détections cumulées. F1 macro : moyenne des trois catégories. '
+                       'L’ancien modèle traite les images à 256 pixels, le candidat à 384 pixels. '
+                       'Les photos naturelles et les compositions contrôlées sont présentées séparément.')
+            st.info('Les références naturelles sont des polygones approximatifs revus. '
+                    'Les trois photos naturelles de test viennent d’une même séance ; ce diagnostic ne constitue pas un nouveau test indépendant.')
+            figures = sorted((learned_folder / 'figures').glob('test_*_comparison.jpg'))
+            if figures:
+                figure = st.selectbox('Comparer références, ancien modèle et fond appris', [p.name for p in figures])
+                st.image(str(learned_folder / 'figures' / figure), width='stretch')
+            st.download_button('Télécharger le bilan du fond appris', (learned_folder / 'paired_per_class.csv').read_bytes(),
+                               file_name='fond_appris_par_categorie.csv', mime='text/csv')
+        else:
+            st.info('Le bilan du fond appris doit être recalculé après modification des modèles, références ou moteurs.')
     objects_folder = ROOT / 'results/recognition/complete_objects'
     objects_audit = objects_folder / 'test/protocol_audit.json'
     if objects_audit.exists() and object_engine.MODEL.exists():
@@ -279,7 +310,13 @@ def main():
                 methods.insert(0, 'Indices équilibrés')
             if object_engine.MODEL.exists():
                 methods.append('Objets complets (candidat)')
+            if learned_engine.MODEL.exists():
+                methods.append('Fond appris (candidat)')
             selected_method = st.radio('Modèle de reconnaissance', methods)
+            if selected_method == 'Fond appris (candidat)':
+                selected_model_path = learned_engine.MODEL
+                st.caption('Segmentation couleur et texture apprise à 384 pixels, séparation spatiale, puis classification avec une catégorie de rejet « autre ».')
+                st.caption('La validation ne confirme pas une meilleure reconnaissance des scènes naturelles. Consulter les erreurs et les mesures dans « Évaluation par scènes ».')
             if selected_method == 'Objets complets (candidat)':
                 selected_model_path = OBJECTS_REFIT_MODEL if OBJECTS_REFIT_MODEL.exists() else object_engine.MODEL
                 st.caption('Variante expérimentale : les essais externes restent insuffisants. Proposer les objets, puis comparer forme, couleur et texture.')
@@ -318,7 +355,8 @@ def main():
                                             ('web_inference.py', 'segmentation.py', 'color_spaces.py', 'segmentation_io.py'))).hexdigest()
         recognition_hash = hashlib.sha256(b''.join((ROOT / 'src' / name).read_bytes() for name in
             ('web_recognition.py', 'recognition.py', 'region_recognition.py', 'general_recognition.py',
-             'balanced_recognition.py', 'recognition_support.py', 'object_recognition.py'))).hexdigest() if show_labels else None
+             'balanced_recognition.py', 'recognition_support.py', 'object_recognition.py',
+             'learned_recognition.py'))).hexdigest() if show_labels else None
         model_hash = hashlib.sha256(selected_model_path.read_bytes()).hexdigest() if show_labels and selected_model_path.exists() else None
         signature = hashlib.sha256(repr((code_hash, recognition_hash, model_hash, str(selected_model_path), show_labels, sorted(ks), [
             (name, hashlib.sha256(content).hexdigest()) for name, content in inputs])).encode()).hexdigest()
@@ -348,6 +386,7 @@ def main():
                             stale_scene |= support_engine.SOURCE_SHA256 != support_hash
                             object_hash = hashlib.sha256((ROOT / 'src/object_recognition.py').read_bytes()).hexdigest()
                             stale_scene |= selected_model_path in (object_engine.MODEL, OBJECTS_REFIT_MODEL) and object_engine.SOURCE_SHA256 != object_hash
+                            stale_scene |= selected_model_path == learned_engine.MODEL and LEARNED_IMPORTED_SOURCE != learned_engine.source_hash()
                             if getattr(recognition_engine, 'IMPLEMENTATION_SHA256', None) != disk_engine_hash or stale_scene:
                                 raise ValueError('Le moteur chargé correspond à une ancienne version. '
                                                  'Arrêter Streamlit avec Ctrl+C, puis relancer python -m streamlit run streamlit_app.py.')
