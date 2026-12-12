@@ -1,0 +1,403 @@
+{
+  "version": 1,
+  "parent_protocol_sha256": "928ebb3f2494716c21082536d130c0e9d1be41c7d255f040433d712f06823992",
+  "reviews_sha256": "105f55be3ca13a9c0ecc6535a05e83a1e8b83c6519c7295751a5e76dc04f9f2d",
+  "positive_reviews_sha256": "f19b1c922e468b820e5bd98631f772e86414d09f92e56550371d7cab26d89ffa",
+  "images": [
+    {
+      "image_id": "ext001",
+      "split": "train",
+      "pixel_sha256": "0435db1a2f5a1b6137ba8c5bd1da7e37dd4080c4379c9a57b059f809aefefacf",
+      "capture_day": "20180204",
+      "scene_id": "day:20180204"
+    },
+    {
+      "image_id": "ext003",
+      "split": "train",
+      "pixel_sha256": "1ec54e9f7d63bd98c551347cf5de85f16c232a82b4fec445b1b29e91e8d55d52",
+      "capture_day": "20220916",
+      "scene_id": "day:20220916"
+    },
+    {
+      "image_id": "ext006",
+      "split": "test",
+      "pixel_sha256": "e0ace2591685b6b82abec465957835238c60f138ceb201c4d933ae9125972675",
+      "capture_day": "20260222",
+      "scene_id": "day:20260222"
+    },
+    {
+      "image_id": "ext008",
+      "split": "test",
+      "pixel_sha256": "3d318d2915f92fe393ee15b7ae71ff52c7b0399873d27ce9000533aa8b718536",
+      "capture_day": "20260222",
+      "scene_id": "day:20260222"
+    },
+    {
+      "image_id": "ext010",
+      "split": "train",
+      "pixel_sha256": "b9c179992db04cd4c063d9287f63e1ab82bca0f01e0f3d3641ff8fc545feb866",
+      "capture_day": "20261030",
+      "scene_id": "day:20261030"
+    },
+    {
+      "image_id": "ext011",
+      "split": "train",
+      "pixel_sha256": "a541bd08b2245cbbdb5998b048a046e7092521108cf63ef455ce70e2c04b5e4f",
+      "capture_day": "20261030",
+      "scene_id": "day:20261030"
+    },
+    {
+      "image_id": "ext012",
+      "split": "validation",
+      "pixel_sha256": "4915ba66b3450a2c888c020acd8b88f90d79bb8fcbbb22d2933abf8ff2acba94",
+      "capture_day": "20260615",
+      "scene_id": "day:20260615"
+    },
+    {
+      "image_id": "ext013",
+      "split": "test",
+      "pixel_sha256": "ce89de712613a3acabcf2b32f035aa345e1d461d062c336b3685d0e805d055e2",
+      "capture_day": "20260222",
+      "scene_id": "day:20260222"
+    },
+    {
+      "image_id": "ext014",
+      "split": "train",
+      "pixel_sha256": "229f176c915fc3ebe1160f40d4ce8a95155fab9d0c5123c4444ab941bc028b84",
+      "capture_day": "20260223",
+      "scene_id": "day:20260223"
+    },
+    {
+      "image_id": "ext015",
+      "split": "validation",
+      "pixel_sha256": "6264d9c3837188ef9539c5240f6f69b41afaa5113795a1062fb04d005f26959e",
+      "capture_day": "20260615",
+      "scene_id": "day:20260615"
+    },
+    {
+      "image_id": "ext018",
+      "split": "train",
+      "pixel_sha256": "e5ab4d9e3aef6971e8bc079b55714cd06a9020d9084fd201b5879f49f557fe05",
+      "capture_day": "20261028",
+      "scene_id": "day:20261028"
+    },
+    {
+      "image_id": "ext019",
+      "split": "train",
+      "pixel_sha256": "5089045a871ffc79de2efc964a1727611e6bcb6ed5040f053b6617c841959cc6",
+      "capture_day": "20261028",
+      "scene_id": "day:20261028"
+    },
+    {
+      "image_id": "ext021",
+      "split": "train",
+      "pixel_sha256": "a5e1119a62905f75712f4b3e790971d5ac39f21df2b4117a16137795064156e9",
+      "capture_day": "20261028",
+      "scene_id": "day:20261028"
+    },
+    {
+      "image_id": "ext023",
+      "split": "train",
+      "pixel_sha256": "e6eb3ac62e56ca5fc44c297860b629d33ae54e7d58097cfa14bf4446091a0bcd",
+      "capture_day": "20260721",
+      "scene_id": "day:20260721"
+    },
+    {
+      "image_id": "ext024",
+      "split": "train",
+      "pixel_sha256": "d5decfdbc4dcd6500968effd58e269f872f0a7ede104ceaa3172564b808b89f9",
+      "capture_day": "20260704",
+      "scene_id": "day:20260704"
+    },
+    {
+      "image_id": "img001",
+      "split": "validation",
+      "pixel_sha256": "827b510a7f468254a3022d62715bcdf1009083672dc9b39c666ed4df02e0dcc8",
+      "capture_day": null,
+      "scene_id": "scene:pomme_red"
+    },
+    {
+      "image_id": "img002",
+      "split": "validation",
+      "pixel_sha256": "b0500d51bc5df59f5163ef0d86f9ae99289481bde17f9bc11397f91bfd12c4db",
+      "capture_day": null,
+      "scene_id": "scene:pomme_red"
+    },
+    {
+      "image_id": "img003",
+      "split": "test",
+      "pixel_sha256": "97508144e289cf0e26ef2dff1d342b37733389a023c5d546abf00900e0ea11eb",
+      "capture_day": null,
+      "scene_id": "scene:pomme_golden"
+    },
+    {
+      "image_id": "img004",
+      "split": "test",
+      "pixel_sha256": "29c7ed57db68c785ffb4f87d1bb1cc86ded9fa2757b8106c5e31f90452f8f252",
+      "capture_day": null,
+      "scene_id": "scene:pomme_golden"
+    },
+    {
+      "image_id": "img005",
+      "split": "train",
+      "pixel_sha256": "b7519a2db812e8c1eb5dfa757aeca3893c0758214ff1c0a0b72413d06574b221",
+      "capture_day": null,
+      "scene_id": "scene:pomme_braeburn"
+    },
+    {
+      "image_id": "img006",
+      "split": "train",
+      "pixel_sha256": "60392f23d20fb9bfbd73d40e79e3312c61f72f9321fae3e14e8b0f4178176134",
+      "capture_day": null,
+      "scene_id": "scene:pomme_braeburn"
+    },
+    {
+      "image_id": "img007",
+      "split": "train",
+      "pixel_sha256": "c0e0dca6b36375fa4d194cbb225f2bfe70627c16caf87f21846fd3aa31e34fdd",
+      "capture_day": null,
+      "scene_id": "scene:pomme_granny"
+    },
+    {
+      "image_id": "img008",
+      "split": "train",
+      "pixel_sha256": "d05924f3820539ac91f7666fb7a5b59b2c6d59c8b8d3b9e3195a68231b084674",
+      "capture_day": null,
+      "scene_id": "scene:pomme_granny"
+    },
+    {
+      "image_id": "img009",
+      "split": "train",
+      "pixel_sha256": "77b12d5529fb379a2611076e38fe232711efa5b5d59e689f1bb40477023bd811",
+      "capture_day": null,
+      "scene_id": "scene:pomme_pink_lady"
+    },
+    {
+      "image_id": "img010",
+      "split": "train",
+      "pixel_sha256": "953c319ad05642f27552a3f55383f836689c1b2cb0cc7b76df58906d412045dd",
+      "capture_day": null,
+      "scene_id": "scene:pomme_pink_lady"
+    },
+    {
+      "image_id": "img011",
+      "split": "train",
+      "pixel_sha256": "f42e5eaeef5f31670390f93c5f54df0e047afe9fc5aec1f356c651fed3706fb0",
+      "capture_day": null,
+      "scene_id": "scene:banane_1"
+    },
+    {
+      "image_id": "img012",
+      "split": "train",
+      "pixel_sha256": "1074f074f8a92e70cfe8fd36e983578b3e46cee5fc41663b7733b6eb3f738c65",
+      "capture_day": null,
+      "scene_id": "scene:banane_1"
+    },
+    {
+      "image_id": "img013",
+      "split": "validation",
+      "pixel_sha256": "836e70317a3ec5d57af47e69e02d651f974b29af9d57b59194cf2169e81b4242",
+      "capture_day": null,
+      "scene_id": "scene:banane_3"
+    },
+    {
+      "image_id": "img014",
+      "split": "validation",
+      "pixel_sha256": "8445b31d7bc9afe76f16957a3aba3bb8dd0e636efbe2f12e388080c844e04f56",
+      "capture_day": null,
+      "scene_id": "scene:banane_3"
+    },
+    {
+      "image_id": "img015",
+      "split": "train",
+      "pixel_sha256": "09e0c9fc7b774e8e0103b3f3b50dd356ab192113463db0e9fbd5c0722e1c50a9",
+      "capture_day": null,
+      "scene_id": "scene:banane_4"
+    },
+    {
+      "image_id": "img016",
+      "split": "train",
+      "pixel_sha256": "229fe5771b269655aed57bed908e95756004d5f2df4751e775381e666b254d20",
+      "capture_day": null,
+      "scene_id": "scene:banane_4"
+    },
+    {
+      "image_id": "img017",
+      "split": "test",
+      "pixel_sha256": "55f1cf2218fcdc6e4d0fc239c44cf5817e16295e49627fae91589f04f8687e71",
+      "capture_day": null,
+      "scene_id": "scene:banane_red"
+    },
+    {
+      "image_id": "img018",
+      "split": "test",
+      "pixel_sha256": "0c017f1d7915c731ffdf34cc8b914f1215842732b4c6b1ac0f158878f6b2a568",
+      "capture_day": null,
+      "scene_id": "scene:banane_red"
+    },
+    {
+      "image_id": "img019",
+      "split": "test",
+      "pixel_sha256": "ab79733321670b27068f66b003d8b2b8a3ee0ec49f15dddcc17a4f3479c9abe4",
+      "capture_day": null,
+      "scene_id": "day:20180616"
+    },
+    {
+      "image_id": "img020",
+      "split": "test",
+      "pixel_sha256": "bde30fcfe4581e433d7f90584016008499552b692473d32f04bd3a0effe5a9aa",
+      "capture_day": null,
+      "scene_id": "day:20180616"
+    },
+    {
+      "image_id": "img021",
+      "split": "train",
+      "pixel_sha256": "ed590de3c7f180cf8fd3a959e8fdbcac60b03dca99b0c320470e4e898e202c5e",
+      "capture_day": null,
+      "scene_id": "scene:poivron_red"
+    },
+    {
+      "image_id": "img022",
+      "split": "train",
+      "pixel_sha256": "66a6d8e40d59ecfd5acf0cf76bda4fdc2666104397d1adaaee34746bccd6746e",
+      "capture_day": null,
+      "scene_id": "scene:poivron_red"
+    },
+    {
+      "image_id": "img023",
+      "split": "train",
+      "pixel_sha256": "5029269521d30c669bd5370d8c307fcd60a15588e6be874c4dc18e961c16bc4f",
+      "capture_day": null,
+      "scene_id": "scene:poivron_red"
+    },
+    {
+      "image_id": "img024",
+      "split": "validation",
+      "pixel_sha256": "a1a075a1f0fb0dd3c45a6f8306d112c85a657093ed2d549da78b016581af9bb9",
+      "capture_day": null,
+      "scene_id": "scene:poivron_green"
+    },
+    {
+      "image_id": "img025",
+      "split": "validation",
+      "pixel_sha256": "5858bfed661a4ae1cc90fb47e53be92a858eaced8359a041bd43a3d3075bf121",
+      "capture_day": null,
+      "scene_id": "scene:poivron_green"
+    },
+    {
+      "image_id": "img026",
+      "split": "validation",
+      "pixel_sha256": "10b0834d2504475312b203a27835bf5891db3477a752dee4a8b27e5d61b2a16d",
+      "capture_day": null,
+      "scene_id": "scene:poivron_green"
+    },
+    {
+      "image_id": "img027",
+      "split": "train",
+      "pixel_sha256": "e3f71f8ffec66cd77e36884e331d002b347b7b3a401c9b283ebb61243559d558",
+      "capture_day": null,
+      "scene_id": "scene:poivron_yellow"
+    },
+    {
+      "image_id": "img028",
+      "split": "train",
+      "pixel_sha256": "8a9f29dc9fab7c646fa51fd4f6ef092718c5afa2ccea76e185bb2c9984601447",
+      "capture_day": null,
+      "scene_id": "scene:poivron_yellow"
+    },
+    {
+      "image_id": "img029",
+      "split": "train",
+      "pixel_sha256": "b4103c553f6ec9347b6f1111c3ed5c1869363cdf6b5b991d7649812d3e58d715",
+      "capture_day": null,
+      "scene_id": "scene:poivron_orange"
+    },
+    {
+      "image_id": "img030",
+      "split": "train",
+      "pixel_sha256": "aa106f00ec9dcedc8da4e24881727d28edde18a4e647834ba77933038db20aa1",
+      "capture_day": null,
+      "scene_id": "scene:poivron_orange"
+    },
+    {
+      "image_id": "img032",
+      "split": "train",
+      "pixel_sha256": "955a0a42272badcec6ef0e171809ae2e7f432c94af40649fb65449d57d73bb44",
+      "capture_day": null,
+      "scene_id": "day:20180712"
+    },
+    {
+      "image_id": "img033",
+      "split": "train",
+      "pixel_sha256": "2115d9acd57a6b0f980970dfbd9afeee5aea5c84af4b1b3d907604e78a9aa250",
+      "capture_day": "20180712",
+      "scene_id": "day:20180712"
+    },
+    {
+      "image_id": "img035",
+      "split": "train",
+      "pixel_sha256": "13033b1147271e65f551fa3de426ce7145f07de47022d4278c2248744a0c5b58",
+      "capture_day": "20180908",
+      "scene_id": "day:20180712"
+    },
+    {
+      "image_id": "img041",
+      "split": "test",
+      "pixel_sha256": "27a56911a149982f9e4342911717a5e0da88f844343de277254640db79656449",
+      "capture_day": "20180616",
+      "scene_id": "day:20180616"
+    },
+    {
+      "image_id": "img046",
+      "split": "train",
+      "pixel_sha256": "22363b6e5aefb3c2f7bc1b2268a8a563142e5b297a028db7f93713cb97f2cfeb",
+      "capture_day": "20260721",
+      "scene_id": "day:20260721"
+    },
+    {
+      "image_id": "img047",
+      "split": "train",
+      "pixel_sha256": "be70663e642c27adf3de6d87a883b43c38fc6d113dec803da6c1223093f8bdb1",
+      "capture_day": "20260908",
+      "scene_id": "day:20260721"
+    },
+    {
+      "image_id": "img049",
+      "split": "train",
+      "pixel_sha256": "aceb8640ceb5760e3d022478ecd02689e55d98c4f74f085f7deef53ce12c811c",
+      "capture_day": "20260913",
+      "scene_id": "day:20260721"
+    },
+    {
+      "image_id": "img050",
+      "split": "train",
+      "pixel_sha256": "bbe19ff06ba1d9705a60ef68cdebc12cb45f930b3ec57d871383f3165809f6c7",
+      "capture_day": "20260908",
+      "scene_id": "day:20260721"
+    },
+    {
+      "image_id": "img051",
+      "split": "validation",
+      "pixel_sha256": "c4d473964a22d5fabe923b4d2e7490b07fca4ee8de7ed70b6f18249d7f02b52d",
+      "capture_day": "20260615",
+      "scene_id": "day:20260615"
+    },
+    {
+      "image_id": "img055",
+      "split": "test",
+      "pixel_sha256": "931335f578f612ed944a546f8ff1d5fbeb034b127be0301443a7d7c99d470985",
+      "capture_day": null,
+      "scene_id": "scene:kaggle_chili_fond_simple"
+    },
+    {
+      "image_id": "img056",
+      "split": "test",
+      "pixel_sha256": "da4d75e13860212926a3ba58fafdd928795910a4c97cd2afd0acd3ddca73c9f4",
+      "capture_day": null,
+      "scene_id": "scene:kaggle_chili_fond_simple"
+    }
+  ],
+  "scope": "Nouveau protocole conservant les partitions parentales et des références naturelles revues.",
+  "independent_test": false,
+  "test_scope": "Scènes réservées, corpus déjà consulté pendant le développement."
+}

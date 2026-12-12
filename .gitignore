@@ -90,6 +90,9 @@ Desktop.ini
 /data/recognition_benchmark/review_images/
 /results/recognition/generalization/cache/
 /results/recognition/complete_objects/cache/
+/data/recognition_stage2/images/
+/results/recognition/recommendations/cache/
+/results/recognition/recommendations/predictions/
 
 # Sources, données du projet, annotations, licences, modèles,
 # rapports, tableaux et figures de synthèse restent versionnables.
