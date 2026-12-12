@@ -524,13 +524,13 @@ Synchronisation documentaire du **12 décembre 2026**, à partir des exports exi
 
 L’application [streamlit_app.py](streamlit_app.py) compare RGB, HSV circulaire et Lab pour K = 3 à 6, sur une ou plusieurs photos JPG, PNG ou WebP. Les reconstructions utilisent les moyennes RGB des groupes ; les cartes de groupes utilisent des couleurs arbitraires. Une couleur de carte ne représente pas un nom de fruit.
 
-L’extension de reconnaissance est activable séparément. Le choix par défaut, lorsqu’il est disponible, est **Indices équilibrés** (`models/fruit_balanced.joblib`) : forme, couleur et texture sont standardisées puis contribuent à poids égal à la distance du SVM. **Historique**, **Par scènes (candidat)** et **Objets complets (candidat)** restent proposés séparément. Ces modèles sont entraînés localement, sans détecteur préentraîné ni service distant.
+L’extension de reconnaissance est activable séparément. Le choix par défaut, lorsqu’il est disponible, est **Indices équilibrés** (`models/fruit_balanced.joblib`) : forme, couleur et texture sont standardisées puis contribuent à poids égal à la distance du SVM. **Historique**, **Par scènes (candidat)** et **Objets complets (candidat)** restent proposés séparément. Le nouveau **Fond appris (candidat)** et ses références sont détaillés dans l’annexe D. Ces modèles sont entraînés localement, sans détecteur préentraîné ni service distant.
 
 L’abstention du modèle équilibré compare une région aux supports appris de sa catégorie. Le seuil est le quantile 99 % des distances au plus proche autre support de même catégorie, calculé sur les seuls supports d’apprentissage. Une région rejetée reste indéterminée dans le JSON et n’est pas tracée sur l’image annotée. Son nombre est indiqué sous l’image ; il ne compte pas des fruits reconnus. Les contours cyan représentent les régions retenues. Les scores ne garantissent pas la justesse des étiquettes.
 
 ### C.2. Partitions, enrichissement et réentraînement
 
-Le [protocole par scènes](data/recognition_benchmark/protocol.json) répartit 41 images en **24 d’apprentissage, 8 de validation et 9 de test**. Il est distinct des partitions de segmentation. Les scènes et les doublons exacts ne traversent pas les partitions. Des compositions contrôlées utilisent uniquement les sources de leur partition. La validation contient trois photos réelles complètement annotées et neuf compositions ; le diagnostic réservé en contient quatre et neuf. Aucune scène réelle complexe ne dispose encore d’une référence exhaustive acceptée permettant une évaluation complète des faux positifs.
+Le [protocole par scènes](data/recognition_benchmark/protocol.json) répartit 41 images en **24 d’apprentissage, 8 de validation et 9 de test**. Il est distinct des partitions de segmentation. Les scènes et les doublons exacts ne traversent pas les partitions. Des compositions contrôlées utilisent uniquement les sources de leur partition. La validation contient trois photos réelles complètement annotées et neuf compositions ; le diagnostic réservé en contient quatre et neuf. Ce protocole historique ne comporte pas de référence complète en scène naturelle complexe ; les références revues de l’annexe D appartiennent à une évaluation distincte.
 
 `ext001`Le candidat « Objets complets » ajoute **22 régions positives revues sur 8 photos déjà présentes** parmi les 24 photos supplémentaires : , `ext003`Le candidat « Objets complets » ajoute **22 régions positives revues sur 8 photos déjà présentes** parmi les 24 photos supplémentaires : , `ext010`Le candidat « Objets complets » ajoute **22 régions positives revues sur 8 photos déjà présentes** parmi les 24 photos supplémentaires : , `ext011`Le candidat « Objets complets » ajoute **22 régions positives revues sur 8 photos déjà présentes** parmi les 24 photos supplémentaires : , `ext014`Le candidat « Objets complets » ajoute **22 régions positives revues sur 8 photos déjà présentes** parmi les 24 photos supplémentaires : , `ext021`Le candidat « Objets complets » ajoute **22 régions positives revues sur 8 photos déjà présentes** parmi les 24 photos supplémentaires : , `ext023`Le candidat « Objets complets » ajoute **22 régions positives revues sur 8 photos déjà présentes** parmi les 24 photos supplémentaires : , `ext024`. La revue est conservée dans [training_positive_reviews.json](data/recognition_benchmark/training_positive_reviews.json). Les contours restent approximatifs ; la revue ne déclare pas les images exhaustivement annotées. 10 régions dont le contour visible a été contrôlé contribuent aussi aux positifs du modèle de région complète. Les pixels non annotés de ces photos ne deviennent pas automatiquement des négatifs. Les huit photos sont signalées comme utilisées pour l’apprentissage dans l’inventaire externe ; elles ne constituent donc pas un futur test indépendant de reconnaissance.
 
@@ -581,3 +581,45 @@ make -C report
 
 Le PDF reste une synthèse de trois pages. Le présent rapport conserve les détails et les résultats historiques.
 <!-- CURRENT_RECOGNITION_END -->
+
+<!-- LEARNED_RECOGNITION_START -->
+## Annexe D. Fond appris et instances spatiales
+
+Le diagnostic avec les masques de référence confirme deux causes distinctes : des objets fusionnés ou fragmentés avant classification, et des fruits correctement classés mais rejetés par le modèle de région complète. Les résultats par étape sont dans [oracle_summary.csv](results/recognition/recommendations/oracle_summary.csv) ; ils ne mesurent pas une détection automatique. Le modèle historique a appris certaines images du protocole récent et ne constitue pas une référence indépendante.
+
+Le candidat apprend directement un masque cible/non-cible. Le masque est appris avec une forêt aléatoire sur **30 mesures de couleur et texture locale**, sans coordonnées absolues. Le grand côté est limité à **384 pixels** pour toutes les photos. Les composantes spatiales sont nettoyées légèrement, puis éventuellement séparées par distance, couleur et watershed. Chaque région est classée en `pomme`, `banane`, `poivron` ou `autre`. Le précédent rejet fondé sur la forme de région complète ne participe pas à ce moteur.
+
+Le classifieur retenu est **svm_c3** ; seuil de pixel **0.7**, séparation des contacts **True**, seuil de catégorie **0.4**. L’apprentissage utilise **174,600 pixels échantillonnés, augmentations comprises**, et **1,184 régions augmentées**. Les pixels inconnus des annotations partielles sont exclus. La configuration maximise le F1 micro du domaine de validation le plus faible, puis la moyenne des domaines, puis minimise les faux positifs. Chaque variante de masque compare 36 configurations : trois classifieurs, trois seuils de pixel, deux options de séparation et deux seuils de catégorie, soit 72 configurations archivées. La décision entre les variantes utilise seulement leurs résultats de validation. Les scènes test déjà consultées pendant le développement restent des diagnostics.
+
+**La validation naturelle reste en échec dans les deux variantes** (F1 micro nul sur deux photos de la même séance). La variante qui conserve les objets non cibles au premier plan ne fait pas mieux. Le masque cible/non-cible est conservé sur la validation : moyenne des domaines 0,473, contre 0,446 pour la variante objets. Les essais intermédiaires sont archivés dans `target_pixel_attempt/` et `object_pixel_attempt/`, avec les sources d’apprentissage utilisées. Ce constat ne démontre pas une amélioration des scènes naturelles.
+
+Les scores SVM utilisent les sorties `predict_proba`, comme la sélection ; ces scores ne sont pas une garantie de justesse.
+
+Les [neuf photos revues](data/recognition_stage2/README.md) comprennent huit références de cibles complètes et une référence partielle. Les polygones sont approximatifs. Les trois nouvelles photos naturelles de test proviennent d’une même séance ; ce diagnostic de développement ne constitue pas un nouveau test indépendant. Les scènes, jours de capture et doublons ne traversent pas les partitions. Aucune annotation ni nom de fichier n’est consulté pendant la prédiction.
+
+| Domaine du diagnostic test | Modèle | TP | FP | FN | F1 micro | F1 macro |
+| --- | --- | ---: | ---: | ---: | ---: | ---: |
+| Photos simples (4) | Équilibré + abstention | 1 | 1 | 3 | 0.333 | 0.333 |
+| Photos simples (4) | Fond appris | 1 | 1 | 3 | 0.333 | 0.333 |
+| Photos naturelles (3) | Équilibré + abstention | 1 | 2 | 6 | 0.200 | 0.133 |
+| Photos naturelles (3) | Fond appris | 0 | 13 | 7 | 0.000 | 0.000 |
+| Compositions contrôlées (9) | Équilibré + abstention | 7 | 1 | 18 | 0.424 | 0.311 |
+| Compositions contrôlées (9) | Fond appris | 8 | 5 | 17 | 0.421 | 0.404 |
+
+Les appariements exigent la catégorie correcte et une IoU de boîte ≥ 0,5. Le F1 micro cumule les détections ; le F1 macro donne le même poids aux trois catégories, y compris celles sans référence dans un domaine. Le masque fruit/fond, le rappel des propositions et la classification avec contours de référence sont aussi exportés séparément. Le modèle équilibré est exécuté à son échelle habituelle de 256 pixels ; le candidat utilise 384 pixels. La comparaison porte donc sur les deux pipelines complets.
+
+**Le modèle par défaut reste inchangé.** Le candidat se sélectionne explicitement dans Streamlit sous **Modèle de reconnaissance → Fond appris (candidat)**. Les erreurs de séparation, les fruits partiellement cachés et le faible nombre de scènes naturelles limitent toujours la reconnaissance et le comptage. Aucun résultat ne démontre une détection fiable sur toutes les images.
+
+Figures : [banane simple](results/recognition/recommendations/figures/test_img020_comparison.jpg), [pommes en scène naturelle](results/recognition/recommendations/figures/test_ext006_comparison.jpg), [bananes occultées](results/recognition/recommendations/figures/test_ext013_comparison.jpg). Toutes les scènes test sont exportées dans `figures/`.
+
+```bash
+python scripts/train_learned_recognition.py
+python scripts/evaluate_learned_recognition.py
+python scripts/summarize_learned_recognition.py
+python scripts/predict_learned_recognition.py chemin/photo.jpg
+```
+
+Modèle : `models/fruit_learned.joblib`. Références : `data/recognition_stage2/`. Les modèles historiques et l’étude K-means restent conservés. Aucun modèle préentraîné, service distant ou paquet supplémentaire n’a été ajouté.
+
+Références méthodologiques : [segmentation par mesures locales et forêt aléatoire](https://scikit-image.org/docs/stable/auto_examples/segmentation/plot_trainable_segmentation.html), [watershed par distance](https://scikit-image.org/docs/stable/auto_examples/segmentation/plot_watershed.html), [limites des probabilités de SVC](https://scikit-learn.org/stable/modules/generated/sklearn.svm.SVC.html). Les mesures locales, la préparation des références, les partitions et la décision sont implémentées dans le projet.
+<!-- LEARNED_RECOGNITION_END -->

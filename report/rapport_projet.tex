@@ -227,7 +227,7 @@ références donne \StudyRetrospectiveIoU{} d'IoU et \StudyRetrospectiveDice{} d
 elle est rétrospective, sans nouveau test indépendant.
 
 \begingroup\centering
-\includegraphics[width=0.65\linewidth]{stability.png}
+\includegraphics[width=0.58\linewidth]{stability.png}
 \captionof{figure}{Stabilité : ARI des quatre autres graines par rapport à 42,
 et variation IoU avec la règle des fonds neutres. Un ARI élevé indique des
 groupes reproductibles, sans garantir la justesse du masque.}
@@ -236,11 +236,9 @@ groupes reproductibles, sans garantir la justesse du masque.}
 
 \section{Application et reconnaissance expérimentale}
 Streamlit compare les douze configurations et exporte images, cartes et mesures.
-Les cartes de groupes ont des couleurs arbitraires, sans signification de catégorie.
-L'extension utilise couleur, forme et texture, avec des classifieurs entraînés localement.
-Le choix par défaut est \textbf{Indices équilibrés}, avec abstention pour des régions
-éloignées des supports appris. Les régions indéterminées restent dans le JSON,
-sans étiquette ni contour sur l'image. Le candidat \textbf{Objets complets} reste séparé.
+Les couleurs des cartes ne désignent pas des catégories. L'extension utilise
+couleur, forme et texture. Le défaut \textbf{Indices équilibrés} rejette les régions
+éloignées des supports appris ; elles restent dans le JSON, sans contour sur l'image.
 
 Le protocole de reconnaissance répartit \RecTrain{} images en apprentissage,
 \RecValidation{} en validation et \RecTest{} en test, par scènes distinctes.
@@ -264,8 +262,14 @@ Après sélection, une version séparée utilise apprentissage et validation
 \par\endgroup
 L'abstention réduit les faux positifs de \RecRawFP{} à \RecGuardedFP{} sur les treize images,
 mais écarte aussi des fruits corrects. Ces scènes ont déjà servi aux diagnostics ;
-aucune scène naturelle complexe exhaustivement annotée n'est disponible.
+le tableau concerne le protocole historique, sans scène naturelle complexe complète.
 Les compositions ne remplacent pas des photographies naturelles indépendantes.
+
+Le candidat \textbf{Fond appris} utilise 30 mesures locales de couleur et texture,
+un masque de premier plan et un rejet \emph{autre}. Neuf photos ont des références revues,
+huit complètes et une partielle. Les trois nouvelles photos naturelles de test
+proviennent d'une seule séance ; leurs contours sont approximatifs. La configuration
+est figée sur validation. Les mesures et figures distinctes figurent à l'annexe D.
 
 \resultbox{\small\textbf{Bilan.} L'étude comparative K-means est réalisée ; la végétation
 reste difficile. La reconnaissance des trois catégories et le comptage restent insuffisants :
@@ -275,7 +279,6 @@ pas une catégorie correcte ; les tests techniques ne prouvent pas la générali
 \vspace{2pt}
 {\footnotesize\textbf{Sources.}
 Rapport détaillé : \texttt{RAPPORT\_PROJET.md}.
-Résultats : \texttt{results/tables/}, \texttt{results/robustness/} et \texttt{results/recognition/}.
 Données : \href{https://github.com/fruits-360/fruits-360-100x100}{Fruits-360 simple},
 \href{https://github.com/fruits-360/fruits-360-multi}{Fruits-360 multi} et
 \href{https://www.kaggle.com/datasets/mdwaqarazam/agricultural-crops-image-classification}{Kaggle Agricultural crops},

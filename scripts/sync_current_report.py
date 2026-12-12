@@ -92,7 +92,8 @@ def sync(root=ROOT, as_of=None):
         'L’extension de reconnaissance est activable séparément. Le choix par défaut, lorsqu’il est disponible, '
         'est **Indices équilibrés** (`models/fruit_balanced.joblib`) : forme, couleur et texture sont standardisées '
         'puis contribuent à poids égal à la distance du SVM. **Historique**, **Par scènes (candidat)** et '
-        '**Objets complets (candidat)** restent proposés séparément. Ces modèles sont entraînés localement, '
+        '**Objets complets (candidat)** restent proposés séparément. Le nouveau **Fond appris (candidat)** '
+        'et ses références sont détaillés dans l’annexe D. Ces modèles sont entraînés localement, '
         'sans détecteur préentraîné ni service distant.', '',
         'L’abstention du modèle équilibré compare une région aux supports appris de sa catégorie. '
         'Le seuil est le quantile 99 % des distances au plus proche autre support de même catégorie, '
@@ -105,8 +106,9 @@ def sync(root=ROOT, as_of=None):
         'Il est distinct des partitions de segmentation. Les scènes et les doublons exacts ne traversent pas '
         'les partitions. Des compositions contrôlées utilisent uniquement les sources de leur partition. '
         'La validation contient trois photos réelles complètement annotées et neuf compositions ; '
-        'le diagnostic réservé en contient quatre et neuf. Aucune scène réelle complexe ne dispose encore '
-        'd’une référence exhaustive acceptée permettant une évaluation complète des faux positifs.', '',
+        'le diagnostic réservé en contient quatre et neuf. Ce protocole historique ne comporte pas '
+        'de référence complète en scène naturelle complexe ; les références revues de l’annexe D '
+        'appartiennent à une évaluation distincte.', '',
         f'Le candidat « Objets complets » ajoute **{extra["n_regions"]} régions positives revues sur '
         f'{len(extra["images"])} photos déjà présentes** parmi les 24 photos supplémentaires : '
         ', '.join(f'`{image_id}`' for image_id in extra['images']) + '. '

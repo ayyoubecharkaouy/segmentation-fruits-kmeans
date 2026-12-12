@@ -47,7 +47,7 @@ Les dépendances web sont séparées dans `requirements-web.txt` ; l'étude K-me
 
 Un candidat de reconnaissance entraîné sur des scènes distinctes est disponible dans la barre latérale sous **Modèle de reconnaissance → Par scènes (candidat)** lorsqu'il a été calculé. Le modèle historique reste proposé séparément. La page **Évaluation par scènes** présente la comparaison de validation, les mesures du test figé, les références comparées aux prédictions et la file de vérification des annotations. Les résultats réels et ceux des compositions contrôlées sont distingués ; un score sur des compositions ne démontre pas une détection fiable sur des photos naturelles quelconques.
 
-L'évaluation du modèle équilibré présente aussi les résultats avant et après abstention. Sur le test contrôlé, le F1 macro passe de 0,422 sans abstention à 0,256 avec abstention : le rejet privilégie la prudence et réduit le rappel. Sur l'ensemble de ce test, les faux positifs passent de 16 à 2. Le test réel ne comporte que quatre références complètes sur des fonds simples ; aucune scène naturelle complexe n'a encore de référence exhaustive validée. La reconnaissance générale des trois catégories reste donc insuffisante. Voir [les mesures et limites du modèle équilibré](results/recognition/balanced_cues/README.md).
+L'évaluation historique du modèle équilibré présente aussi les résultats avant et après abstention. Sur le test contrôlé, le F1 macro passe de 0,422 sans abstention à 0,256 avec abstention : le rejet privilégie la prudence et réduit le rappel. Sur l'ensemble de ce test, les faux positifs passent de 16 à 2. Ce protocole ne comporte que quatre références réelles complètes sur des fonds simples. Les nouvelles références naturelles du candidat à fond appris font l'objet d'une comparaison distincte. La reconnaissance générale des trois catégories reste insuffisante. Voir [les mesures et limites du modèle équilibré](results/recognition/balanced_cues/README.md).
 
 Le protocole réutilise les données existantes. Il entraîne de nouveaux poids, vérifie les scènes et doublons entre partitions, apprend à rejeter les fragments et les fusions, et sélectionne sa configuration sur le domaine de validation le plus faible. Les anciennes photos de diagnostic ne servent pas à cette sélection. Les références non exhaustives des 24 photos supplémentaires sont préparées pour revue, sans être déclarées automatiquement valides par objet. Les détails figurent dans [le protocole](data/recognition_benchmark/README.md).
 
@@ -71,6 +71,21 @@ Cette variante reste un candidat, sans remplacement automatique du modèle par d
 python scripts/train_object_recognition.py
 python scripts/train_object_recognition.py --refit-train-validation
 ```
+
+Le nouveau **Fond appris (candidat)** apprend un masque cible/non-cible avec 30 mesures locales de couleur et texture. Il construit des régions spatiales, peut séparer les contacts par watershed, puis classe chaque région avec une catégorie de rejet `autre`. Une seule procédure traite toutes les images à un grand côté maximal de 384 pixels. Aucun nom de fichier, type de photo ni annotation n'intervient dans la prédiction. Une variante conservant d'abord les objets non cibles au premier plan a aussi été testée ; elle ne fait pas mieux sur la validation et n'est pas retenue.
+
+Les [références par instance de neuf photos existantes](data/recognition_stage2/README.md) corrigent les lobes comptés comme des objets et regroupent les fragments d'un même fruit. Huit photos ont des cibles complètement revues et une reste partielle ; les pixels non annotés de cette dernière sont exclus de l'apprentissage fruit/fond. Les scènes et jours de capture restent séparés entre apprentissage, validation et test. Les polygones sont approximatifs et les trois nouvelles photos naturelles de test appartiennent à une seule séance déjà consultée pendant le développement.
+
+Choisir **Fond appris (candidat)** dans la barre latérale pour tester ce moteur. La page **Évaluation par scènes** compare les deux pipelines sur les mêmes images, avec références et prédictions. Le [bilan détaillé](results/recognition/recommendations/README.md) distingue les photos simples, naturelles et les compositions contrôlées. Le modèle équilibré reste le choix par défaut ; ces diagnostics ne démontrent pas une reconnaissance fiable sur toute image.
+
+```bash
+python scripts/train_learned_recognition.py
+python scripts/evaluate_learned_recognition.py
+python scripts/summarize_learned_recognition.py
+python scripts/predict_learned_recognition.py chemin/photo.jpg
+```
+
+Le modèle est enregistré dans `models/fruit_learned.joblib`. L'apprentissage de sa forêt de pixels est sauvegardé par lots et reprend les lots compatibles déjà calculés ; les caches régénérables restent exclus de Git. `--evaluate-only` avec le script d'apprentissage recalcule seulement les diagnostics du candidat figé.
 
 Les tests des imports, des douze configurations et des exports fonctionnent sans Streamlit. Les tests du parcours de la page nécessitent `requirements-web.txt` ; ils sont ignorés lorsque Streamlit n'est pas installé. Après installation, la commande `python -m unittest discover -s tests -v` les exécute également.
 
