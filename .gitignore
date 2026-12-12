@@ -25,12 +25,16 @@ coverage.xml
 *.egg-info/
 .eggs/
 
+# Fichiers intermédiaires de compilation du rapport LaTeX
+/report/.build/
+
 # Configuration personnelle et identifiants locaux
 /.vscode/
 /.idea/
 /.agents/
 /.codex/
 /.aws/
+/.streamlit/secrets.toml
 .env
 .env.*
 !.env.example
@@ -77,9 +81,15 @@ Desktop.ini
 
 # Prédictions libres et anciens essais locaux de reconnaissance
 /results/recognition/predictions/
+/results/segmentation_predictions/
 /results/recognition/initial_protocol/
 /results/recognition/*.csv
 /results/recognition/*.json
+
+# Données préparées et caches régénérables du protocole par scènes
+/data/recognition_benchmark/review_images/
+/results/recognition/generalization/cache/
+/results/recognition/complete_objects/cache/
 
 # Sources, données du projet, annotations, licences, modèles,
 # rapports, tableaux et figures de synthèse restent versionnables.

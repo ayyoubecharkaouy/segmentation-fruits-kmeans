@@ -1,0 +1,161 @@
+{
+  "version": "7.9.1",
+  "flags": {
+    "validation_requise": true
+  },
+  "shapes": [
+    {
+      "label": "fruit",
+      "points": [
+        [
+          3019.968,
+          0
+        ],
+        [
+          2939.328,
+          0
+        ],
+        [
+          2919.168,
+          169.344
+        ],
+        [
+          2899.008,
+          326.592
+        ],
+        [
+          2870.784,
+          512.064
+        ],
+        [
+          2826.432,
+          689.472
+        ],
+        [
+          2769.984,
+          838.656
+        ],
+        [
+          2705.472,
+          991.872
+        ],
+        [
+          2628.864,
+          1132.992
+        ],
+        [
+          2568.384,
+          1245.888
+        ],
+        [
+          2540.16,
+          1334.592
+        ],
+        [
+          2540.16,
+          1403.136
+        ],
+        [
+          2572.416,
+          1455.552
+        ],
+        [
+          2628.864,
+          1483.776
+        ],
+        [
+          2697.408,
+          1459.584
+        ],
+        [
+          2765.952,
+          1403.136
+        ],
+        [
+          2834.496,
+          1310.4
+        ],
+        [
+          2894.976,
+          1189.44
+        ],
+        [
+          2955.456,
+          1052.352
+        ],
+        [
+          3019.968,
+          866.88
+        ]
+      ],
+      "group_id": 1,
+      "shape_type": "polygon",
+      "flags": {
+        "contour_approximatif": false
+      },
+      "description": "manual_polygon"
+    },
+    {
+      "label": "fruit",
+      "points": [
+        [
+          3023,
+          0
+        ],
+        [
+          3015.936,
+          951.552
+        ],
+        [
+          2975.616,
+          1003.968
+        ],
+        [
+          2927.232,
+          983.808
+        ],
+        [
+          2894.976,
+          919.296
+        ],
+        [
+          2882.88,
+          806.4
+        ],
+        [
+          2899.008,
+          649.152
+        ],
+        [
+          2919.168,
+          459.648
+        ],
+        [
+          2939.328,
+          258.048
+        ],
+        [
+          2963.52,
+          88.704
+        ]
+      ],
+      "group_id": 2,
+      "shape_type": "polygon",
+      "flags": {
+        "contour_approximatif": false
+      },
+      "description": "manual_polygon"
+    }
+  ],
+  "imagePath": "../images/ext015.jpg",
+  "imageData": null,
+  "imageWidth": 3024,
+  "imageHeight": 4032,
+  "annotation_provenance": {
+    "method": "manual_visual_outline_proposals",
+    "status": "draft_pending_user_review",
+    "note": "Tomates exclues ; deux parties de bananes coupées par le bord droit.",
+    "geometry_source": "manual_outline_proposals.json",
+    "geometry_source_sha256": "cc3a499b8e81eacd6cbc0bb350b1063837bdd1b915e00738c8a09cd9566ff031"
+  }
+}

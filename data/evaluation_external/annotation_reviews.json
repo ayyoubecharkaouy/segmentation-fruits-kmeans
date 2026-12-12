@@ -1,0 +1,233 @@
+{
+  "ext002": {
+    "status": "user_accepted_proposal",
+    "annotation_path": "annotations/ext002.json",
+    "annotation_sha256": "7d5007153ea16b507c12c095a67689c3256232427bd7e490c57e6cdba413f353",
+    "image_sha256": "1c1c6b0d59d38e025db6081243d5d18a68bdfe135fa084987b1d6f412369c8c1",
+    "method": "manual_visual_tracing",
+    "polygon_count": 19,
+    "orientation": "EXIF corrigée ; coordonnées sur image 3024 × 4032",
+    "note": "Contours acceptés visuellement par l’auteur dans la conversation ; indépendance de la scène encore à confirmer.",
+    "independent_evaluation_ready": false
+  },
+  "ext003": {
+    "status": "user_accepted_proposal",
+    "annotation_path": "annotations/ext003.json",
+    "annotation_sha256": "14cb411d8b6cb88712c5417972271670bfe7e7899d982802a235ca4432e0ac61",
+    "image_sha256": "f562f05b2d4b84459c54b418781a57e112ffd439e2e7fb0d5f41856747314135",
+    "method": "manual_visual_outline_proposals",
+    "polygon_count": 36,
+    "note": "Contours acceptés visuellement par l’auteur avant la comparaison des segmentations. Les ellipses restent approximatives ; usage exploratoire.",
+    "independent_evaluation_ready": false
+  },
+  "ext004": {
+    "status": "draft_pending_user_review",
+    "annotation_path": "annotations/ext004.json",
+    "annotation_sha256": "34c116329227f84cb324636733f23e543324b1c6478b2a29bc55be1262c8da5a",
+    "image_sha256": "83efcb7f570af14d3a55c61a9a2efb755f812163723aa29bd32e42d009e2d624",
+    "method": "manual_visual_outline_proposals",
+    "polygon_count": 12,
+    "note": "Pommes derrière les feuilles et petites pommes floues : limites à vérifier.",
+    "independent_evaluation_ready": false
+  },
+  "ext005": {
+    "status": "draft_pending_user_review",
+    "annotation_path": "annotations/ext005.json",
+    "annotation_sha256": "3496cc9f8930bd2b3aff38274272acd669eb0b652b94e60ecfb10a7202f7d749",
+    "image_sha256": "f18a45e7c772865bd15b76a3695b50ddd652dd875f01dd56d38d8597756f6ac5",
+    "method": "manual_visual_outline_proposals",
+    "polygon_count": 4,
+    "note": "Trois pommes principales, fruits au fond partiellement masqués ; fond flou à contrôler.",
+    "independent_evaluation_ready": false
+  },
+  "ext006": {
+    "status": "draft_pending_user_review",
+    "annotation_path": "annotations/ext006.json",
+    "annotation_sha256": "038302fd83ceac81b9b1767748c782277b87915895697442ce25ccfa6430a0a7",
+    "image_sha256": "7234c453d93d8c713dd5f9b452c8f3098e89a7e39d67cf0925bbc13275f85a20",
+    "method": "manual_visual_outline_proposals",
+    "polygon_count": 2,
+    "note": "La grenade en haut, les caramboles jaunes et les kiwis sont exclus. Fruits rouges sous plastique : contour approximatif.",
+    "independent_evaluation_ready": false
+  },
+  "ext007": {
+    "status": "draft_pending_user_review",
+    "annotation_path": "annotations/ext007.json",
+    "annotation_sha256": "292b160c5d3163511b6edfd45b38e6908620b62e4f719a1b5cb6ce8b9055618c",
+    "image_sha256": "7a875bd051b5867a5f1923d4e4bc01e4c3fd48c7399b289ad6945ea9ab80d700",
+    "method": "manual_visual_outline_proposals",
+    "polygon_count": 28,
+    "note": "Pommes entassées ; contours elliptiques approximatifs, trous entre fruits à contrôler.",
+    "independent_evaluation_ready": false
+  },
+  "ext008": {
+    "status": "draft_pending_user_review",
+    "annotation_path": "annotations/ext008.json",
+    "annotation_sha256": "b6e58c5f7c7f1f533f1d61be7b36698d185d44907b00e6e9a036a63d3ca8402f",
+    "image_sha256": "6a9696614ae7baf3eddd1dc534e657ce1203c797bc1c391f972da04dc1d02cfa",
+    "method": "manual_visual_outline_proposals",
+    "polygon_count": 2,
+    "note": "Pommes sous plastique translucide : contours visibles et reflets à vérifier.",
+    "independent_evaluation_ready": false
+  },
+  "ext009": {
+    "status": "draft_pending_user_review",
+    "annotation_path": "annotations/ext009.json",
+    "annotation_sha256": "aae9c9e91d15278539fa8c5eeb23e6b850c949b4d2b9b40022077c814a19a95b",
+    "image_sha256": "3ec7a86eae12b422ea7a04824542ff40c9389c1c6a0b2260ceab25b9164a583c",
+    "method": "manual_visual_outline_proposals",
+    "polygon_count": 2,
+    "note": "Les fruits des trois caisses et ceux de gauche sont des pêches/nectarines, exclus. Seules les bananes à droite sont proposées.",
+    "independent_evaluation_ready": false
+  },
+  "ext010": {
+    "status": "user_accepted_proposal",
+    "annotation_path": "annotations/ext010.json",
+    "annotation_sha256": "261e01e65c518c139c58e7fbbe95b268cd932d95c97c01f3c7196bdb5b9ebdd1",
+    "image_sha256": "6fdc1f7245b3b9ed29b1c474a3167e350772236af6662b51a1cdd90a78f447a3",
+    "method": "manual_visual_outline_proposals",
+    "polygon_count": 1,
+    "note": "Contours des bananes acceptés visuellement par l’auteur ; coings exclus. Usage exploratoire, limites des contours approximatifs conservées.",
+    "independent_evaluation_ready": false
+  },
+  "ext011": {
+    "status": "draft_pending_user_review",
+    "annotation_path": "annotations/ext011.json",
+    "annotation_sha256": "ae5a749ebbf4e43a68122bd515a8081c0a9b55f6a5e9fbf801b800e2d63916c0",
+    "image_sha256": "74625df47dd1d79908038467e0930693964c19d6dec6eefdb2e0288ded1a5006",
+    "method": "manual_visual_outline_proposals",
+    "polygon_count": 1,
+    "note": "Coings exclus. Banane coupée en haut et au bord inférieur ; contour suit les limites de l’image.",
+    "independent_evaluation_ready": false
+  },
+  "ext012": {
+    "status": "draft_pending_user_review",
+    "annotation_path": "annotations/ext012.json",
+    "annotation_sha256": "a08ee4e77f25448601992b8a94461954e46677fb74a97d63dd70eee799e6f76d",
+    "image_sha256": "6fbd7fcabc8b8b7bff11323f2538a426ec9b7a1788446572995d74829870ec9d",
+    "method": "manual_visual_outline_proposals",
+    "polygon_count": 1,
+    "note": "Tomates rouges exclues ; banane partiellement coupée par le bord droit.",
+    "independent_evaluation_ready": false
+  },
+  "ext013": {
+    "status": "draft_pending_user_review",
+    "annotation_path": "annotations/ext013.json",
+    "annotation_sha256": "d198ffdb7b626106b70e5a738aec31875859280f54a1f29714f7ddeff5915d58",
+    "image_sha256": "73f378ab336103a389b1e068c1949e21910615fb0d39a8cde9c7d65861c1acca",
+    "method": "manual_visual_outline_proposals",
+    "polygon_count": 6,
+    "note": "Raisins et tiges de raisin exclus. Plusieurs parties visibles de bananes séparées par la grappe ; frontières approximatives.",
+    "independent_evaluation_ready": false
+  },
+  "ext014": {
+    "status": "draft_pending_user_review",
+    "annotation_path": "annotations/ext014.json",
+    "annotation_sha256": "8a1927c6557894d510527f5a1d2b1fcd5297f80fdd4aac4dec57782576534406",
+    "image_sha256": "f42e2fb4de120c9970c1acfe22743b02a5c2bda79610a2ceb8818d76108956a3",
+    "method": "manual_visual_outline_proposals",
+    "polygon_count": 24,
+    "note": "Bananes nombreuses en contact. Orange exclue ; espaces sombres entre bananes à contrôler.",
+    "independent_evaluation_ready": false
+  },
+  "ext015": {
+    "status": "draft_pending_user_review",
+    "annotation_path": "annotations/ext015.json",
+    "annotation_sha256": "5ba2be99e7acebb73453ea81b103df488ef30ff30cdbc4af69e647f3df147fa4",
+    "image_sha256": "237ee78a5a18cf9ceb2087c724325d1a5995eb33fd885bf15050007df8edbcef",
+    "method": "manual_visual_outline_proposals",
+    "polygon_count": 2,
+    "note": "Tomates exclues ; deux parties de bananes coupées par le bord droit.",
+    "independent_evaluation_ready": false
+  },
+  "ext016": {
+    "status": "draft_pending_user_review",
+    "annotation_path": "annotations/ext016.json",
+    "annotation_sha256": "695c4fa5e61f1f4d5f1688ac04394d31abae1bdd8a605d2e67ead83f07ba7ea2",
+    "image_sha256": "5cf31cd99db69e203bac70fa9b9319983143ba1e659d3a3858d530402afed489",
+    "method": "manual_visual_outline_proposals",
+    "polygon_count": 6,
+    "note": "Caisses de tomates et choux au bas exclues. Contours des lots de bananes en contact approximatifs.",
+    "independent_evaluation_ready": false
+  },
+  "ext017": {
+    "status": "draft_pending_user_review",
+    "annotation_path": "annotations/ext017.json",
+    "annotation_sha256": "7dd8cfe978611645d663f119dfced20438ba7650bc5e63f2c6896af720d29ccc",
+    "image_sha256": "2ca2af8b758a0bc6b732edbeea0b7115363ea49de1cf995d2217e04eee105238",
+    "method": "manual_visual_outline_proposals",
+    "polygon_count": 36,
+    "note": "Poivrons en carton ; nombreuses limites approximées. Le manche et le papier blanc centraux doivent rester exclus.",
+    "independent_evaluation_ready": false
+  },
+  "ext018": {
+    "status": "draft_pending_user_review",
+    "annotation_path": "annotations/ext018.json",
+    "annotation_sha256": "29e8acf7cf8ee29e374a6029338bd6db0ecb1445ace65fe0bd72490b6011e0e4",
+    "image_sha256": "0d279af5a5c2af3191109a40b684197c907ae3dce5b8d9ddd69c306f4a2d4e0b",
+    "method": "manual_visual_outline_proposals",
+    "polygon_count": 7,
+    "note": "Concombres et tomates (y compris vertes) exclus. Le gros fruit vert à droite et le petit poivron rouge près du centre sont à confirmer.",
+    "independent_evaluation_ready": false
+  },
+  "ext019": {
+    "status": "draft_pending_user_review",
+    "annotation_path": "annotations/ext019.json",
+    "annotation_sha256": "301ef9ab70a14eb9f4b7cdcd06d51b28c40aee1ab42895615d83527d50cb28f1",
+    "image_sha256": "ec683c4bd8845a059c459969c714a2c24d054f240c2b2716a39ca8fae83c2210",
+    "method": "manual_visual_outline_proposals",
+    "polygon_count": 4,
+    "note": "Poivron pâle courbé, et parties des fruits derrière lui. Tiges exclues. Les parties cachées ne sont pas reconstituées.",
+    "independent_evaluation_ready": false
+  },
+  "ext020": {
+    "status": "draft_pending_user_review",
+    "annotation_path": "annotations/ext020.json",
+    "annotation_sha256": "b3d5fd1ce48d18da26415cfb9db6f1ef4559d2be7044cef6f49ebf56d0e2377f",
+    "image_sha256": "f948e8fd75aacf040b34b89c41ee8d81687cfecb991cc17fc6b234226ccd6d9e",
+    "method": "manual_visual_outline_proposals",
+    "polygon_count": 34,
+    "note": "Choux et carottes exclus ; sacs papier, cartons et grandes tiges hors contours. Poivrons cachés : revue nécessaire.",
+    "independent_evaluation_ready": false
+  },
+  "ext021": {
+    "status": "draft_pending_user_review",
+    "annotation_path": "annotations/ext021.json",
+    "annotation_sha256": "ee36209b5303f1608939933b4a2cb2e47d3b66a9b43c37355a33aaed7fd0381b",
+    "image_sha256": "6f1663ab762e07af7fb6fa145b6b41178257ee045ac01d6772f6b8167be6a54b",
+    "method": "manual_visual_outline_proposals",
+    "polygon_count": 2,
+    "note": "Deux poivrons principaux ; tiges et feuilles exclues.",
+    "independent_evaluation_ready": false
+  },
+  "ext022": {
+    "status": "draft_pending_user_review",
+    "annotation_path": "annotations/ext022.json",
+    "annotation_sha256": "72aaeab54bb975521e785b71d3297b999548b6555d232a56778833d3905f5ccf",
+    "image_sha256": "d1b0060bbb29380ac956ae050b34f3460a544a87b85e9a11028780b5d5e49a08",
+    "method": "manual_visual_outline_proposals",
+    "polygon_count": 19,
+    "note": "Poivrons en caisse. Les contours elliptiques de certaines formes sont approximatifs ; tiges et grille à exclure.",
+    "independent_evaluation_ready": false
+  },
+  "ext023": {
+    "status": "draft_pending_user_review",
+    "annotation_path": "annotations/ext023.json",
+    "annotation_sha256": "14a484fe9bf1eaa16f4393a5033412a3b6ca1c3de2e0d1302d7272ceb3189558",
+    "image_sha256": "e36c701fe03f32e6f95e7939c213783c3fb97f536150c77c8985435ed1e35132",
+    "method": "manual_visual_outline_proposals",
+    "polygon_count": 23,
+    "note": "Poivrons nombreux en contact ; contours des formes longues dessinés, autres formes approximées. Vérifier les espaces de carton.",
+    "independent_evaluation_ready": false
+  },
+  "ext024": {
+    "status": "draft_pending_user_review",
+    "annotation_path": "annotations/ext024.json",
+    "annotation_sha256": "f68501fc9e0c4ef66e8af4b3f0055b4bfa9b80c49c050b486cbba67471017ea6",
+    "image_sha256": "02a1190802b37d18dc4a9ba229b6c0df66e45fafeeb7357d30692ddda298eeca",
+    "method": "manual_visual_outline_proposals",
+    "polygon_count": 22,
+    "note": "Poivrons rouges. Contours arrondis approximatifs, tiges et carton à vérifier.",
+    "independent_evaluation_ready": false
+  }
+}

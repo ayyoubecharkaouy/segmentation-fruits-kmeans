@@ -1,0 +1,15 @@
+{
+  "status": "downloaded_pending_review",
+  "target_count": 24,
+  "n_images": 24,
+  "source": "fruits-360/fruits-360-multi",
+  "independent_evaluation_ready": false,
+  "counts": {
+    "pomme": 8,
+    "banane": 8,
+    "poivron": 8
+  },
+  "exact_duplicates_skipped": [],
+  "failed_files": [],
+  "note": "Photos candidates : vérifier le contenu et les scènes, puis annoter avant toute évaluation indépendante."
+}

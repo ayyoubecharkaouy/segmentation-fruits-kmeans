@@ -1,0 +1,2229 @@
+{
+  "repository": "fruits-360/fruits-360-multi",
+  "commit": "d6b0f819d9df88620b907d170c6377b194bbe629",
+  "per_category": 8,
+  "target_count": 24,
+  "candidates": [
+    {
+      "category": "pomme",
+      "source_file": "test-multiple_fruits/apple_grape_1.jpg",
+      "git_blob_sha": "a41a85b4883bd0b5cedc7b64a88982ec07cdb785",
+      "source_url": "https://raw.githubusercontent.com/fruits-360/fruits-360-multi/d6b0f819d9df88620b907d170c6377b194bbe629/test-multiple_fruits/apple_grape_1.jpg"
+    },
+    {
+      "category": "pomme",
+      "source_file": "test-multiple_fruits/apple_168.JPG",
+      "git_blob_sha": "658b53082c0ad5830ca0e2543d9c912e2aad0420",
+      "source_url": "https://raw.githubusercontent.com/fruits-360/fruits-360-multi/d6b0f819d9df88620b907d170c6377b194bbe629/test-multiple_fruits/apple_168.JPG"
+    },
+    {
+      "category": "pomme",
+      "source_file": "test-multiple_fruits/apple_48.jpg",
+      "git_blob_sha": "016316dfe1fe5f2d4c71a0327465cdf337c54213",
+      "source_url": "https://raw.githubusercontent.com/fruits-360/fruits-360-multi/d6b0f819d9df88620b907d170c6377b194bbe629/test-multiple_fruits/apple_48.jpg"
+    },
+    {
+      "category": "pomme",
+      "source_file": "test-multiple_fruits/apple_93.JPG",
+      "git_blob_sha": "139eb7ff32039a19f9769ed5b08c7c6fb1ddd565",
+      "source_url": "https://raw.githubusercontent.com/fruits-360/fruits-360-multi/d6b0f819d9df88620b907d170c6377b194bbe629/test-multiple_fruits/apple_93.JPG"
+    },
+    {
+      "category": "pomme",
+      "source_file": "test-multiple_fruits/apple_181.JPG",
+      "git_blob_sha": "b96c0857508ff827a197752d08b6394c65c5a456",
+      "source_url": "https://raw.githubusercontent.com/fruits-360/fruits-360-multi/d6b0f819d9df88620b907d170c6377b194bbe629/test-multiple_fruits/apple_181.JPG"
+    },
+    {
+      "category": "pomme",
+      "source_file": "test-multiple_fruits/apple_carambola_kiwi_pomegranate.jpg",
+      "git_blob_sha": "f2104386b24d0baf22236c771cc9ef10712514d3",
+      "source_url": "https://raw.githubusercontent.com/fruits-360/fruits-360-multi/d6b0f819d9df88620b907d170c6377b194bbe629/test-multiple_fruits/apple_carambola_kiwi_pomegranate.jpg"
+    },
+    {
+      "category": "pomme",
+      "source_file": "test-multiple_fruits/apple_104.JPG",
+      "git_blob_sha": "4c314b575fcb9dc14b70398f3ad6b34bca99986a",
+      "source_url": "https://raw.githubusercontent.com/fruits-360/fruits-360-multi/d6b0f819d9df88620b907d170c6377b194bbe629/test-multiple_fruits/apple_104.JPG"
+    },
+    {
+      "category": "pomme",
+      "source_file": "test-multiple_fruits/apple_13.jpg",
+      "git_blob_sha": "c4b38b3e2413e06a6cb783ee3865681ee32b8428",
+      "source_url": "https://raw.githubusercontent.com/fruits-360/fruits-360-multi/d6b0f819d9df88620b907d170c6377b194bbe629/test-multiple_fruits/apple_13.jpg"
+    },
+    {
+      "category": "pomme",
+      "source_file": "test-multiple_fruits/apple_7.jpg",
+      "git_blob_sha": "a2ad9dbbae0a9362574ee7d31164c8cd4c6df032",
+      "source_url": "https://raw.githubusercontent.com/fruits-360/fruits-360-multi/d6b0f819d9df88620b907d170c6377b194bbe629/test-multiple_fruits/apple_7.jpg"
+    },
+    {
+      "category": "pomme",
+      "source_file": "test-multiple_fruits/apple_11.jpg",
+      "git_blob_sha": "93ebbc256f68b70562e6f166c9f36242095a3d79",
+      "source_url": "https://raw.githubusercontent.com/fruits-360/fruits-360-multi/d6b0f819d9df88620b907d170c6377b194bbe629/test-multiple_fruits/apple_11.jpg"
+    },
+    {
+      "category": "pomme",
+      "source_file": "test-multiple_fruits/apple_pear_quince_1.jpg",
+      "git_blob_sha": "3d07227567933ce851b6b46110233507e260a80f",
+      "source_url": "https://raw.githubusercontent.com/fruits-360/fruits-360-multi/d6b0f819d9df88620b907d170c6377b194bbe629/test-multiple_fruits/apple_pear_quince_1.jpg"
+    },
+    {
+      "category": "pomme",
+      "source_file": "test-multiple_fruits/apple_kiwi_tomato.jpg",
+      "git_blob_sha": "c9ab8817398c8b976094beef4d22e5d8f6daebc0",
+      "source_url": "https://raw.githubusercontent.com/fruits-360/fruits-360-multi/d6b0f819d9df88620b907d170c6377b194bbe629/test-multiple_fruits/apple_kiwi_tomato.jpg"
+    },
+    {
+      "category": "pomme",
+      "source_file": "test-multiple_fruits/apple_57.jpg",
+      "git_blob_sha": "e3df9f50b6787f09300828377fca3cbca0edfc8d",
+      "source_url": "https://raw.githubusercontent.com/fruits-360/fruits-360-multi/d6b0f819d9df88620b907d170c6377b194bbe629/test-multiple_fruits/apple_57.jpg"
+    },
+    {
+      "category": "pomme",
+      "source_file": "test-multiple_fruits/apple_169.JPG",
+      "git_blob_sha": "b217f06d60d9aac02d8f2400fa528cc15285ade2",
+      "source_url": "https://raw.githubusercontent.com/fruits-360/fruits-360-multi/d6b0f819d9df88620b907d170c6377b194bbe629/test-multiple_fruits/apple_169.JPG"
+    },
+    {
+      "category": "pomme",
+      "source_file": "test-multiple_fruits/apple_140.JPG",
+      "git_blob_sha": "55bd56f17295051733d5c700a92d32068bf9dd16",
+      "source_url": "https://raw.githubusercontent.com/fruits-360/fruits-360-multi/d6b0f819d9df88620b907d170c6377b194bbe629/test-multiple_fruits/apple_140.JPG"
+    },
+    {
+      "category": "pomme",
+      "source_file": "test-multiple_fruits/apple_177.JPG",
+      "git_blob_sha": "93a012e14246fc54d6d19cd05cc520c182d95820",
+      "source_url": "https://raw.githubusercontent.com/fruits-360/fruits-360-multi/d6b0f819d9df88620b907d170c6377b194bbe629/test-multiple_fruits/apple_177.JPG"
+    },
+    {
+      "category": "pomme",
+      "source_file": "test-multiple_fruits/apple_cherry.jpg",
+      "git_blob_sha": "2fdc6ec1e504dd4500589ee3e37bd0836c268bc8",
+      "source_url": "https://raw.githubusercontent.com/fruits-360/fruits-360-multi/d6b0f819d9df88620b907d170c6377b194bbe629/test-multiple_fruits/apple_cherry.jpg"
+    },
+    {
+      "category": "pomme",
+      "source_file": "test-multiple_fruits/apple_raspberry.jpg",
+      "git_blob_sha": "4658791482151ca869c90518ceaa40ceda214875",
+      "source_url": "https://raw.githubusercontent.com/fruits-360/fruits-360-multi/d6b0f819d9df88620b907d170c6377b194bbe629/test-multiple_fruits/apple_raspberry.jpg"
+    },
+    {
+      "category": "pomme",
+      "source_file": "test-multiple_fruits/apple_44.jpg",
+      "git_blob_sha": "25e43fc0b48d286381a8063b13de779a411727f4",
+      "source_url": "https://raw.githubusercontent.com/fruits-360/fruits-360-multi/d6b0f819d9df88620b907d170c6377b194bbe629/test-multiple_fruits/apple_44.jpg"
+    },
+    {
+      "category": "pomme",
+      "source_file": "test-multiple_fruits/apple_187.JPG",
+      "git_blob_sha": "0b310c8534e2db0fb7af6ff889dd8b0a8e4a1091",
+      "source_url": "https://raw.githubusercontent.com/fruits-360/fruits-360-multi/d6b0f819d9df88620b907d170c6377b194bbe629/test-multiple_fruits/apple_187.JPG"
+    },
+    {
+      "category": "pomme",
+      "source_file": "test-multiple_fruits/apple_208.JPG",
+      "git_blob_sha": "11cde09209b604568815aa347a8b70941c347ed7",
+      "source_url": "https://raw.githubusercontent.com/fruits-360/fruits-360-multi/d6b0f819d9df88620b907d170c6377b194bbe629/test-multiple_fruits/apple_208.JPG"
+    },
+    {
+      "category": "pomme",
+      "source_file": "test-multiple_fruits/apple_18.jpg",
+      "git_blob_sha": "e1580a2000a83d128a6be008d8f88de2fad9d3af",
+      "source_url": "https://raw.githubusercontent.com/fruits-360/fruits-360-multi/d6b0f819d9df88620b907d170c6377b194bbe629/test-multiple_fruits/apple_18.jpg"
+    },
+    {
+      "category": "pomme",
+      "source_file": "test-multiple_fruits/apple_tomato_1.jpg",
+      "git_blob_sha": "087b985f358b172aae3c1581a085956801940a25",
+      "source_url": "https://raw.githubusercontent.com/fruits-360/fruits-360-multi/d6b0f819d9df88620b907d170c6377b194bbe629/test-multiple_fruits/apple_tomato_1.jpg"
+    },
+    {
+      "category": "pomme",
+      "source_file": "test-multiple_fruits/apple_26.jpg",
+      "git_blob_sha": "9e4f95363d59b345f7ce05955b1a2a2189bbdbbd",
+      "source_url": "https://raw.githubusercontent.com/fruits-360/fruits-360-multi/d6b0f819d9df88620b907d170c6377b194bbe629/test-multiple_fruits/apple_26.jpg"
+    },
+    {
+      "category": "pomme",
+      "source_file": "test-multiple_fruits/apple_25.jpg",
+      "git_blob_sha": "8781cf03dedbc676f9b55ccd342f665a894a3eee",
+      "source_url": "https://raw.githubusercontent.com/fruits-360/fruits-360-multi/d6b0f819d9df88620b907d170c6377b194bbe629/test-multiple_fruits/apple_25.jpg"
+    },
+    {
+      "category": "pomme",
+      "source_file": "test-multiple_fruits/apple_86.jpg",
+      "git_blob_sha": "d8bd2afc36f742a2297fa4894f3a4b0b30531abb",
+      "source_url": "https://raw.githubusercontent.com/fruits-360/fruits-360-multi/d6b0f819d9df88620b907d170c6377b194bbe629/test-multiple_fruits/apple_86.jpg"
+    },
+    {
+      "category": "pomme",
+      "source_file": "test-multiple_fruits/apple_24.jpg",
+      "git_blob_sha": "8984e56508416272a69c996577945806e913aa9d",
+      "source_url": "https://raw.githubusercontent.com/fruits-360/fruits-360-multi/d6b0f819d9df88620b907d170c6377b194bbe629/test-multiple_fruits/apple_24.jpg"
+    },
+    {
+      "category": "pomme",
+      "source_file": "test-multiple_fruits/apple_orange_1.jpg",
+      "git_blob_sha": "0d7efb17dc0dc940ad85dd9bad8cd68b6039eae7",
+      "source_url": "https://raw.githubusercontent.com/fruits-360/fruits-360-multi/d6b0f819d9df88620b907d170c6377b194bbe629/test-multiple_fruits/apple_orange_1.jpg"
+    },
+    {
+      "category": "pomme",
+      "source_file": "test-multiple_fruits/apple_225.jpg",
+      "git_blob_sha": "a8beaede81d9b7711e4b30506610034608e5f65c",
+      "source_url": "https://raw.githubusercontent.com/fruits-360/fruits-360-multi/d6b0f819d9df88620b907d170c6377b194bbe629/test-multiple_fruits/apple_225.jpg"
+    },
+    {
+      "category": "pomme",
+      "source_file": "test-multiple_fruits/apple_49.jpg",
+      "git_blob_sha": "727e79f2697a443aa1fbafa4dc19731486e41ab0",
+      "source_url": "https://raw.githubusercontent.com/fruits-360/fruits-360-multi/d6b0f819d9df88620b907d170c6377b194bbe629/test-multiple_fruits/apple_49.jpg"
+    },
+    {
+      "category": "pomme",
+      "source_file": "test-multiple_fruits/apple_172.JPG",
+      "git_blob_sha": "c762943a2f2e8ddeadf485fe9b89df612c272fed",
+      "source_url": "https://raw.githubusercontent.com/fruits-360/fruits-360-multi/d6b0f819d9df88620b907d170c6377b194bbe629/test-multiple_fruits/apple_172.JPG"
+    },
+    {
+      "category": "pomme",
+      "source_file": "test-multiple_fruits/apple_81.jpg",
+      "git_blob_sha": "11437e052bae8618a259bf6bf1e6998fb55b26da",
+      "source_url": "https://raw.githubusercontent.com/fruits-360/fruits-360-multi/d6b0f819d9df88620b907d170c6377b194bbe629/test-multiple_fruits/apple_81.jpg"
+    },
+    {
+      "category": "pomme",
+      "source_file": "test-multiple_fruits/apple_120.JPG",
+      "git_blob_sha": "51f8bdb2239a8cf5ed354d21d68aac26fb8bc11a",
+      "source_url": "https://raw.githubusercontent.com/fruits-360/fruits-360-multi/d6b0f819d9df88620b907d170c6377b194bbe629/test-multiple_fruits/apple_120.JPG"
+    },
+    {
+      "category": "pomme",
+      "source_file": "test-multiple_fruits/apple_201.JPG",
+      "git_blob_sha": "7d71fc5fce95be7ef8ebe3f076f53d996aee082f",
+      "source_url": "https://raw.githubusercontent.com/fruits-360/fruits-360-multi/d6b0f819d9df88620b907d170c6377b194bbe629/test-multiple_fruits/apple_201.JPG"
+    },
+    {
+      "category": "pomme",
+      "source_file": "test-multiple_fruits/apple_138.JPG",
+      "git_blob_sha": "00e88885d40df55292819f80a0f8551400d9084b",
+      "source_url": "https://raw.githubusercontent.com/fruits-360/fruits-360-multi/d6b0f819d9df88620b907d170c6377b194bbe629/test-multiple_fruits/apple_138.JPG"
+    },
+    {
+      "category": "pomme",
+      "source_file": "test-multiple_fruits/apple_134.JPG",
+      "git_blob_sha": "ec655a83734a1bf65ce765ae982fa3c5bae7623d",
+      "source_url": "https://raw.githubusercontent.com/fruits-360/fruits-360-multi/d6b0f819d9df88620b907d170c6377b194bbe629/test-multiple_fruits/apple_134.JPG"
+    },
+    {
+      "category": "pomme",
+      "source_file": "test-multiple_fruits/apple_182.JPG",
+      "git_blob_sha": "207b965cd920bcbae3113c9072620121a127255c",
+      "source_url": "https://raw.githubusercontent.com/fruits-360/fruits-360-multi/d6b0f819d9df88620b907d170c6377b194bbe629/test-multiple_fruits/apple_182.JPG"
+    },
+    {
+      "category": "pomme",
+      "source_file": "test-multiple_fruits/apple_158.JPG",
+      "git_blob_sha": "180faf8a0cebdcdd5f10d51b91e535250f342185",
+      "source_url": "https://raw.githubusercontent.com/fruits-360/fruits-360-multi/d6b0f819d9df88620b907d170c6377b194bbe629/test-multiple_fruits/apple_158.JPG"
+    },
+    {
+      "category": "pomme",
+      "source_file": "test-multiple_fruits/apple_68.jpg",
+      "git_blob_sha": "9bbcfa896a371eea6052f2def86af8c6b4ccae9b",
+      "source_url": "https://raw.githubusercontent.com/fruits-360/fruits-360-multi/d6b0f819d9df88620b907d170c6377b194bbe629/test-multiple_fruits/apple_68.jpg"
+    },
+    {
+      "category": "pomme",
+      "source_file": "test-multiple_fruits/apple_orange_5.JPG",
+      "git_blob_sha": "f9b7fc01b5c2af8bc77c5c56689aa933cc4e4a1d",
+      "source_url": "https://raw.githubusercontent.com/fruits-360/fruits-360-multi/d6b0f819d9df88620b907d170c6377b194bbe629/test-multiple_fruits/apple_orange_5.JPG"
+    },
+    {
+      "category": "pomme",
+      "source_file": "test-multiple_fruits/apple_peach.jpg",
+      "git_blob_sha": "be86abcac4fc8d66d842544fe4197e874b62a70e",
+      "source_url": "https://raw.githubusercontent.com/fruits-360/fruits-360-multi/d6b0f819d9df88620b907d170c6377b194bbe629/test-multiple_fruits/apple_peach.jpg"
+    },
+    {
+      "category": "pomme",
+      "source_file": "test-multiple_fruits/apple_6.jpg",
+      "git_blob_sha": "7777018e1e668db0a9f54f0f3944e18b6b867563",
+      "source_url": "https://raw.githubusercontent.com/fruits-360/fruits-360-multi/d6b0f819d9df88620b907d170c6377b194bbe629/test-multiple_fruits/apple_6.jpg"
+    },
+    {
+      "category": "pomme",
+      "source_file": "test-multiple_fruits/apple_66.jpg",
+      "git_blob_sha": "b01fc1fc168f702120303067adf1ff57a6a4540c",
+      "source_url": "https://raw.githubusercontent.com/fruits-360/fruits-360-multi/d6b0f819d9df88620b907d170c6377b194bbe629/test-multiple_fruits/apple_66.jpg"
+    },
+    {
+      "category": "pomme",
+      "source_file": "test-multiple_fruits/apple_59.jpg",
+      "git_blob_sha": "050349898a9c187f7d8c300281c81ac377568daf",
+      "source_url": "https://raw.githubusercontent.com/fruits-360/fruits-360-multi/d6b0f819d9df88620b907d170c6377b194bbe629/test-multiple_fruits/apple_59.jpg"
+    },
+    {
+      "category": "pomme",
+      "source_file": "test-multiple_fruits/apple_69.jpg",
+      "git_blob_sha": "f9c07cac1d55a651ce00e2e0605d24f3d1a1ca05",
+      "source_url": "https://raw.githubusercontent.com/fruits-360/fruits-360-multi/d6b0f819d9df88620b907d170c6377b194bbe629/test-multiple_fruits/apple_69.jpg"
+    },
+    {
+      "category": "pomme",
+      "source_file": "test-multiple_fruits/apple_peach_1.jpg",
+      "git_blob_sha": "efcd19bad319721e5af2b4ffa914b8b93224c575",
+      "source_url": "https://raw.githubusercontent.com/fruits-360/fruits-360-multi/d6b0f819d9df88620b907d170c6377b194bbe629/test-multiple_fruits/apple_peach_1.jpg"
+    },
+    {
+      "category": "pomme",
+      "source_file": "test-multiple_fruits/apple_17.jpg",
+      "git_blob_sha": "b9fb1b30312c9c3a4fa665dd0b8accdb758d876e",
+      "source_url": "https://raw.githubusercontent.com/fruits-360/fruits-360-multi/d6b0f819d9df88620b907d170c6377b194bbe629/test-multiple_fruits/apple_17.jpg"
+    },
+    {
+      "category": "pomme",
+      "source_file": "test-multiple_fruits/apple_101.JPG",
+      "git_blob_sha": "f5fcd15312a48c932d1197428d91486ffd2d6c7f",
+      "source_url": "https://raw.githubusercontent.com/fruits-360/fruits-360-multi/d6b0f819d9df88620b907d170c6377b194bbe629/test-multiple_fruits/apple_101.JPG"
+    },
+    {
+      "category": "pomme",
+      "source_file": "test-multiple_fruits/apple_112.JPG",
+      "git_blob_sha": "a5ee5856c7b280caa33c205309e28623f2fa51dd",
+      "source_url": "https://raw.githubusercontent.com/fruits-360/fruits-360-multi/d6b0f819d9df88620b907d170c6377b194bbe629/test-multiple_fruits/apple_112.JPG"
+    },
+    {
+      "category": "pomme",
+      "source_file": "test-multiple_fruits/apple_198.JPG",
+      "git_blob_sha": "a56bdb2bd06a57181dbed5de83b83523faed6feb",
+      "source_url": "https://raw.githubusercontent.com/fruits-360/fruits-360-multi/d6b0f819d9df88620b907d170c6377b194bbe629/test-multiple_fruits/apple_198.JPG"
+    },
+    {
+      "category": "pomme",
+      "source_file": "test-multiple_fruits/apple_173.JPG",
+      "git_blob_sha": "4b4f33ffbd485978d41dfa6c451074b06abf982b",
+      "source_url": "https://raw.githubusercontent.com/fruits-360/fruits-360-multi/d6b0f819d9df88620b907d170c6377b194bbe629/test-multiple_fruits/apple_173.JPG"
+    },
+    {
+      "category": "pomme",
+      "source_file": "test-multiple_fruits/apple_151.JPG",
+      "git_blob_sha": "5f55ee8612883696c627e9e626f04e4be62e6d7f",
+      "source_url": "https://raw.githubusercontent.com/fruits-360/fruits-360-multi/d6b0f819d9df88620b907d170c6377b194bbe629/test-multiple_fruits/apple_151.JPG"
+    },
+    {
+      "category": "pomme",
+      "source_file": "test-multiple_fruits/apple_pear_13.jpg",
+      "git_blob_sha": "17a0b09aaadfae61396436328567ba560ee0eb5e",
+      "source_url": "https://raw.githubusercontent.com/fruits-360/fruits-360-multi/d6b0f819d9df88620b907d170c6377b194bbe629/test-multiple_fruits/apple_pear_13.jpg"
+    },
+    {
+      "category": "pomme",
+      "source_file": "test-multiple_fruits/apple_214.JPG",
+      "git_blob_sha": "a7bb016082a7729852d8e158845c57c7a2a9c283",
+      "source_url": "https://raw.githubusercontent.com/fruits-360/fruits-360-multi/d6b0f819d9df88620b907d170c6377b194bbe629/test-multiple_fruits/apple_214.JPG"
+    },
+    {
+      "category": "pomme",
+      "source_file": "test-multiple_fruits/apple_175.JPG",
+      "git_blob_sha": "7c69492335befb5296a990021eacf23e4256af35",
+      "source_url": "https://raw.githubusercontent.com/fruits-360/fruits-360-multi/d6b0f819d9df88620b907d170c6377b194bbe629/test-multiple_fruits/apple_175.JPG"
+    },
+    {
+      "category": "pomme",
+      "source_file": "test-multiple_fruits/apple_quince_1.jpg",
+      "git_blob_sha": "aa5433f5c7dc6b86909e509d41a13aed40e10c69",
+      "source_url": "https://raw.githubusercontent.com/fruits-360/fruits-360-multi/d6b0f819d9df88620b907d170c6377b194bbe629/test-multiple_fruits/apple_quince_1.jpg"
+    },
+    {
+      "category": "pomme",
+      "source_file": "test-multiple_fruits/apple_peach_2.jpg",
+      "git_blob_sha": "353c5fcb4664e7e3438dc77e496e6e582faca5d0",
+      "source_url": "https://raw.githubusercontent.com/fruits-360/fruits-360-multi/d6b0f819d9df88620b907d170c6377b194bbe629/test-multiple_fruits/apple_peach_2.jpg"
+    },
+    {
+      "category": "pomme",
+      "source_file": "test-multiple_fruits/apple_144.JPG",
+      "git_blob_sha": "2acadec97ec0420bc61f1bf4fd1a32f9ff933c3e",
+      "source_url": "https://raw.githubusercontent.com/fruits-360/fruits-360-multi/d6b0f819d9df88620b907d170c6377b194bbe629/test-multiple_fruits/apple_144.JPG"
+    },
+    {
+      "category": "pomme",
+      "source_file": "test-multiple_fruits/apple_162.JPG",
+      "git_blob_sha": "1741bc754ab0fbd8b2f5400277d223de220edd8e",
+      "source_url": "https://raw.githubusercontent.com/fruits-360/fruits-360-multi/d6b0f819d9df88620b907d170c6377b194bbe629/test-multiple_fruits/apple_162.JPG"
+    },
+    {
+      "category": "pomme",
+      "source_file": "test-multiple_fruits/apple_217.jpg",
+      "git_blob_sha": "b85ff1c2ba3d2c5cefdcfe53fefb7c04a1a5cd36",
+      "source_url": "https://raw.githubusercontent.com/fruits-360/fruits-360-multi/d6b0f819d9df88620b907d170c6377b194bbe629/test-multiple_fruits/apple_217.jpg"
+    },
+    {
+      "category": "pomme",
+      "source_file": "test-multiple_fruits/apple_189.JPG",
+      "git_blob_sha": "eb935a83e8ea70accfa94fc7adeba37155a5ac0f",
+      "source_url": "https://raw.githubusercontent.com/fruits-360/fruits-360-multi/d6b0f819d9df88620b907d170c6377b194bbe629/test-multiple_fruits/apple_189.JPG"
+    },
+    {
+      "category": "pomme",
+      "source_file": "test-multiple_fruits/apple_hazelnut.jpg",
+      "git_blob_sha": "427b8c86646904403ec2ae70c0c1963a1bfd2888",
+      "source_url": "https://raw.githubusercontent.com/fruits-360/fruits-360-multi/d6b0f819d9df88620b907d170c6377b194bbe629/test-multiple_fruits/apple_hazelnut.jpg"
+    },
+    {
+      "category": "pomme",
+      "source_file": "test-multiple_fruits/apple_peach_pear_plum_tomato.jpg",
+      "git_blob_sha": "daebf90d7748b82c4083c26f39c4595cc544c6d3",
+      "source_url": "https://raw.githubusercontent.com/fruits-360/fruits-360-multi/d6b0f819d9df88620b907d170c6377b194bbe629/test-multiple_fruits/apple_peach_pear_plum_tomato.jpg"
+    },
+    {
+      "category": "pomme",
+      "source_file": "test-multiple_fruits/apple_148.JPG",
+      "git_blob_sha": "9c24e8eb67f5a1bcafcdfdbc1e8f40b1ff1aca4b",
+      "source_url": "https://raw.githubusercontent.com/fruits-360/fruits-360-multi/d6b0f819d9df88620b907d170c6377b194bbe629/test-multiple_fruits/apple_148.JPG"
+    },
+    {
+      "category": "pomme",
+      "source_file": "test-multiple_fruits/apple_130.JPG",
+      "git_blob_sha": "d93efbbf0493cac0bdab56d1d212dec1a8f35b9c",
+      "source_url": "https://raw.githubusercontent.com/fruits-360/fruits-360-multi/d6b0f819d9df88620b907d170c6377b194bbe629/test-multiple_fruits/apple_130.JPG"
+    },
+    {
+      "category": "pomme",
+      "source_file": "test-multiple_fruits/apple_53.jpg",
+      "git_blob_sha": "e5913f43cfd65adaa7d0f5558b997a83fff9c0ee",
+      "source_url": "https://raw.githubusercontent.com/fruits-360/fruits-360-multi/d6b0f819d9df88620b907d170c6377b194bbe629/test-multiple_fruits/apple_53.jpg"
+    },
+    {
+      "category": "pomme",
+      "source_file": "test-multiple_fruits/apple_36.jpg",
+      "git_blob_sha": "033ed3809c2b9af1ba6989ca31c4c5bf3d25d4bc",
+      "source_url": "https://raw.githubusercontent.com/fruits-360/fruits-360-multi/d6b0f819d9df88620b907d170c6377b194bbe629/test-multiple_fruits/apple_36.jpg"
+    },
+    {
+      "category": "pomme",
+      "source_file": "test-multiple_fruits/apple_223.jpg",
+      "git_blob_sha": "047d42279a876ea2373fd2c98d860e1f2e22fe71",
+      "source_url": "https://raw.githubusercontent.com/fruits-360/fruits-360-multi/d6b0f819d9df88620b907d170c6377b194bbe629/test-multiple_fruits/apple_223.jpg"
+    },
+    {
+      "category": "pomme",
+      "source_file": "test-multiple_fruits/apple_171.JPG",
+      "git_blob_sha": "decaa18844bd210a7753e788dac5d7856c8c46a5",
+      "source_url": "https://raw.githubusercontent.com/fruits-360/fruits-360-multi/d6b0f819d9df88620b907d170c6377b194bbe629/test-multiple_fruits/apple_171.JPG"
+    },
+    {
+      "category": "pomme",
+      "source_file": "test-multiple_fruits/apple_170.JPG",
+      "git_blob_sha": "20f2d6818d43384e2d71b9e92431106d0596e58f",
+      "source_url": "https://raw.githubusercontent.com/fruits-360/fruits-360-multi/d6b0f819d9df88620b907d170c6377b194bbe629/test-multiple_fruits/apple_170.JPG"
+    },
+    {
+      "category": "pomme",
+      "source_file": "test-multiple_fruits/apple_221.jpg",
+      "git_blob_sha": "3413a96648e625f1cb9de26ec4a5138758dfff02",
+      "source_url": "https://raw.githubusercontent.com/fruits-360/fruits-360-multi/d6b0f819d9df88620b907d170c6377b194bbe629/test-multiple_fruits/apple_221.jpg"
+    },
+    {
+      "category": "pomme",
+      "source_file": "test-multiple_fruits/apple_28.jpg",
+      "git_blob_sha": "af4fed1e8f74ff6f919a94bf334ca0dbcfa4fa7d",
+      "source_url": "https://raw.githubusercontent.com/fruits-360/fruits-360-multi/d6b0f819d9df88620b907d170c6377b194bbe629/test-multiple_fruits/apple_28.jpg"
+    },
+    {
+      "category": "pomme",
+      "source_file": "test-multiple_fruits/apple_apricot_peach_peach(flat)_pear_plum_pomegranate_3.jpg",
+      "git_blob_sha": "98fcaa7f682d6118768e90b88d1e82bd3e5a102d",
+      "source_url": "https://raw.githubusercontent.com/fruits-360/fruits-360-multi/d6b0f819d9df88620b907d170c6377b194bbe629/test-multiple_fruits/apple_apricot_peach_peach%28flat%29_pear_plum_pomegranate_3.jpg"
+    },
+    {
+      "category": "pomme",
+      "source_file": "test-multiple_fruits/apple_pear_7.jpg",
+      "git_blob_sha": "61b44b29ca32b4be0184aef4a143f57e123f5448",
+      "source_url": "https://raw.githubusercontent.com/fruits-360/fruits-360-multi/d6b0f819d9df88620b907d170c6377b194bbe629/test-multiple_fruits/apple_pear_7.jpg"
+    },
+    {
+      "category": "pomme",
+      "source_file": "test-multiple_fruits/apple_87.jpg",
+      "git_blob_sha": "8d375ab815e5cc2290343346eda1881a5dcf3b6d",
+      "source_url": "https://raw.githubusercontent.com/fruits-360/fruits-360-multi/d6b0f819d9df88620b907d170c6377b194bbe629/test-multiple_fruits/apple_87.jpg"
+    },
+    {
+      "category": "pomme",
+      "source_file": "test-multiple_fruits/apple_126.JPG",
+      "git_blob_sha": "8af3c8838aac45c242050a8f99078df5a1b44eca",
+      "source_url": "https://raw.githubusercontent.com/fruits-360/fruits-360-multi/d6b0f819d9df88620b907d170c6377b194bbe629/test-multiple_fruits/apple_126.JPG"
+    },
+    {
+      "category": "pomme",
+      "source_file": "test-multiple_fruits/apple_12.jpg",
+      "git_blob_sha": "60882b0748fccbf1472d010080fb7a26b0c8145f",
+      "source_url": "https://raw.githubusercontent.com/fruits-360/fruits-360-multi/d6b0f819d9df88620b907d170c6377b194bbe629/test-multiple_fruits/apple_12.jpg"
+    },
+    {
+      "category": "pomme",
+      "source_file": "test-multiple_fruits/apple_96.JPG",
+      "git_blob_sha": "54963da6107e1d64f7e2589995d9b3d34ee2474f",
+      "source_url": "https://raw.githubusercontent.com/fruits-360/fruits-360-multi/d6b0f819d9df88620b907d170c6377b194bbe629/test-multiple_fruits/apple_96.JPG"
+    },
+    {
+      "category": "pomme",
+      "source_file": "test-multiple_fruits/apple_204.JPG",
+      "git_blob_sha": "eb55f667aed5c59274ed576d9fca0e22de04339d",
+      "source_url": "https://raw.githubusercontent.com/fruits-360/fruits-360-multi/d6b0f819d9df88620b907d170c6377b194bbe629/test-multiple_fruits/apple_204.JPG"
+    },
+    {
+      "category": "pomme",
+      "source_file": "test-multiple_fruits/apple_orange_4.jpg",
+      "git_blob_sha": "543585adc50913090f48b671e6daaced60cf760f",
+      "source_url": "https://raw.githubusercontent.com/fruits-360/fruits-360-multi/d6b0f819d9df88620b907d170c6377b194bbe629/test-multiple_fruits/apple_orange_4.jpg"
+    },
+    {
+      "category": "pomme",
+      "source_file": "test-multiple_fruits/apple_pear_zucchini_1.jpg",
+      "git_blob_sha": "e7e0e3486dbf45a9aeebecdfbc0c739b43f69c07",
+      "source_url": "https://raw.githubusercontent.com/fruits-360/fruits-360-multi/d6b0f819d9df88620b907d170c6377b194bbe629/test-multiple_fruits/apple_pear_zucchini_1.jpg"
+    },
+    {
+      "category": "pomme",
+      "source_file": "test-multiple_fruits/apple_90.JPG",
+      "git_blob_sha": "a091b1f804386e54dd882b1911ad8b4ee3bb61fa",
+      "source_url": "https://raw.githubusercontent.com/fruits-360/fruits-360-multi/d6b0f819d9df88620b907d170c6377b194bbe629/test-multiple_fruits/apple_90.JPG"
+    },
+    {
+      "category": "pomme",
+      "source_file": "test-multiple_fruits/apple_98.JPG",
+      "git_blob_sha": "28b72b3ee0fddae51a7a12db75f676193b2114b1",
+      "source_url": "https://raw.githubusercontent.com/fruits-360/fruits-360-multi/d6b0f819d9df88620b907d170c6377b194bbe629/test-multiple_fruits/apple_98.JPG"
+    },
+    {
+      "category": "pomme",
+      "source_file": "test-multiple_fruits/apple_88.JPG",
+      "git_blob_sha": "038e512bd603cf60493cbc93b0e8e4b9b833d53c",
+      "source_url": "https://raw.githubusercontent.com/fruits-360/fruits-360-multi/d6b0f819d9df88620b907d170c6377b194bbe629/test-multiple_fruits/apple_88.JPG"
+    },
+    {
+      "category": "pomme",
+      "source_file": "test-multiple_fruits/apple_95.JPG",
+      "git_blob_sha": "57da221ff07f6143cab9b7f47a6a39ecfdd1b152",
+      "source_url": "https://raw.githubusercontent.com/fruits-360/fruits-360-multi/d6b0f819d9df88620b907d170c6377b194bbe629/test-multiple_fruits/apple_95.JPG"
+    },
+    {
+      "category": "pomme",
+      "source_file": "test-multiple_fruits/apple_42.jpg",
+      "git_blob_sha": "f44f9bd0312808743a6e279bf2a444a5e0831444",
+      "source_url": "https://raw.githubusercontent.com/fruits-360/fruits-360-multi/d6b0f819d9df88620b907d170c6377b194bbe629/test-multiple_fruits/apple_42.jpg"
+    },
+    {
+      "category": "pomme",
+      "source_file": "test-multiple_fruits/apple_191.JPG",
+      "git_blob_sha": "18b4a77d5c78b0ebff66d57d0210d87552ec5059",
+      "source_url": "https://raw.githubusercontent.com/fruits-360/fruits-360-multi/d6b0f819d9df88620b907d170c6377b194bbe629/test-multiple_fruits/apple_191.JPG"
+    },
+    {
+      "category": "pomme",
+      "source_file": "test-multiple_fruits/apple_89.JPG",
+      "git_blob_sha": "49ecf4a42956867267d5980e6eecdb69a7bb3b65",
+      "source_url": "https://raw.githubusercontent.com/fruits-360/fruits-360-multi/d6b0f819d9df88620b907d170c6377b194bbe629/test-multiple_fruits/apple_89.JPG"
+    },
+    {
+      "category": "pomme",
+      "source_file": "test-multiple_fruits/apple_65.jpg",
+      "git_blob_sha": "f5f9791ee7a9295bfe12a85920f0e10c25d264e8",
+      "source_url": "https://raw.githubusercontent.com/fruits-360/fruits-360-multi/d6b0f819d9df88620b907d170c6377b194bbe629/test-multiple_fruits/apple_65.jpg"
+    },
+    {
+      "category": "pomme",
+      "source_file": "test-multiple_fruits/apple_23.jpg",
+      "git_blob_sha": "4e2138df1824988ea4a7946cc69b6bbc968b7a73",
+      "source_url": "https://raw.githubusercontent.com/fruits-360/fruits-360-multi/d6b0f819d9df88620b907d170c6377b194bbe629/test-multiple_fruits/apple_23.jpg"
+    },
+    {
+      "category": "pomme",
+      "source_file": "test-multiple_fruits/apple_156.JPG",
+      "git_blob_sha": "2dbc1fb2f7207e35d36a9cbe5203d0718a78b1c3",
+      "source_url": "https://raw.githubusercontent.com/fruits-360/fruits-360-multi/d6b0f819d9df88620b907d170c6377b194bbe629/test-multiple_fruits/apple_156.JPG"
+    },
+    {
+      "category": "pomme",
+      "source_file": "test-multiple_fruits/apple_106.JPG",
+      "git_blob_sha": "2173055e5c2f0a1ed445e1f256a9bd43a063155c",
+      "source_url": "https://raw.githubusercontent.com/fruits-360/fruits-360-multi/d6b0f819d9df88620b907d170c6377b194bbe629/test-multiple_fruits/apple_106.JPG"
+    },
+    {
+      "category": "pomme",
+      "source_file": "test-multiple_fruits/apple_219.jpg",
+      "git_blob_sha": "e0c6c4a0a5db4a20c31aff29e3fdf1ac965b65b4",
+      "source_url": "https://raw.githubusercontent.com/fruits-360/fruits-360-multi/d6b0f819d9df88620b907d170c6377b194bbe629/test-multiple_fruits/apple_219.jpg"
+    },
+    {
+      "category": "pomme",
+      "source_file": "test-multiple_fruits/apple_199.JPG",
+      "git_blob_sha": "2310deaa67b8b65587f6521a4755d1489756579c",
+      "source_url": "https://raw.githubusercontent.com/fruits-360/fruits-360-multi/d6b0f819d9df88620b907d170c6377b194bbe629/test-multiple_fruits/apple_199.JPG"
+    },
+    {
+      "category": "pomme",
+      "source_file": "test-multiple_fruits/apple_174.JPG",
+      "git_blob_sha": "1b95cd02c9d42da48da40d3b419532f9493a45a6",
+      "source_url": "https://raw.githubusercontent.com/fruits-360/fruits-360-multi/d6b0f819d9df88620b907d170c6377b194bbe629/test-multiple_fruits/apple_174.JPG"
+    },
+    {
+      "category": "pomme",
+      "source_file": "test-multiple_fruits/apple_111.JPG",
+      "git_blob_sha": "956a172b23a8394888a3a63dbc2d33a7d9d07d92",
+      "source_url": "https://raw.githubusercontent.com/fruits-360/fruits-360-multi/d6b0f819d9df88620b907d170c6377b194bbe629/test-multiple_fruits/apple_111.JPG"
+    },
+    {
+      "category": "pomme",
+      "source_file": "test-multiple_fruits/apple_149.JPG",
+      "git_blob_sha": "c07c9caec43efa8e1bd0b21e3b05694b29414586",
+      "source_url": "https://raw.githubusercontent.com/fruits-360/fruits-360-multi/d6b0f819d9df88620b907d170c6377b194bbe629/test-multiple_fruits/apple_149.JPG"
+    },
+    {
+      "category": "pomme",
+      "source_file": "test-multiple_fruits/apple_213.JPG",
+      "git_blob_sha": "a8b8a206353512e387b752996ba56906959e1e0d",
+      "source_url": "https://raw.githubusercontent.com/fruits-360/fruits-360-multi/d6b0f819d9df88620b907d170c6377b194bbe629/test-multiple_fruits/apple_213.JPG"
+    },
+    {
+      "category": "pomme",
+      "source_file": "test-multiple_fruits/apple_pear_5.jpg",
+      "git_blob_sha": "811e4252fd294124a830132b40f94e6111f60e56",
+      "source_url": "https://raw.githubusercontent.com/fruits-360/fruits-360-multi/d6b0f819d9df88620b907d170c6377b194bbe629/test-multiple_fruits/apple_pear_5.jpg"
+    },
+    {
+      "category": "pomme",
+      "source_file": "test-multiple_fruits/apple_56.jpg",
+      "git_blob_sha": "822891ced9b4230e5fc21422550bb39169d460e2",
+      "source_url": "https://raw.githubusercontent.com/fruits-360/fruits-360-multi/d6b0f819d9df88620b907d170c6377b194bbe629/test-multiple_fruits/apple_56.jpg"
+    },
+    {
+      "category": "pomme",
+      "source_file": "test-multiple_fruits/apple_41.jpg",
+      "git_blob_sha": "cc8783f33f7df60219a0e2a208be86fcfa1d91d3",
+      "source_url": "https://raw.githubusercontent.com/fruits-360/fruits-360-multi/d6b0f819d9df88620b907d170c6377b194bbe629/test-multiple_fruits/apple_41.jpg"
+    },
+    {
+      "category": "pomme",
+      "source_file": "test-multiple_fruits/apple_pear_8.jpg",
+      "git_blob_sha": "c42752c8cced973dbe39e1e77649258f8b3256fd",
+      "source_url": "https://raw.githubusercontent.com/fruits-360/fruits-360-multi/d6b0f819d9df88620b907d170c6377b194bbe629/test-multiple_fruits/apple_pear_8.jpg"
+    },
+    {
+      "category": "pomme",
+      "source_file": "test-multiple_fruits/apple_133.JPG",
+      "git_blob_sha": "9f180cf55f9dbeb2f1280c0d2bfe781d7bc1371b",
+      "source_url": "https://raw.githubusercontent.com/fruits-360/fruits-360-multi/d6b0f819d9df88620b907d170c6377b194bbe629/test-multiple_fruits/apple_133.JPG"
+    },
+    {
+      "category": "pomme",
+      "source_file": "test-multiple_fruits/apple_167.JPG",
+      "git_blob_sha": "ceda582dab427ed7e52692c61f7842ef47bbfc59",
+      "source_url": "https://raw.githubusercontent.com/fruits-360/fruits-360-multi/d6b0f819d9df88620b907d170c6377b194bbe629/test-multiple_fruits/apple_167.JPG"
+    },
+    {
+      "category": "pomme",
+      "source_file": "test-multiple_fruits/apple_pear_12.jpg",
+      "git_blob_sha": "627b60e4cb16ee0f612f3055ba9b5cf4648edcaf",
+      "source_url": "https://raw.githubusercontent.com/fruits-360/fruits-360-multi/d6b0f819d9df88620b907d170c6377b194bbe629/test-multiple_fruits/apple_pear_12.jpg"
+    },
+    {
+      "category": "pomme",
+      "source_file": "test-multiple_fruits/apple_pear_1.jpg",
+      "git_blob_sha": "8d31552a24654ab6aa88794c34e03a80fb6308a0",
+      "source_url": "https://raw.githubusercontent.com/fruits-360/fruits-360-multi/d6b0f819d9df88620b907d170c6377b194bbe629/test-multiple_fruits/apple_pear_1.jpg"
+    },
+    {
+      "category": "pomme",
+      "source_file": "test-multiple_fruits/apple_47.jpg",
+      "git_blob_sha": "5603f49afef8d35100e41af641035e3dc8965dad",
+      "source_url": "https://raw.githubusercontent.com/fruits-360/fruits-360-multi/d6b0f819d9df88620b907d170c6377b194bbe629/test-multiple_fruits/apple_47.jpg"
+    },
+    {
+      "category": "pomme",
+      "source_file": "test-multiple_fruits/apple_85.jpg",
+      "git_blob_sha": "ab8c0f8303a1189eef22e4ea8fa646d313dec74e",
+      "source_url": "https://raw.githubusercontent.com/fruits-360/fruits-360-multi/d6b0f819d9df88620b907d170c6377b194bbe629/test-multiple_fruits/apple_85.jpg"
+    },
+    {
+      "category": "pomme",
+      "source_file": "test-multiple_fruits/apple_200.JPG",
+      "git_blob_sha": "7b01fded5b4e0cff9721eb26928270ca95395207",
+      "source_url": "https://raw.githubusercontent.com/fruits-360/fruits-360-multi/d6b0f819d9df88620b907d170c6377b194bbe629/test-multiple_fruits/apple_200.JPG"
+    },
+    {
+      "category": "pomme",
+      "source_file": "test-multiple_fruits/apple_37.jpg",
+      "git_blob_sha": "b4749e9db2e3e916750e8c4e897fef75339c4a01",
+      "source_url": "https://raw.githubusercontent.com/fruits-360/fruits-360-multi/d6b0f819d9df88620b907d170c6377b194bbe629/test-multiple_fruits/apple_37.jpg"
+    },
+    {
+      "category": "pomme",
+      "source_file": "test-multiple_fruits/apple_nut_2.jpg.JPG",
+      "git_blob_sha": "f8c4f542b450e31e3040df69975888d68a67709f",
+      "source_url": "https://raw.githubusercontent.com/fruits-360/fruits-360-multi/d6b0f819d9df88620b907d170c6377b194bbe629/test-multiple_fruits/apple_nut_2.jpg.JPG"
+    },
+    {
+      "category": "pomme",
+      "source_file": "test-multiple_fruits/apple_34.jpg",
+      "git_blob_sha": "0f3912f83169e92e212943f877b3625d7206228e",
+      "source_url": "https://raw.githubusercontent.com/fruits-360/fruits-360-multi/d6b0f819d9df88620b907d170c6377b194bbe629/test-multiple_fruits/apple_34.jpg"
+    },
+    {
+      "category": "pomme",
+      "source_file": "test-multiple_fruits/apple_67.jpg",
+      "git_blob_sha": "370a0d81e6d0b586fd65621f7903b69559821c43",
+      "source_url": "https://raw.githubusercontent.com/fruits-360/fruits-360-multi/d6b0f819d9df88620b907d170c6377b194bbe629/test-multiple_fruits/apple_67.jpg"
+    },
+    {
+      "category": "pomme",
+      "source_file": "test-multiple_fruits/apple_131.JPG",
+      "git_blob_sha": "cc19db0818b356561df7b0108d1abb215ffe0bcd",
+      "source_url": "https://raw.githubusercontent.com/fruits-360/fruits-360-multi/d6b0f819d9df88620b907d170c6377b194bbe629/test-multiple_fruits/apple_131.JPG"
+    },
+    {
+      "category": "pomme",
+      "source_file": "test-multiple_fruits/apple_147.JPG",
+      "git_blob_sha": "acf759b3329ef7b40744868c076cfd7d3d7f7f05",
+      "source_url": "https://raw.githubusercontent.com/fruits-360/fruits-360-multi/d6b0f819d9df88620b907d170c6377b194bbe629/test-multiple_fruits/apple_147.JPG"
+    },
+    {
+      "category": "pomme",
+      "source_file": "test-multiple_fruits/apple_54.jpg",
+      "git_blob_sha": "0eb67628405e115d91849fe66a9056da83c2d401",
+      "source_url": "https://raw.githubusercontent.com/fruits-360/fruits-360-multi/d6b0f819d9df88620b907d170c6377b194bbe629/test-multiple_fruits/apple_54.jpg"
+    },
+    {
+      "category": "pomme",
+      "source_file": "test-multiple_fruits/apple_165.JPG",
+      "git_blob_sha": "b93adafc4bcb39befd0bfd303fc05a0f6d7900ec",
+      "source_url": "https://raw.githubusercontent.com/fruits-360/fruits-360-multi/d6b0f819d9df88620b907d170c6377b194bbe629/test-multiple_fruits/apple_165.JPG"
+    },
+    {
+      "category": "pomme",
+      "source_file": "test-multiple_fruits/apple_209.JPG",
+      "git_blob_sha": "f9cf5088a9a562f763264e5ffbd4238bb44e9406",
+      "source_url": "https://raw.githubusercontent.com/fruits-360/fruits-360-multi/d6b0f819d9df88620b907d170c6377b194bbe629/test-multiple_fruits/apple_209.JPG"
+    },
+    {
+      "category": "pomme",
+      "source_file": "test-multiple_fruits/apple_159.JPG",
+      "git_blob_sha": "2897dc024c7bdc41225175fac6bffb6a2d1220df",
+      "source_url": "https://raw.githubusercontent.com/fruits-360/fruits-360-multi/d6b0f819d9df88620b907d170c6377b194bbe629/test-multiple_fruits/apple_159.JPG"
+    },
+    {
+      "category": "pomme",
+      "source_file": "test-multiple_fruits/apple_grape_peach.jpg",
+      "git_blob_sha": "d2d05574fe5b3b1e910ac361226b1880848aa383",
+      "source_url": "https://raw.githubusercontent.com/fruits-360/fruits-360-multi/d6b0f819d9df88620b907d170c6377b194bbe629/test-multiple_fruits/apple_grape_peach.jpg"
+    },
+    {
+      "category": "pomme",
+      "source_file": "test-multiple_fruits/apple_tomato_2.jpg",
+      "git_blob_sha": "6dac979b686f06c937f6a772c74847fedcf079d5",
+      "source_url": "https://raw.githubusercontent.com/fruits-360/fruits-360-multi/d6b0f819d9df88620b907d170c6377b194bbe629/test-multiple_fruits/apple_tomato_2.jpg"
+    },
+    {
+      "category": "pomme",
+      "source_file": "test-multiple_fruits/apple_80.jpg",
+      "git_blob_sha": "c44df8a0581dcc56a2d95351fa81f2b4ddc8098e",
+      "source_url": "https://raw.githubusercontent.com/fruits-360/fruits-360-multi/d6b0f819d9df88620b907d170c6377b194bbe629/test-multiple_fruits/apple_80.jpg"
+    },
+    {
+      "category": "pomme",
+      "source_file": "test-multiple_fruits/apple_52.jpg",
+      "git_blob_sha": "29aedb88e16d9d926484eb33bd3e6fbcb4c99f13",
+      "source_url": "https://raw.githubusercontent.com/fruits-360/fruits-360-multi/d6b0f819d9df88620b907d170c6377b194bbe629/test-multiple_fruits/apple_52.jpg"
+    },
+    {
+      "category": "pomme",
+      "source_file": "test-multiple_fruits/apple_129.JPG",
+      "git_blob_sha": "e0f11a9647bd9d30896569337c241c16483a5d3c",
+      "source_url": "https://raw.githubusercontent.com/fruits-360/fruits-360-multi/d6b0f819d9df88620b907d170c6377b194bbe629/test-multiple_fruits/apple_129.JPG"
+    },
+    {
+      "category": "pomme",
+      "source_file": "test-multiple_fruits/apple_113.JPG",
+      "git_blob_sha": "2d3c90745044217abc3bf1ce1e3f23daade12f58",
+      "source_url": "https://raw.githubusercontent.com/fruits-360/fruits-360-multi/d6b0f819d9df88620b907d170c6377b194bbe629/test-multiple_fruits/apple_113.JPG"
+    },
+    {
+      "category": "pomme",
+      "source_file": "test-multiple_fruits/apple_60.jpg",
+      "git_blob_sha": "804c6551f1a4c0b4f135a07c6c633bea5ad9d0f6",
+      "source_url": "https://raw.githubusercontent.com/fruits-360/fruits-360-multi/d6b0f819d9df88620b907d170c6377b194bbe629/test-multiple_fruits/apple_60.jpg"
+    },
+    {
+      "category": "pomme",
+      "source_file": "test-multiple_fruits/apple_21.jpg",
+      "git_blob_sha": "623643b7c805e89242e5dccb87fc87ddaf0ae0e4",
+      "source_url": "https://raw.githubusercontent.com/fruits-360/fruits-360-multi/d6b0f819d9df88620b907d170c6377b194bbe629/test-multiple_fruits/apple_21.jpg"
+    },
+    {
+      "category": "pomme",
+      "source_file": "test-multiple_fruits/apple_83.jpg",
+      "git_blob_sha": "3fc21d9d7e0343f42758647dc654fcdfced6ae32",
+      "source_url": "https://raw.githubusercontent.com/fruits-360/fruits-360-multi/d6b0f819d9df88620b907d170c6377b194bbe629/test-multiple_fruits/apple_83.jpg"
+    },
+    {
+      "category": "pomme",
+      "source_file": "test-multiple_fruits/apple_apricot_nectarine_peach_peach(flat)_pear_plum_pomegranate.jpg",
+      "git_blob_sha": "d6a56409dd24b18bc09a49457912f94c1b91c399",
+      "source_url": "https://raw.githubusercontent.com/fruits-360/fruits-360-multi/d6b0f819d9df88620b907d170c6377b194bbe629/test-multiple_fruits/apple_apricot_nectarine_peach_peach%28flat%29_pear_plum_pomegranate.jpg"
+    },
+    {
+      "category": "pomme",
+      "source_file": "test-multiple_fruits/apple_50.jpg",
+      "git_blob_sha": "4e01159f60694ac1a570fa911d0c3c379f643cff",
+      "source_url": "https://raw.githubusercontent.com/fruits-360/fruits-360-multi/d6b0f819d9df88620b907d170c6377b194bbe629/test-multiple_fruits/apple_50.jpg"
+    },
+    {
+      "category": "pomme",
+      "source_file": "test-multiple_fruits/apple_215.JPG",
+      "git_blob_sha": "ae3f7c392807f0856be6269e9fb88b567acedda6",
+      "source_url": "https://raw.githubusercontent.com/fruits-360/fruits-360-multi/d6b0f819d9df88620b907d170c6377b194bbe629/test-multiple_fruits/apple_215.JPG"
+    },
+    {
+      "category": "pomme",
+      "source_file": "test-multiple_fruits/apple_pear_3.jpg",
+      "git_blob_sha": "2fbac5b710240c9e0c144213426272fb098c7162",
+      "source_url": "https://raw.githubusercontent.com/fruits-360/fruits-360-multi/d6b0f819d9df88620b907d170c6377b194bbe629/test-multiple_fruits/apple_pear_3.jpg"
+    },
+    {
+      "category": "pomme",
+      "source_file": "test-multiple_fruits/apple_108.JPG",
+      "git_blob_sha": "21cb28b4853e3028362e8c730f8f3f6111e28bd3",
+      "source_url": "https://raw.githubusercontent.com/fruits-360/fruits-360-multi/d6b0f819d9df88620b907d170c6377b194bbe629/test-multiple_fruits/apple_108.JPG"
+    },
+    {
+      "category": "pomme",
+      "source_file": "test-multiple_fruits/apple_16.jpg",
+      "git_blob_sha": "769fd4949b422464c621579d2406a6aab91dad30",
+      "source_url": "https://raw.githubusercontent.com/fruits-360/fruits-360-multi/d6b0f819d9df88620b907d170c6377b194bbe629/test-multiple_fruits/apple_16.jpg"
+    },
+    {
+      "category": "pomme",
+      "source_file": "test-multiple_fruits/apple_183.JPG",
+      "git_blob_sha": "d9afd0770c05e1340f73b06ba94f821f6c1ba355",
+      "source_url": "https://raw.githubusercontent.com/fruits-360/fruits-360-multi/d6b0f819d9df88620b907d170c6377b194bbe629/test-multiple_fruits/apple_183.JPG"
+    },
+    {
+      "category": "pomme",
+      "source_file": "test-multiple_fruits/apple_77.jpg",
+      "git_blob_sha": "158505bf1ec9e572954c852e642aaf1ac692bd56",
+      "source_url": "https://raw.githubusercontent.com/fruits-360/fruits-360-multi/d6b0f819d9df88620b907d170c6377b194bbe629/test-multiple_fruits/apple_77.jpg"
+    },
+    {
+      "category": "pomme",
+      "source_file": "test-multiple_fruits/apple_27.jpg",
+      "git_blob_sha": "2197a638d7a33e4482d6e3c29e88f80021eaa126",
+      "source_url": "https://raw.githubusercontent.com/fruits-360/fruits-360-multi/d6b0f819d9df88620b907d170c6377b194bbe629/test-multiple_fruits/apple_27.jpg"
+    },
+    {
+      "category": "pomme",
+      "source_file": "test-multiple_fruits/apple_145.JPG",
+      "git_blob_sha": "63fea275b6132f4f3eb2524a5904e74ee5ae4ea9",
+      "source_url": "https://raw.githubusercontent.com/fruits-360/fruits-360-multi/d6b0f819d9df88620b907d170c6377b194bbe629/test-multiple_fruits/apple_145.JPG"
+    },
+    {
+      "category": "pomme",
+      "source_file": "test-multiple_fruits/apple_206.JPG",
+      "git_blob_sha": "7482613374bca0500361fc7a6bba183051d5694a",
+      "source_url": "https://raw.githubusercontent.com/fruits-360/fruits-360-multi/d6b0f819d9df88620b907d170c6377b194bbe629/test-multiple_fruits/apple_206.JPG"
+    },
+    {
+      "category": "pomme",
+      "source_file": "test-multiple_fruits/apple_32.jpg",
+      "git_blob_sha": "165c8352ee20585aa7986bf7a72df26b2f764acb",
+      "source_url": "https://raw.githubusercontent.com/fruits-360/fruits-360-multi/d6b0f819d9df88620b907d170c6377b194bbe629/test-multiple_fruits/apple_32.jpg"
+    },
+    {
+      "category": "pomme",
+      "source_file": "test-multiple_fruits/apple_71.jpg",
+      "git_blob_sha": "c8f38899ba4a727b69e8e17e5acad965b1d4f951",
+      "source_url": "https://raw.githubusercontent.com/fruits-360/fruits-360-multi/d6b0f819d9df88620b907d170c6377b194bbe629/test-multiple_fruits/apple_71.jpg"
+    },
+    {
+      "category": "pomme",
+      "source_file": "test-multiple_fruits/apple_150.JPG",
+      "git_blob_sha": "47b0b907c371cfb7387f915d2bb7f1726b1c473c",
+      "source_url": "https://raw.githubusercontent.com/fruits-360/fruits-360-multi/d6b0f819d9df88620b907d170c6377b194bbe629/test-multiple_fruits/apple_150.JPG"
+    },
+    {
+      "category": "pomme",
+      "source_file": "test-multiple_fruits/apple_139.JPG",
+      "git_blob_sha": "71c2f7416622407701c3703b97382e587cb10564",
+      "source_url": "https://raw.githubusercontent.com/fruits-360/fruits-360-multi/d6b0f819d9df88620b907d170c6377b194bbe629/test-multiple_fruits/apple_139.JPG"
+    },
+    {
+      "category": "pomme",
+      "source_file": "test-multiple_fruits/apple_62.jpg",
+      "git_blob_sha": "2068babd51f2c34b15644b461472677d9d2c93d3",
+      "source_url": "https://raw.githubusercontent.com/fruits-360/fruits-360-multi/d6b0f819d9df88620b907d170c6377b194bbe629/test-multiple_fruits/apple_62.jpg"
+    },
+    {
+      "category": "pomme",
+      "source_file": "test-multiple_fruits/apple_35.jpg",
+      "git_blob_sha": "e492de3abf9633ca7ca3b44a86d9e5e32375553b",
+      "source_url": "https://raw.githubusercontent.com/fruits-360/fruits-360-multi/d6b0f819d9df88620b907d170c6377b194bbe629/test-multiple_fruits/apple_35.jpg"
+    },
+    {
+      "category": "pomme",
+      "source_file": "test-multiple_fruits/apple_55.jpg",
+      "git_blob_sha": "8f7b89dd5e6b5763d85de271f0c9615732f5d2a5",
+      "source_url": "https://raw.githubusercontent.com/fruits-360/fruits-360-multi/d6b0f819d9df88620b907d170c6377b194bbe629/test-multiple_fruits/apple_55.jpg"
+    },
+    {
+      "category": "pomme",
+      "source_file": "test-multiple_fruits/apple_110.JPG",
+      "git_blob_sha": "4b93ae54fa227e1013d3f9ffd5ce6eb090eb6c5b",
+      "source_url": "https://raw.githubusercontent.com/fruits-360/fruits-360-multi/d6b0f819d9df88620b907d170c6377b194bbe629/test-multiple_fruits/apple_110.JPG"
+    },
+    {
+      "category": "pomme",
+      "source_file": "test-multiple_fruits/apple_109.JPG",
+      "git_blob_sha": "c5c0c8edd938da05cac1ce7fc9213dfdc39f0478",
+      "source_url": "https://raw.githubusercontent.com/fruits-360/fruits-360-multi/d6b0f819d9df88620b907d170c6377b194bbe629/test-multiple_fruits/apple_109.JPG"
+    },
+    {
+      "category": "pomme",
+      "source_file": "test-multiple_fruits/apple_116.JPG",
+      "git_blob_sha": "3f363127eb10dfb5659e881d75e11f7ccd56d593",
+      "source_url": "https://raw.githubusercontent.com/fruits-360/fruits-360-multi/d6b0f819d9df88620b907d170c6377b194bbe629/test-multiple_fruits/apple_116.JPG"
+    },
+    {
+      "category": "pomme",
+      "source_file": "test-multiple_fruits/apple_orange_2.jpg",
+      "git_blob_sha": "b5f459b0e39fed31eecf82f2275770321aecd1c1",
+      "source_url": "https://raw.githubusercontent.com/fruits-360/fruits-360-multi/d6b0f819d9df88620b907d170c6377b194bbe629/test-multiple_fruits/apple_orange_2.jpg"
+    },
+    {
+      "category": "pomme",
+      "source_file": "test-multiple_fruits/apple_205.JPG",
+      "git_blob_sha": "31796e24bb4227ae70bf3a4952baf059d5cf5f8a",
+      "source_url": "https://raw.githubusercontent.com/fruits-360/fruits-360-multi/d6b0f819d9df88620b907d170c6377b194bbe629/test-multiple_fruits/apple_205.JPG"
+    },
+    {
+      "category": "pomme",
+      "source_file": "test-multiple_fruits/apple_203.JPG",
+      "git_blob_sha": "68bd6d6166f2787844ebe84104dd69805ff7b022",
+      "source_url": "https://raw.githubusercontent.com/fruits-360/fruits-360-multi/d6b0f819d9df88620b907d170c6377b194bbe629/test-multiple_fruits/apple_203.JPG"
+    },
+    {
+      "category": "pomme",
+      "source_file": "test-multiple_fruits/apple_nut_1.jpg",
+      "git_blob_sha": "78a88d7caa25f010690b1df2bc60bca67e45c80c",
+      "source_url": "https://raw.githubusercontent.com/fruits-360/fruits-360-multi/d6b0f819d9df88620b907d170c6377b194bbe629/test-multiple_fruits/apple_nut_1.jpg"
+    },
+    {
+      "category": "pomme",
+      "source_file": "test-multiple_fruits/apple_15.jpg",
+      "git_blob_sha": "ad41b98407d8829461561c1997e5967330dc47d0",
+      "source_url": "https://raw.githubusercontent.com/fruits-360/fruits-360-multi/d6b0f819d9df88620b907d170c6377b194bbe629/test-multiple_fruits/apple_15.jpg"
+    },
+    {
+      "category": "pomme",
+      "source_file": "test-multiple_fruits/apple_180.JPG",
+      "git_blob_sha": "1ffe5c15c7ec9ee5ccf4ddfdd8d7f4e307a3e108",
+      "source_url": "https://raw.githubusercontent.com/fruits-360/fruits-360-multi/d6b0f819d9df88620b907d170c6377b194bbe629/test-multiple_fruits/apple_180.JPG"
+    },
+    {
+      "category": "pomme",
+      "source_file": "test-multiple_fruits/apple_29.jpg",
+      "git_blob_sha": "8d44c593ce973562a99c6998136f0bd65d9ed47a",
+      "source_url": "https://raw.githubusercontent.com/fruits-360/fruits-360-multi/d6b0f819d9df88620b907d170c6377b194bbe629/test-multiple_fruits/apple_29.jpg"
+    },
+    {
+      "category": "pomme",
+      "source_file": "test-multiple_fruits/apple_72.jpg",
+      "git_blob_sha": "e7fd6672b5c893d8fa492ac38c2a918d12de60d1",
+      "source_url": "https://raw.githubusercontent.com/fruits-360/fruits-360-multi/d6b0f819d9df88620b907d170c6377b194bbe629/test-multiple_fruits/apple_72.jpg"
+    },
+    {
+      "category": "pomme",
+      "source_file": "test-multiple_fruits/apple_31.jpg",
+      "git_blob_sha": "ed6a6913bdeb2254451a29b5709eaa18b1f45c69",
+      "source_url": "https://raw.githubusercontent.com/fruits-360/fruits-360-multi/d6b0f819d9df88620b907d170c6377b194bbe629/test-multiple_fruits/apple_31.jpg"
+    },
+    {
+      "category": "pomme",
+      "source_file": "test-multiple_fruits/apple_30.jpg",
+      "git_blob_sha": "6cb6213346ec8bd8296967f6f71189f821c32da3",
+      "source_url": "https://raw.githubusercontent.com/fruits-360/fruits-360-multi/d6b0f819d9df88620b907d170c6377b194bbe629/test-multiple_fruits/apple_30.jpg"
+    },
+    {
+      "category": "pomme",
+      "source_file": "test-multiple_fruits/apple_161.JPG",
+      "git_blob_sha": "440fd0b3a26d66629a3c1aa89019950d4f82cd21",
+      "source_url": "https://raw.githubusercontent.com/fruits-360/fruits-360-multi/d6b0f819d9df88620b907d170c6377b194bbe629/test-multiple_fruits/apple_161.JPG"
+    },
+    {
+      "category": "pomme",
+      "source_file": "test-multiple_fruits/apple_pear_2.jpg",
+      "git_blob_sha": "a14ec06ea4776291d3039263be0e8ba0ba10b6b4",
+      "source_url": "https://raw.githubusercontent.com/fruits-360/fruits-360-multi/d6b0f819d9df88620b907d170c6377b194bbe629/test-multiple_fruits/apple_pear_2.jpg"
+    },
+    {
+      "category": "pomme",
+      "source_file": "test-multiple_fruits/apple_egg.jpg",
+      "git_blob_sha": "ef02690574a7463e6cf28f05c65d47b242225293",
+      "source_url": "https://raw.githubusercontent.com/fruits-360/fruits-360-multi/d6b0f819d9df88620b907d170c6377b194bbe629/test-multiple_fruits/apple_egg.jpg"
+    },
+    {
+      "category": "pomme",
+      "source_file": "test-multiple_fruits/apple_64.jpg",
+      "git_blob_sha": "9a894893b33fa8fc9d12e29ffff306198fe2004f",
+      "source_url": "https://raw.githubusercontent.com/fruits-360/fruits-360-multi/d6b0f819d9df88620b907d170c6377b194bbe629/test-multiple_fruits/apple_64.jpg"
+    },
+    {
+      "category": "pomme",
+      "source_file": "test-multiple_fruits/apple_141.JPG",
+      "git_blob_sha": "46772e2e92950fe91a75b8754588fd75436d80e3",
+      "source_url": "https://raw.githubusercontent.com/fruits-360/fruits-360-multi/d6b0f819d9df88620b907d170c6377b194bbe629/test-multiple_fruits/apple_141.JPG"
+    },
+    {
+      "category": "pomme",
+      "source_file": "test-multiple_fruits/apple_117.JPG",
+      "git_blob_sha": "d36580a78f98b008c8aa1d131dc6874b7d2b1290",
+      "source_url": "https://raw.githubusercontent.com/fruits-360/fruits-360-multi/d6b0f819d9df88620b907d170c6377b194bbe629/test-multiple_fruits/apple_117.JPG"
+    },
+    {
+      "category": "pomme",
+      "source_file": "test-multiple_fruits/apple_cucumber_pear_1.jpg",
+      "git_blob_sha": "7642045153372ecc3a6b7fab87692488edb37267",
+      "source_url": "https://raw.githubusercontent.com/fruits-360/fruits-360-multi/d6b0f819d9df88620b907d170c6377b194bbe629/test-multiple_fruits/apple_cucumber_pear_1.jpg"
+    },
+    {
+      "category": "pomme",
+      "source_file": "test-multiple_fruits/apple_136.JPG",
+      "git_blob_sha": "ad933ad0ee0d28c1f3411e4e129162188fe0d171",
+      "source_url": "https://raw.githubusercontent.com/fruits-360/fruits-360-multi/d6b0f819d9df88620b907d170c6377b194bbe629/test-multiple_fruits/apple_136.JPG"
+    },
+    {
+      "category": "pomme",
+      "source_file": "test-multiple_fruits/apple_grape_2.jpg",
+      "git_blob_sha": "355d9ee8602a986961ee3a622ea276c5af3ba74c",
+      "source_url": "https://raw.githubusercontent.com/fruits-360/fruits-360-multi/d6b0f819d9df88620b907d170c6377b194bbe629/test-multiple_fruits/apple_grape_2.jpg"
+    },
+    {
+      "category": "pomme",
+      "source_file": "test-multiple_fruits/apple_103.JPG",
+      "git_blob_sha": "f5be7d3f7184cde4a87448574580211b8244235a",
+      "source_url": "https://raw.githubusercontent.com/fruits-360/fruits-360-multi/d6b0f819d9df88620b907d170c6377b194bbe629/test-multiple_fruits/apple_103.JPG"
+    },
+    {
+      "category": "pomme",
+      "source_file": "test-multiple_fruits/apple_190.JPG",
+      "git_blob_sha": "f013542a1dca185aacfe386a487854df10677fa5",
+      "source_url": "https://raw.githubusercontent.com/fruits-360/fruits-360-multi/d6b0f819d9df88620b907d170c6377b194bbe629/test-multiple_fruits/apple_190.JPG"
+    },
+    {
+      "category": "pomme",
+      "source_file": "test-multiple_fruits/apple_33.jpg",
+      "git_blob_sha": "38334b275107313c5bed63d700a540120cd1726b",
+      "source_url": "https://raw.githubusercontent.com/fruits-360/fruits-360-multi/d6b0f819d9df88620b907d170c6377b194bbe629/test-multiple_fruits/apple_33.jpg"
+    },
+    {
+      "category": "pomme",
+      "source_file": "test-multiple_fruits/apple_121.JPG",
+      "git_blob_sha": "8cd1ae0d5f943b635181c65d395272eb35664bbd",
+      "source_url": "https://raw.githubusercontent.com/fruits-360/fruits-360-multi/d6b0f819d9df88620b907d170c6377b194bbe629/test-multiple_fruits/apple_121.JPG"
+    },
+    {
+      "category": "pomme",
+      "source_file": "test-multiple_fruits/apple_118.JPG",
+      "git_blob_sha": "ae8e01c799e59352b331d1f6a8ec752add3e478a",
+      "source_url": "https://raw.githubusercontent.com/fruits-360/fruits-360-multi/d6b0f819d9df88620b907d170c6377b194bbe629/test-multiple_fruits/apple_118.JPG"
+    },
+    {
+      "category": "pomme",
+      "source_file": "test-multiple_fruits/apple_apricot_peach_peach(flat)_pear_plum_pomegranate_1.jpg",
+      "git_blob_sha": "573527dc9a4dfec5ee936e65341b34f408a49cd6",
+      "source_url": "https://raw.githubusercontent.com/fruits-360/fruits-360-multi/d6b0f819d9df88620b907d170c6377b194bbe629/test-multiple_fruits/apple_apricot_peach_peach%28flat%29_pear_plum_pomegranate_1.jpg"
+    },
+    {
+      "category": "pomme",
+      "source_file": "test-multiple_fruits/apple_10.jpg",
+      "git_blob_sha": "ae1d420b59d85265d9031455915a1a046286e0e5",
+      "source_url": "https://raw.githubusercontent.com/fruits-360/fruits-360-multi/d6b0f819d9df88620b907d170c6377b194bbe629/test-multiple_fruits/apple_10.jpg"
+    },
+    {
+      "category": "pomme",
+      "source_file": "test-multiple_fruits/apple_pear_4.jpg",
+      "git_blob_sha": "a6e9e2b6b4f2abd0dfa528e7aacc025b3d559087",
+      "source_url": "https://raw.githubusercontent.com/fruits-360/fruits-360-multi/d6b0f819d9df88620b907d170c6377b194bbe629/test-multiple_fruits/apple_pear_4.jpg"
+    },
+    {
+      "category": "pomme",
+      "source_file": "test-multiple_fruits/apple_63.jpg",
+      "git_blob_sha": "18dbf1547d16f9efc5e1799e8f57c64cdbb7d3ea",
+      "source_url": "https://raw.githubusercontent.com/fruits-360/fruits-360-multi/d6b0f819d9df88620b907d170c6377b194bbe629/test-multiple_fruits/apple_63.jpg"
+    },
+    {
+      "category": "pomme",
+      "source_file": "test-multiple_fruits/apple_210.JPG",
+      "git_blob_sha": "8e40fe071a9c7c0d88dee6cff0b1a3cca57c8fbb",
+      "source_url": "https://raw.githubusercontent.com/fruits-360/fruits-360-multi/d6b0f819d9df88620b907d170c6377b194bbe629/test-multiple_fruits/apple_210.JPG"
+    },
+    {
+      "category": "pomme",
+      "source_file": "test-multiple_fruits/apple_179.JPG",
+      "git_blob_sha": "38e98fe090902f8a9ed93cbfcf398b0ec41eb38c",
+      "source_url": "https://raw.githubusercontent.com/fruits-360/fruits-360-multi/d6b0f819d9df88620b907d170c6377b194bbe629/test-multiple_fruits/apple_179.JPG"
+    },
+    {
+      "category": "pomme",
+      "source_file": "test-multiple_fruits/apple_105.JPG",
+      "git_blob_sha": "9e0b93a9f1213f952bf17efd5737df6668aa631f",
+      "source_url": "https://raw.githubusercontent.com/fruits-360/fruits-360-multi/d6b0f819d9df88620b907d170c6377b194bbe629/test-multiple_fruits/apple_105.JPG"
+    },
+    {
+      "category": "pomme",
+      "source_file": "test-multiple_fruits/apple_184.JPG",
+      "git_blob_sha": "7eddc5c8e2f1d1e5fa915ee3b546bd3ed90f8fe5",
+      "source_url": "https://raw.githubusercontent.com/fruits-360/fruits-360-multi/d6b0f819d9df88620b907d170c6377b194bbe629/test-multiple_fruits/apple_184.JPG"
+    },
+    {
+      "category": "pomme",
+      "source_file": "test-multiple_fruits/apple_94.JPG",
+      "git_blob_sha": "2b1d8d5cd10bb61be4e01124206e8198ab67c93d",
+      "source_url": "https://raw.githubusercontent.com/fruits-360/fruits-360-multi/d6b0f819d9df88620b907d170c6377b194bbe629/test-multiple_fruits/apple_94.JPG"
+    },
+    {
+      "category": "pomme",
+      "source_file": "test-multiple_fruits/apple_153.JPG",
+      "git_blob_sha": "46f84412ec5e25f42c69da61d6aa0f1e6f7c3e72",
+      "source_url": "https://raw.githubusercontent.com/fruits-360/fruits-360-multi/d6b0f819d9df88620b907d170c6377b194bbe629/test-multiple_fruits/apple_153.JPG"
+    },
+    {
+      "category": "pomme",
+      "source_file": "test-multiple_fruits/apple_163.JPG",
+      "git_blob_sha": "4a7a4531acbf5bf1c0a6bf44d932313cae056762",
+      "source_url": "https://raw.githubusercontent.com/fruits-360/fruits-360-multi/d6b0f819d9df88620b907d170c6377b194bbe629/test-multiple_fruits/apple_163.JPG"
+    },
+    {
+      "category": "pomme",
+      "source_file": "test-multiple_fruits/apple_73.jpg",
+      "git_blob_sha": "ed5ecf695e877b6f7c197d287a112d036af59258",
+      "source_url": "https://raw.githubusercontent.com/fruits-360/fruits-360-multi/d6b0f819d9df88620b907d170c6377b194bbe629/test-multiple_fruits/apple_73.jpg"
+    },
+    {
+      "category": "pomme",
+      "source_file": "test-multiple_fruits/apple_154.JPG",
+      "git_blob_sha": "93bb00c79d34f9a86e93e8f055a5a8a7cfa5a8a7",
+      "source_url": "https://raw.githubusercontent.com/fruits-360/fruits-360-multi/d6b0f819d9df88620b907d170c6377b194bbe629/test-multiple_fruits/apple_154.JPG"
+    },
+    {
+      "category": "pomme",
+      "source_file": "test-multiple_fruits/apple_135.JPG",
+      "git_blob_sha": "77605e3c6254240af2ece0d0ad0ffe6009533cde",
+      "source_url": "https://raw.githubusercontent.com/fruits-360/fruits-360-multi/d6b0f819d9df88620b907d170c6377b194bbe629/test-multiple_fruits/apple_135.JPG"
+    },
+    {
+      "category": "pomme",
+      "source_file": "test-multiple_fruits/apple_146.JPG",
+      "git_blob_sha": "8e817726f0453c0a2ee4e6f31886bee223624b6b",
+      "source_url": "https://raw.githubusercontent.com/fruits-360/fruits-360-multi/d6b0f819d9df88620b907d170c6377b194bbe629/test-multiple_fruits/apple_146.JPG"
+    },
+    {
+      "category": "pomme",
+      "source_file": "test-multiple_fruits/apple_70.jpg",
+      "git_blob_sha": "e00e293c4d8de1c614f837e51af5e334fcf67d67",
+      "source_url": "https://raw.githubusercontent.com/fruits-360/fruits-360-multi/d6b0f819d9df88620b907d170c6377b194bbe629/test-multiple_fruits/apple_70.jpg"
+    },
+    {
+      "category": "pomme",
+      "source_file": "test-multiple_fruits/apple_78.jpg",
+      "git_blob_sha": "a8e9fa1847f4295cfd391cb04479fd564739555d",
+      "source_url": "https://raw.githubusercontent.com/fruits-360/fruits-360-multi/d6b0f819d9df88620b907d170c6377b194bbe629/test-multiple_fruits/apple_78.jpg"
+    },
+    {
+      "category": "pomme",
+      "source_file": "test-multiple_fruits/apple_160.JPG",
+      "git_blob_sha": "436fd33a48d2b3b5588e6ea2373635cf8343e0c1",
+      "source_url": "https://raw.githubusercontent.com/fruits-360/fruits-360-multi/d6b0f819d9df88620b907d170c6377b194bbe629/test-multiple_fruits/apple_160.JPG"
+    },
+    {
+      "category": "pomme",
+      "source_file": "test-multiple_fruits/apple_176.JPG",
+      "git_blob_sha": "4ed7c8ca1721282c7fd9476356b127b6dbd26b80",
+      "source_url": "https://raw.githubusercontent.com/fruits-360/fruits-360-multi/d6b0f819d9df88620b907d170c6377b194bbe629/test-multiple_fruits/apple_176.JPG"
+    },
+    {
+      "category": "pomme",
+      "source_file": "test-multiple_fruits/apple_207.JPG",
+      "git_blob_sha": "9ee62ef8205ea2e7a1c4a1fd6b3bee66f6f318d0",
+      "source_url": "https://raw.githubusercontent.com/fruits-360/fruits-360-multi/d6b0f819d9df88620b907d170c6377b194bbe629/test-multiple_fruits/apple_207.JPG"
+    },
+    {
+      "category": "pomme",
+      "source_file": "test-multiple_fruits/apple_125.JPG",
+      "git_blob_sha": "5afdae39e92f052667f994cb341d85c24a1f441f",
+      "source_url": "https://raw.githubusercontent.com/fruits-360/fruits-360-multi/d6b0f819d9df88620b907d170c6377b194bbe629/test-multiple_fruits/apple_125.JPG"
+    },
+    {
+      "category": "pomme",
+      "source_file": "test-multiple_fruits/apple_132.JPG",
+      "git_blob_sha": "9a322998ff68b67651efa90aa1ba7a0a132deb8d",
+      "source_url": "https://raw.githubusercontent.com/fruits-360/fruits-360-multi/d6b0f819d9df88620b907d170c6377b194bbe629/test-multiple_fruits/apple_132.JPG"
+    },
+    {
+      "category": "pomme",
+      "source_file": "test-multiple_fruits/apple_196.JPG",
+      "git_blob_sha": "eeef541f7261e80b6f67a11bc11afcae00df812c",
+      "source_url": "https://raw.githubusercontent.com/fruits-360/fruits-360-multi/d6b0f819d9df88620b907d170c6377b194bbe629/test-multiple_fruits/apple_196.JPG"
+    },
+    {
+      "category": "pomme",
+      "source_file": "test-multiple_fruits/apple_115.JPG",
+      "git_blob_sha": "397de0020df1066ce14bc80838ccd00c3e78d923",
+      "source_url": "https://raw.githubusercontent.com/fruits-360/fruits-360-multi/d6b0f819d9df88620b907d170c6377b194bbe629/test-multiple_fruits/apple_115.JPG"
+    },
+    {
+      "category": "pomme",
+      "source_file": "test-multiple_fruits/apple_178.JPG",
+      "git_blob_sha": "2dbb05c7bfb15c644d6be29ae45d3fa3d9927624",
+      "source_url": "https://raw.githubusercontent.com/fruits-360/fruits-360-multi/d6b0f819d9df88620b907d170c6377b194bbe629/test-multiple_fruits/apple_178.JPG"
+    },
+    {
+      "category": "pomme",
+      "source_file": "test-multiple_fruits/apple_92.JPG",
+      "git_blob_sha": "2aaf5434905d13cb1bd00279ef2915067417a5aa",
+      "source_url": "https://raw.githubusercontent.com/fruits-360/fruits-360-multi/d6b0f819d9df88620b907d170c6377b194bbe629/test-multiple_fruits/apple_92.JPG"
+    },
+    {
+      "category": "pomme",
+      "source_file": "test-multiple_fruits/apple_192.JPG",
+      "git_blob_sha": "a3964342d6237d48dc0abbe0d301871f047110e2",
+      "source_url": "https://raw.githubusercontent.com/fruits-360/fruits-360-multi/d6b0f819d9df88620b907d170c6377b194bbe629/test-multiple_fruits/apple_192.JPG"
+    },
+    {
+      "category": "pomme",
+      "source_file": "test-multiple_fruits/apple_155.JPG",
+      "git_blob_sha": "64c03d1a591527ca6c1ff53c82d050ecaa79ba64",
+      "source_url": "https://raw.githubusercontent.com/fruits-360/fruits-360-multi/d6b0f819d9df88620b907d170c6377b194bbe629/test-multiple_fruits/apple_155.JPG"
+    },
+    {
+      "category": "pomme",
+      "source_file": "test-multiple_fruits/apple_9.jpg",
+      "git_blob_sha": "aa29c8f24b8585fc40a49036d3d19c4655e70700",
+      "source_url": "https://raw.githubusercontent.com/fruits-360/fruits-360-multi/d6b0f819d9df88620b907d170c6377b194bbe629/test-multiple_fruits/apple_9.jpg"
+    },
+    {
+      "category": "pomme",
+      "source_file": "test-multiple_fruits/apple_14.jpg",
+      "git_blob_sha": "b782cce9928202cf910cfe6098b43d219e00a6d7",
+      "source_url": "https://raw.githubusercontent.com/fruits-360/fruits-360-multi/d6b0f819d9df88620b907d170c6377b194bbe629/test-multiple_fruits/apple_14.jpg"
+    },
+    {
+      "category": "pomme",
+      "source_file": "test-multiple_fruits/apple_91.JPG",
+      "git_blob_sha": "4731b81c7c66d65b6542e4648fe711198d3375a6",
+      "source_url": "https://raw.githubusercontent.com/fruits-360/fruits-360-multi/d6b0f819d9df88620b907d170c6377b194bbe629/test-multiple_fruits/apple_91.JPG"
+    },
+    {
+      "category": "pomme",
+      "source_file": "test-multiple_fruits/apple_186.JPG",
+      "git_blob_sha": "6cc35227945b38cbd2b7efc0fd42f4ba4c86d7f7",
+      "source_url": "https://raw.githubusercontent.com/fruits-360/fruits-360-multi/d6b0f819d9df88620b907d170c6377b194bbe629/test-multiple_fruits/apple_186.JPG"
+    },
+    {
+      "category": "pomme",
+      "source_file": "test-multiple_fruits/apple_58.jpg",
+      "git_blob_sha": "28f45c8229625199e2a7becda2c2c506c92b5e23",
+      "source_url": "https://raw.githubusercontent.com/fruits-360/fruits-360-multi/d6b0f819d9df88620b907d170c6377b194bbe629/test-multiple_fruits/apple_58.jpg"
+    },
+    {
+      "category": "pomme",
+      "source_file": "test-multiple_fruits/apple_pear_6.jpg",
+      "git_blob_sha": "bc297b0994ad4e8ccb8a9b469db3ee163440cd0e",
+      "source_url": "https://raw.githubusercontent.com/fruits-360/fruits-360-multi/d6b0f819d9df88620b907d170c6377b194bbe629/test-multiple_fruits/apple_pear_6.jpg"
+    },
+    {
+      "category": "pomme",
+      "source_file": "test-multiple_fruits/apple_79.jpg",
+      "git_blob_sha": "6678fb3f11c9f49c113682c52d933c7576952b84",
+      "source_url": "https://raw.githubusercontent.com/fruits-360/fruits-360-multi/d6b0f819d9df88620b907d170c6377b194bbe629/test-multiple_fruits/apple_79.jpg"
+    },
+    {
+      "category": "pomme",
+      "source_file": "test-multiple_fruits/apple_202.JPG",
+      "git_blob_sha": "b442a800ca021dfc7ffacbc3baafe760531eaf2b",
+      "source_url": "https://raw.githubusercontent.com/fruits-360/fruits-360-multi/d6b0f819d9df88620b907d170c6377b194bbe629/test-multiple_fruits/apple_202.JPG"
+    },
+    {
+      "category": "pomme",
+      "source_file": "test-multiple_fruits/apple_43.jpg",
+      "git_blob_sha": "c96c586c7c9e78c3c68fdbcfc928f4c9ef2b1953",
+      "source_url": "https://raw.githubusercontent.com/fruits-360/fruits-360-multi/d6b0f819d9df88620b907d170c6377b194bbe629/test-multiple_fruits/apple_43.jpg"
+    },
+    {
+      "category": "pomme",
+      "source_file": "test-multiple_fruits/apple_128.JPG",
+      "git_blob_sha": "45dd800e88bdc148ebfaf07535a9f67e46b9eb92",
+      "source_url": "https://raw.githubusercontent.com/fruits-360/fruits-360-multi/d6b0f819d9df88620b907d170c6377b194bbe629/test-multiple_fruits/apple_128.JPG"
+    },
+    {
+      "category": "pomme",
+      "source_file": "test-multiple_fruits/apple_84.jpg",
+      "git_blob_sha": "0e9ee031b9c85f13304755cb90811c568c5cab2a",
+      "source_url": "https://raw.githubusercontent.com/fruits-360/fruits-360-multi/d6b0f819d9df88620b907d170c6377b194bbe629/test-multiple_fruits/apple_84.jpg"
+    },
+    {
+      "category": "pomme",
+      "source_file": "test-multiple_fruits/apple_51.jpg",
+      "git_blob_sha": "2628747b5577545310ec6de34692adae76f2e277",
+      "source_url": "https://raw.githubusercontent.com/fruits-360/fruits-360-multi/d6b0f819d9df88620b907d170c6377b194bbe629/test-multiple_fruits/apple_51.jpg"
+    },
+    {
+      "category": "pomme",
+      "source_file": "test-multiple_fruits/apple_194.JPG",
+      "git_blob_sha": "0b3c6b624385437ec215137573bdd406e1f8c8d4",
+      "source_url": "https://raw.githubusercontent.com/fruits-360/fruits-360-multi/d6b0f819d9df88620b907d170c6377b194bbe629/test-multiple_fruits/apple_194.JPG"
+    },
+    {
+      "category": "pomme",
+      "source_file": "test-multiple_fruits/apple_124.JPG",
+      "git_blob_sha": "274d2023bc42c5e5f59b37a2df56b74e30390846",
+      "source_url": "https://raw.githubusercontent.com/fruits-360/fruits-360-multi/d6b0f819d9df88620b907d170c6377b194bbe629/test-multiple_fruits/apple_124.JPG"
+    },
+    {
+      "category": "pomme",
+      "source_file": "test-multiple_fruits/apple_185.JPG",
+      "git_blob_sha": "bff7c8e61cdcf609535689bc591b45b3cee74f3b",
+      "source_url": "https://raw.githubusercontent.com/fruits-360/fruits-360-multi/d6b0f819d9df88620b907d170c6377b194bbe629/test-multiple_fruits/apple_185.JPG"
+    },
+    {
+      "category": "pomme",
+      "source_file": "test-multiple_fruits/apple_123.JPG",
+      "git_blob_sha": "f4ce99a28dd026ce45a16c5a8e894699dfecbeec",
+      "source_url": "https://raw.githubusercontent.com/fruits-360/fruits-360-multi/d6b0f819d9df88620b907d170c6377b194bbe629/test-multiple_fruits/apple_123.JPG"
+    },
+    {
+      "category": "pomme",
+      "source_file": "test-multiple_fruits/apple_193.JPG",
+      "git_blob_sha": "b1d6815437a5f1fcb95d11d9e6e405f481c1cb09",
+      "source_url": "https://raw.githubusercontent.com/fruits-360/fruits-360-multi/d6b0f819d9df88620b907d170c6377b194bbe629/test-multiple_fruits/apple_193.JPG"
+    },
+    {
+      "category": "pomme",
+      "source_file": "test-multiple_fruits/apple_99.JPG",
+      "git_blob_sha": "04d68a6081d155cd41f432f9d7cb2fe5e4881d45",
+      "source_url": "https://raw.githubusercontent.com/fruits-360/fruits-360-multi/d6b0f819d9df88620b907d170c6377b194bbe629/test-multiple_fruits/apple_99.JPG"
+    },
+    {
+      "category": "pomme",
+      "source_file": "test-multiple_fruits/apple_212.JPG",
+      "git_blob_sha": "50f6f18be01a67f6b2e547533ea732c6b96faf96",
+      "source_url": "https://raw.githubusercontent.com/fruits-360/fruits-360-multi/d6b0f819d9df88620b907d170c6377b194bbe629/test-multiple_fruits/apple_212.JPG"
+    },
+    {
+      "category": "pomme",
+      "source_file": "test-multiple_fruits/apple_76.jpg",
+      "git_blob_sha": "63bb6a05fc9d2312fe02a4319feec973b651250f",
+      "source_url": "https://raw.githubusercontent.com/fruits-360/fruits-360-multi/d6b0f819d9df88620b907d170c6377b194bbe629/test-multiple_fruits/apple_76.jpg"
+    },
+    {
+      "category": "pomme",
+      "source_file": "test-multiple_fruits/apple_45.jpg",
+      "git_blob_sha": "6a19f965edac649d2f2bc75bfebaaf4c105e32c8",
+      "source_url": "https://raw.githubusercontent.com/fruits-360/fruits-360-multi/d6b0f819d9df88620b907d170c6377b194bbe629/test-multiple_fruits/apple_45.jpg"
+    },
+    {
+      "category": "pomme",
+      "source_file": "test-multiple_fruits/apple_216.JPG",
+      "git_blob_sha": "2819dc46e6637f356a14601542a266467285ba6a",
+      "source_url": "https://raw.githubusercontent.com/fruits-360/fruits-360-multi/d6b0f819d9df88620b907d170c6377b194bbe629/test-multiple_fruits/apple_216.JPG"
+    },
+    {
+      "category": "pomme",
+      "source_file": "test-multiple_fruits/apple_114.JPG",
+      "git_blob_sha": "c5d04e40154cc9bd3a6927894e48a6cc4038b76f",
+      "source_url": "https://raw.githubusercontent.com/fruits-360/fruits-360-multi/d6b0f819d9df88620b907d170c6377b194bbe629/test-multiple_fruits/apple_114.JPG"
+    },
+    {
+      "category": "pomme",
+      "source_file": "test-multiple_fruits/apple_grape_kiwi.JPG",
+      "git_blob_sha": "45499c9593ef88548fde364f12470e7486a243e0",
+      "source_url": "https://raw.githubusercontent.com/fruits-360/fruits-360-multi/d6b0f819d9df88620b907d170c6377b194bbe629/test-multiple_fruits/apple_grape_kiwi.JPG"
+    },
+    {
+      "category": "pomme",
+      "source_file": "test-multiple_fruits/apple_195.JPG",
+      "git_blob_sha": "9c8f6645b0be31a4fb59837d610129f01946d6b7",
+      "source_url": "https://raw.githubusercontent.com/fruits-360/fruits-360-multi/d6b0f819d9df88620b907d170c6377b194bbe629/test-multiple_fruits/apple_195.JPG"
+    },
+    {
+      "category": "pomme",
+      "source_file": "test-multiple_fruits/apple_224.jpg",
+      "git_blob_sha": "5d4e5263d9875e0c853908b5904773bd8e817fec",
+      "source_url": "https://raw.githubusercontent.com/fruits-360/fruits-360-multi/d6b0f819d9df88620b907d170c6377b194bbe629/test-multiple_fruits/apple_224.jpg"
+    },
+    {
+      "category": "pomme",
+      "source_file": "test-multiple_fruits/apple_137.JPG",
+      "git_blob_sha": "8b744b340af39a5f9923aa334acf4847bb94ef07",
+      "source_url": "https://raw.githubusercontent.com/fruits-360/fruits-360-multi/d6b0f819d9df88620b907d170c6377b194bbe629/test-multiple_fruits/apple_137.JPG"
+    },
+    {
+      "category": "pomme",
+      "source_file": "test-multiple_fruits/apple_74.jpg",
+      "git_blob_sha": "01188ce15f5738df410e3cf6ed098e1139804fb3",
+      "source_url": "https://raw.githubusercontent.com/fruits-360/fruits-360-multi/d6b0f819d9df88620b907d170c6377b194bbe629/test-multiple_fruits/apple_74.jpg"
+    },
+    {
+      "category": "pomme",
+      "source_file": "test-multiple_fruits/apple_pear_9.jpg",
+      "git_blob_sha": "b7bcae8a0a18e612ee4113169511fa4a9db66ea6",
+      "source_url": "https://raw.githubusercontent.com/fruits-360/fruits-360-multi/d6b0f819d9df88620b907d170c6377b194bbe629/test-multiple_fruits/apple_pear_9.jpg"
+    },
+    {
+      "category": "pomme",
+      "source_file": "test-multiple_fruits/apple_61.jpg",
+      "git_blob_sha": "3a02b3bfc1118687372c92fa1712e22cfcb131bb",
+      "source_url": "https://raw.githubusercontent.com/fruits-360/fruits-360-multi/d6b0f819d9df88620b907d170c6377b194bbe629/test-multiple_fruits/apple_61.jpg"
+    },
+    {
+      "category": "pomme",
+      "source_file": "test-multiple_fruits/apple_218.jpg",
+      "git_blob_sha": "d7e7d2bd58d160b19afc42db74463d4feaa5d917",
+      "source_url": "https://raw.githubusercontent.com/fruits-360/fruits-360-multi/d6b0f819d9df88620b907d170c6377b194bbe629/test-multiple_fruits/apple_218.jpg"
+    },
+    {
+      "category": "pomme",
+      "source_file": "test-multiple_fruits/apple_quince_2.jpg",
+      "git_blob_sha": "0ab41eb947490383d2823ec974473f5723fe8b33",
+      "source_url": "https://raw.githubusercontent.com/fruits-360/fruits-360-multi/d6b0f819d9df88620b907d170c6377b194bbe629/test-multiple_fruits/apple_quince_2.jpg"
+    },
+    {
+      "category": "pomme",
+      "source_file": "test-multiple_fruits/apple_peper_tomato_1.jpg",
+      "git_blob_sha": "c00df4d486643451f9bc4bb9eb35a145ee8bdfef",
+      "source_url": "https://raw.githubusercontent.com/fruits-360/fruits-360-multi/d6b0f819d9df88620b907d170c6377b194bbe629/test-multiple_fruits/apple_peper_tomato_1.jpg"
+    },
+    {
+      "category": "pomme",
+      "source_file": "test-multiple_fruits/apple_39.jpg",
+      "git_blob_sha": "bfd52ff4c0af985e7e58f74ba951538bf971426c",
+      "source_url": "https://raw.githubusercontent.com/fruits-360/fruits-360-multi/d6b0f819d9df88620b907d170c6377b194bbe629/test-multiple_fruits/apple_39.jpg"
+    },
+    {
+      "category": "pomme",
+      "source_file": "test-multiple_fruits/apple_46.jpg",
+      "git_blob_sha": "f91835de250bd376cee5be6e3f23f6376d7f29ec",
+      "source_url": "https://raw.githubusercontent.com/fruits-360/fruits-360-multi/d6b0f819d9df88620b907d170c6377b194bbe629/test-multiple_fruits/apple_46.jpg"
+    },
+    {
+      "category": "pomme",
+      "source_file": "test-multiple_fruits/apple_carrot_lemon_watermelon_1.jpg",
+      "git_blob_sha": "d1a1a410f5a2bbc94d38e4c97e3c627d5d632afc",
+      "source_url": "https://raw.githubusercontent.com/fruits-360/fruits-360-multi/d6b0f819d9df88620b907d170c6377b194bbe629/test-multiple_fruits/apple_carrot_lemon_watermelon_1.jpg"
+    },
+    {
+      "category": "pomme",
+      "source_file": "test-multiple_fruits/apple_pear_11.jpg",
+      "git_blob_sha": "7ededb44a22877d6ec44dac1946e45333a3f215a",
+      "source_url": "https://raw.githubusercontent.com/fruits-360/fruits-360-multi/d6b0f819d9df88620b907d170c6377b194bbe629/test-multiple_fruits/apple_pear_11.jpg"
+    },
+    {
+      "category": "pomme",
+      "source_file": "test-multiple_fruits/apple_20.jpg",
+      "git_blob_sha": "86f901b9335979f5b7d6e96a25e0da46555665f8",
+      "source_url": "https://raw.githubusercontent.com/fruits-360/fruits-360-multi/d6b0f819d9df88620b907d170c6377b194bbe629/test-multiple_fruits/apple_20.jpg"
+    },
+    {
+      "category": "pomme",
+      "source_file": "test-multiple_fruits/apple_197.JPG",
+      "git_blob_sha": "a216b2d2a9577e9d48692dbc2d64c6eed4ff4660",
+      "source_url": "https://raw.githubusercontent.com/fruits-360/fruits-360-multi/d6b0f819d9df88620b907d170c6377b194bbe629/test-multiple_fruits/apple_197.JPG"
+    },
+    {
+      "category": "pomme",
+      "source_file": "test-multiple_fruits/apple_pear_10.jpg",
+      "git_blob_sha": "4f21299cffcdd54b9e457067c5c33a702d73165f",
+      "source_url": "https://raw.githubusercontent.com/fruits-360/fruits-360-multi/d6b0f819d9df88620b907d170c6377b194bbe629/test-multiple_fruits/apple_pear_10.jpg"
+    },
+    {
+      "category": "pomme",
+      "source_file": "test-multiple_fruits/apple_220.jpg",
+      "git_blob_sha": "667f18436aab279d108b065291ffacb6423bd38f",
+      "source_url": "https://raw.githubusercontent.com/fruits-360/fruits-360-multi/d6b0f819d9df88620b907d170c6377b194bbe629/test-multiple_fruits/apple_220.jpg"
+    },
+    {
+      "category": "pomme",
+      "source_file": "test-multiple_fruits/apple_107.JPG",
+      "git_blob_sha": "61e3eabf1c797180160d8987abe6e3464cfddaba",
+      "source_url": "https://raw.githubusercontent.com/fruits-360/fruits-360-multi/d6b0f819d9df88620b907d170c6377b194bbe629/test-multiple_fruits/apple_107.JPG"
+    },
+    {
+      "category": "pomme",
+      "source_file": "test-multiple_fruits/apple_pear_pumpkin.jpg",
+      "git_blob_sha": "089257c06867718be0b8865d558acfdad685529c",
+      "source_url": "https://raw.githubusercontent.com/fruits-360/fruits-360-multi/d6b0f819d9df88620b907d170c6377b194bbe629/test-multiple_fruits/apple_pear_pumpkin.jpg"
+    },
+    {
+      "category": "pomme",
+      "source_file": "test-multiple_fruits/apple_222.jpg",
+      "git_blob_sha": "fe61ac10c1f5cfa5bc6b066a0618c66eb04ab834",
+      "source_url": "https://raw.githubusercontent.com/fruits-360/fruits-360-multi/d6b0f819d9df88620b907d170c6377b194bbe629/test-multiple_fruits/apple_222.jpg"
+    },
+    {
+      "category": "pomme",
+      "source_file": "test-multiple_fruits/apple_orange_3.jpg",
+      "git_blob_sha": "441f19e09c482e9026e71e7e1b4a208718bebf0e",
+      "source_url": "https://raw.githubusercontent.com/fruits-360/fruits-360-multi/d6b0f819d9df88620b907d170c6377b194bbe629/test-multiple_fruits/apple_orange_3.jpg"
+    },
+    {
+      "category": "pomme",
+      "source_file": "test-multiple_fruits/apple_102.JPG",
+      "git_blob_sha": "a55f4d1b5bd753189e7cf6c39100f2171f490f0c",
+      "source_url": "https://raw.githubusercontent.com/fruits-360/fruits-360-multi/d6b0f819d9df88620b907d170c6377b194bbe629/test-multiple_fruits/apple_102.JPG"
+    },
+    {
+      "category": "pomme",
+      "source_file": "test-multiple_fruits/apple_22.jpg",
+      "git_blob_sha": "e311cadabae0bc616c495444ccdb77f7f96e5b0e",
+      "source_url": "https://raw.githubusercontent.com/fruits-360/fruits-360-multi/d6b0f819d9df88620b907d170c6377b194bbe629/test-multiple_fruits/apple_22.jpg"
+    },
+    {
+      "category": "pomme",
+      "source_file": "test-multiple_fruits/apple_142.JPG",
+      "git_blob_sha": "d32bb3445a76f46a8677d4ca469ba881a96a292e",
+      "source_url": "https://raw.githubusercontent.com/fruits-360/fruits-360-multi/d6b0f819d9df88620b907d170c6377b194bbe629/test-multiple_fruits/apple_142.JPG"
+    },
+    {
+      "category": "pomme",
+      "source_file": "test-multiple_fruits/apple_157.JPG",
+      "git_blob_sha": "17359e57098e56374e9bc68a07f519269c05fea2",
+      "source_url": "https://raw.githubusercontent.com/fruits-360/fruits-360-multi/d6b0f819d9df88620b907d170c6377b194bbe629/test-multiple_fruits/apple_157.JPG"
+    },
+    {
+      "category": "pomme",
+      "source_file": "test-multiple_fruits/apple_166.JPG",
+      "git_blob_sha": "6d8e100c7957ffc6fb302e6ae2e19e55aea8829d",
+      "source_url": "https://raw.githubusercontent.com/fruits-360/fruits-360-multi/d6b0f819d9df88620b907d170c6377b194bbe629/test-multiple_fruits/apple_166.JPG"
+    },
+    {
+      "category": "pomme",
+      "source_file": "test-multiple_fruits/apple_188.JPG",
+      "git_blob_sha": "a1932e64b982e8c0d5afea022de5ad2e0d5b8f3b",
+      "source_url": "https://raw.githubusercontent.com/fruits-360/fruits-360-multi/d6b0f819d9df88620b907d170c6377b194bbe629/test-multiple_fruits/apple_188.JPG"
+    },
+    {
+      "category": "pomme",
+      "source_file": "test-multiple_fruits/apple_75.jpg",
+      "git_blob_sha": "ed868ddea8f915fc09c187f7b93a9c234600641a",
+      "source_url": "https://raw.githubusercontent.com/fruits-360/fruits-360-multi/d6b0f819d9df88620b907d170c6377b194bbe629/test-multiple_fruits/apple_75.jpg"
+    },
+    {
+      "category": "pomme",
+      "source_file": "test-multiple_fruits/apple_127.JPG",
+      "git_blob_sha": "3b8bd44f1e47a83ae89deb2088c1f4d73118ccc1",
+      "source_url": "https://raw.githubusercontent.com/fruits-360/fruits-360-multi/d6b0f819d9df88620b907d170c6377b194bbe629/test-multiple_fruits/apple_127.JPG"
+    },
+    {
+      "category": "pomme",
+      "source_file": "test-multiple_fruits/apple_211.JPG",
+      "git_blob_sha": "11e240c9445644212cab01c3a759f139c35301d8",
+      "source_url": "https://raw.githubusercontent.com/fruits-360/fruits-360-multi/d6b0f819d9df88620b907d170c6377b194bbe629/test-multiple_fruits/apple_211.JPG"
+    },
+    {
+      "category": "pomme",
+      "source_file": "test-multiple_fruits/apple_19.jpg",
+      "git_blob_sha": "3e81e4cf4f689e6d86d4ec042f8b15fa9c29fbc1",
+      "source_url": "https://raw.githubusercontent.com/fruits-360/fruits-360-multi/d6b0f819d9df88620b907d170c6377b194bbe629/test-multiple_fruits/apple_19.jpg"
+    },
+    {
+      "category": "pomme",
+      "source_file": "test-multiple_fruits/apple_152.JPG",
+      "git_blob_sha": "1affb78f480be478fe672412a8fc25ca7ad7cec9",
+      "source_url": "https://raw.githubusercontent.com/fruits-360/fruits-360-multi/d6b0f819d9df88620b907d170c6377b194bbe629/test-multiple_fruits/apple_152.JPG"
+    },
+    {
+      "category": "pomme",
+      "source_file": "test-multiple_fruits/apple_100.JPG",
+      "git_blob_sha": "c72e1b8d25fda6950dd5201147184c1696c9ac01",
+      "source_url": "https://raw.githubusercontent.com/fruits-360/fruits-360-multi/d6b0f819d9df88620b907d170c6377b194bbe629/test-multiple_fruits/apple_100.JPG"
+    },
+    {
+      "category": "pomme",
+      "source_file": "test-multiple_fruits/apple_blackberry_cherry(wax)_plum_raspberry.jpg",
+      "git_blob_sha": "c53c82b1c655962b0cdaedf96725bff429b743d8",
+      "source_url": "https://raw.githubusercontent.com/fruits-360/fruits-360-multi/d6b0f819d9df88620b907d170c6377b194bbe629/test-multiple_fruits/apple_blackberry_cherry%28wax%29_plum_raspberry.jpg"
+    },
+    {
+      "category": "pomme",
+      "source_file": "test-multiple_fruits/apple_apricot_peach_peach(flat)_pear_plum_pomegranate_2.jpg",
+      "git_blob_sha": "43a307c5e88b5e8a7bc928286d97e07f4c088fe1",
+      "source_url": "https://raw.githubusercontent.com/fruits-360/fruits-360-multi/d6b0f819d9df88620b907d170c6377b194bbe629/test-multiple_fruits/apple_apricot_peach_peach%28flat%29_pear_plum_pomegranate_2.jpg"
+    },
+    {
+      "category": "pomme",
+      "source_file": "test-multiple_fruits/apple_97.JPG",
+      "git_blob_sha": "acae07a8ee8c20161f2b888a738f1a3bc989dfc6",
+      "source_url": "https://raw.githubusercontent.com/fruits-360/fruits-360-multi/d6b0f819d9df88620b907d170c6377b194bbe629/test-multiple_fruits/apple_97.JPG"
+    },
+    {
+      "category": "pomme",
+      "source_file": "test-multiple_fruits/apple_143.JPG",
+      "git_blob_sha": "0adc9b6a78c646c443cea3d088b646648dd9aa32",
+      "source_url": "https://raw.githubusercontent.com/fruits-360/fruits-360-multi/d6b0f819d9df88620b907d170c6377b194bbe629/test-multiple_fruits/apple_143.JPG"
+    },
+    {
+      "category": "pomme",
+      "source_file": "test-multiple_fruits/apple_40.jpg",
+      "git_blob_sha": "0ebef132bb4ddf403d264f9c72c65858afe3ccd2",
+      "source_url": "https://raw.githubusercontent.com/fruits-360/fruits-360-multi/d6b0f819d9df88620b907d170c6377b194bbe629/test-multiple_fruits/apple_40.jpg"
+    },
+    {
+      "category": "pomme",
+      "source_file": "test-multiple_fruits/apple_8.jpg",
+      "git_blob_sha": "c8f530b13af6c38226023716e58e304b27399e5a",
+      "source_url": "https://raw.githubusercontent.com/fruits-360/fruits-360-multi/d6b0f819d9df88620b907d170c6377b194bbe629/test-multiple_fruits/apple_8.jpg"
+    },
+    {
+      "category": "pomme",
+      "source_file": "test-multiple_fruits/apple_82.jpg",
+      "git_blob_sha": "b8242aa1d9e7ce903392ea6f710982d9ff8608ba",
+      "source_url": "https://raw.githubusercontent.com/fruits-360/fruits-360-multi/d6b0f819d9df88620b907d170c6377b194bbe629/test-multiple_fruits/apple_82.jpg"
+    },
+    {
+      "category": "banane",
+      "source_file": "test-multiple_fruits/banana_peach_1.jpg",
+      "git_blob_sha": "e4485885a6cc3b00af2700b827ba11202c7b8afb",
+      "source_url": "https://raw.githubusercontent.com/fruits-360/fruits-360-multi/d6b0f819d9df88620b907d170c6377b194bbe629/test-multiple_fruits/banana_peach_1.jpg"
+    },
+    {
+      "category": "banane",
+      "source_file": "test-multiple_fruits/banana_quince_2.jpg",
+      "git_blob_sha": "88d00faa8c0ac80a6beb65f8ecd0ba7165fd33f9",
+      "source_url": "https://raw.githubusercontent.com/fruits-360/fruits-360-multi/d6b0f819d9df88620b907d170c6377b194bbe629/test-multiple_fruits/banana_quince_2.jpg"
+    },
+    {
+      "category": "banane",
+      "source_file": "test-multiple_fruits/banana_quince_1.jpg",
+      "git_blob_sha": "9fcd59f8b4ef531e1c040c1211a656d1ee15ceca",
+      "source_url": "https://raw.githubusercontent.com/fruits-360/fruits-360-multi/d6b0f819d9df88620b907d170c6377b194bbe629/test-multiple_fruits/banana_quince_1.jpg"
+    },
+    {
+      "category": "banane",
+      "source_file": "test-multiple_fruits/banana_tomato_2.jpg",
+      "git_blob_sha": "afb44192ba709e6a4a601a4a300a592f7243ac79",
+      "source_url": "https://raw.githubusercontent.com/fruits-360/fruits-360-multi/d6b0f819d9df88620b907d170c6377b194bbe629/test-multiple_fruits/banana_tomato_2.jpg"
+    },
+    {
+      "category": "banane",
+      "source_file": "test-multiple_fruits/banana_grape.jpg",
+      "git_blob_sha": "a72603de3034ab46afc0a6512c98ef18309d62f2",
+      "source_url": "https://raw.githubusercontent.com/fruits-360/fruits-360-multi/d6b0f819d9df88620b907d170c6377b194bbe629/test-multiple_fruits/banana_grape.jpg"
+    },
+    {
+      "category": "banane",
+      "source_file": "test-multiple_fruits/banana_orange.jpg",
+      "git_blob_sha": "1ae00c163a675b894c608bf1e09aad5170caff1c",
+      "source_url": "https://raw.githubusercontent.com/fruits-360/fruits-360-multi/d6b0f819d9df88620b907d170c6377b194bbe629/test-multiple_fruits/banana_orange.jpg"
+    },
+    {
+      "category": "banane",
+      "source_file": "test-multiple_fruits/banana_tomato.jpg",
+      "git_blob_sha": "0248aef8516b4964cb98d48d728f42c1fe696f59",
+      "source_url": "https://raw.githubusercontent.com/fruits-360/fruits-360-multi/d6b0f819d9df88620b907d170c6377b194bbe629/test-multiple_fruits/banana_tomato.jpg"
+    },
+    {
+      "category": "banane",
+      "source_file": "test-multiple_fruits/banana_cabbage_tomato_1.jpg",
+      "git_blob_sha": "a93be8e4c7039ef15ae1ec8d5c6ea6da04ab96f4",
+      "source_url": "https://raw.githubusercontent.com/fruits-360/fruits-360-multi/d6b0f819d9df88620b907d170c6377b194bbe629/test-multiple_fruits/banana_cabbage_tomato_1.jpg"
+    },
+    {
+      "category": "banane",
+      "source_file": "test-multiple_fruits/banana_2.jpg",
+      "git_blob_sha": "6be4cf11ea46cb9a1ed908ab97d55dba3731e65d",
+      "source_url": "https://raw.githubusercontent.com/fruits-360/fruits-360-multi/d6b0f819d9df88620b907d170c6377b194bbe629/test-multiple_fruits/banana_2.jpg"
+    },
+    {
+      "category": "banane",
+      "source_file": "test-multiple_fruits/banana_1.jpg",
+      "git_blob_sha": "043402d593937a746619444f821ac38f02f9f2b9",
+      "source_url": "https://raw.githubusercontent.com/fruits-360/fruits-360-multi/d6b0f819d9df88620b907d170c6377b194bbe629/test-multiple_fruits/banana_1.jpg"
+    },
+    {
+      "category": "banane",
+      "source_file": "test-multiple_fruits/banana_3.jpg",
+      "git_blob_sha": "c1d3e18885097df75fbbef14c20081050400fa5b",
+      "source_url": "https://raw.githubusercontent.com/fruits-360/fruits-360-multi/d6b0f819d9df88620b907d170c6377b194bbe629/test-multiple_fruits/banana_3.jpg"
+    },
+    {
+      "category": "banane",
+      "source_file": "test-multiple_fruits/banana(lady_finger)_mango.jpg",
+      "git_blob_sha": "18f3c7e065628619d6924a8fc450713cc4772481",
+      "source_url": "https://raw.githubusercontent.com/fruits-360/fruits-360-multi/d6b0f819d9df88620b907d170c6377b194bbe629/test-multiple_fruits/banana%28lady_finger%29_mango.jpg"
+    },
+    {
+      "category": "poivron",
+      "source_file": "test-multiple_fruits/pepper_32.JPG",
+      "git_blob_sha": "0fdd32aba89c54458a146b1434be92fd23788b55",
+      "source_url": "https://raw.githubusercontent.com/fruits-360/fruits-360-multi/d6b0f819d9df88620b907d170c6377b194bbe629/test-multiple_fruits/pepper_32.JPG"
+    },
+    {
+      "category": "poivron",
+      "source_file": "test-multiple_fruits/cucumber_pepper_tomato_2.jpg",
+      "git_blob_sha": "624012977198c75b8cdf0a7d314bf19ce426c2df",
+      "source_url": "https://raw.githubusercontent.com/fruits-360/fruits-360-multi/d6b0f819d9df88620b907d170c6377b194bbe629/test-multiple_fruits/cucumber_pepper_tomato_2.jpg"
+    },
+    {
+      "category": "poivron",
+      "source_file": "test-multiple_fruits/pepper_57.JPG",
+      "git_blob_sha": "3da77c8e40673133aca7b551e059bd05d70a6bd3",
+      "source_url": "https://raw.githubusercontent.com/fruits-360/fruits-360-multi/d6b0f819d9df88620b907d170c6377b194bbe629/test-multiple_fruits/pepper_57.JPG"
+    },
+    {
+      "category": "poivron",
+      "source_file": "test-multiple_fruits/cabbage_carrot_pepper_2.jpg",
+      "git_blob_sha": "253dc5f1f2bd1a89565fcdeeb3647caa64aa7854",
+      "source_url": "https://raw.githubusercontent.com/fruits-360/fruits-360-multi/d6b0f819d9df88620b907d170c6377b194bbe629/test-multiple_fruits/cabbage_carrot_pepper_2.jpg"
+    },
+    {
+      "category": "poivron",
+      "source_file": "test-multiple_fruits/pepper_54.JPG",
+      "git_blob_sha": "c53989faf4bf33ff2ec8c3b315318fb18aa09842",
+      "source_url": "https://raw.githubusercontent.com/fruits-360/fruits-360-multi/d6b0f819d9df88620b907d170c6377b194bbe629/test-multiple_fruits/pepper_54.JPG"
+    },
+    {
+      "category": "poivron",
+      "source_file": "test-multiple_fruits/pepper_3.jpg",
+      "git_blob_sha": "a664f8f8580838199d02d66af2e3882d01c05b1a",
+      "source_url": "https://raw.githubusercontent.com/fruits-360/fruits-360-multi/d6b0f819d9df88620b907d170c6377b194bbe629/test-multiple_fruits/pepper_3.jpg"
+    },
+    {
+      "category": "poivron",
+      "source_file": "test-multiple_fruits/pepper_16.jpg",
+      "git_blob_sha": "6c809d0cb753ab254ab459f9ccd0a57bf2f0c80e",
+      "source_url": "https://raw.githubusercontent.com/fruits-360/fruits-360-multi/d6b0f819d9df88620b907d170c6377b194bbe629/test-multiple_fruits/pepper_16.jpg"
+    },
+    {
+      "category": "poivron",
+      "source_file": "test-multiple_fruits/pepper_83.jpg",
+      "git_blob_sha": "b70954fc2f782470374cece5d007373a8481fb08",
+      "source_url": "https://raw.githubusercontent.com/fruits-360/fruits-360-multi/d6b0f819d9df88620b907d170c6377b194bbe629/test-multiple_fruits/pepper_83.jpg"
+    },
+    {
+      "category": "poivron",
+      "source_file": "test-multiple_fruits/pepper_31.JPG",
+      "git_blob_sha": "06463a590660df0f74ee4c9c14aa152ff226dd94",
+      "source_url": "https://raw.githubusercontent.com/fruits-360/fruits-360-multi/d6b0f819d9df88620b907d170c6377b194bbe629/test-multiple_fruits/pepper_31.JPG"
+    },
+    {
+      "category": "poivron",
+      "source_file": "test-multiple_fruits/pepper_48.JPG",
+      "git_blob_sha": "d705fcc205a5bda66fd3991c89876cc8346526bd",
+      "source_url": "https://raw.githubusercontent.com/fruits-360/fruits-360-multi/d6b0f819d9df88620b907d170c6377b194bbe629/test-multiple_fruits/pepper_48.JPG"
+    },
+    {
+      "category": "poivron",
+      "source_file": "test-multiple_fruits/pepper_58.JPG",
+      "git_blob_sha": "fd9a3a834063a9827fdce74764485e5915e45aec",
+      "source_url": "https://raw.githubusercontent.com/fruits-360/fruits-360-multi/d6b0f819d9df88620b907d170c6377b194bbe629/test-multiple_fruits/pepper_58.JPG"
+    },
+    {
+      "category": "poivron",
+      "source_file": "test-multiple_fruits/pepper_1.jpg",
+      "git_blob_sha": "d672253b221d24f3c861a09e6c66ef31e7072f9c",
+      "source_url": "https://raw.githubusercontent.com/fruits-360/fruits-360-multi/d6b0f819d9df88620b907d170c6377b194bbe629/test-multiple_fruits/pepper_1.jpg"
+    },
+    {
+      "category": "poivron",
+      "source_file": "test-multiple_fruits/pepper_65.jpg",
+      "git_blob_sha": "5a2e8d64c3e7e68b341346f3922a3e82a7fb13c5",
+      "source_url": "https://raw.githubusercontent.com/fruits-360/fruits-360-multi/d6b0f819d9df88620b907d170c6377b194bbe629/test-multiple_fruits/pepper_65.jpg"
+    },
+    {
+      "category": "poivron",
+      "source_file": "test-multiple_fruits/pepper_26.JPG",
+      "git_blob_sha": "26c60741a4c23b6831b9979487bedcdaa05f26e0",
+      "source_url": "https://raw.githubusercontent.com/fruits-360/fruits-360-multi/d6b0f819d9df88620b907d170c6377b194bbe629/test-multiple_fruits/pepper_26.JPG"
+    },
+    {
+      "category": "poivron",
+      "source_file": "test-multiple_fruits/pepper_8.jpg",
+      "git_blob_sha": "bd1ddec91452f08fafc7f99cd1793a1e9d79f91c",
+      "source_url": "https://raw.githubusercontent.com/fruits-360/fruits-360-multi/d6b0f819d9df88620b907d170c6377b194bbe629/test-multiple_fruits/pepper_8.jpg"
+    },
+    {
+      "category": "poivron",
+      "source_file": "test-multiple_fruits/pepper_4.jpg",
+      "git_blob_sha": "09280e1e531cf98f176566f4c13ecbfc00362d25",
+      "source_url": "https://raw.githubusercontent.com/fruits-360/fruits-360-multi/d6b0f819d9df88620b907d170c6377b194bbe629/test-multiple_fruits/pepper_4.jpg"
+    },
+    {
+      "category": "poivron",
+      "source_file": "test-multiple_fruits/pepper_24.JPG",
+      "git_blob_sha": "3336f442f7ffd6d456705c183c73e61be4f8e052",
+      "source_url": "https://raw.githubusercontent.com/fruits-360/fruits-360-multi/d6b0f819d9df88620b907d170c6377b194bbe629/test-multiple_fruits/pepper_24.JPG"
+    },
+    {
+      "category": "poivron",
+      "source_file": "test-multiple_fruits/pepper_20.JPG",
+      "git_blob_sha": "85d86077a0b1facaceb76c1116d9fdb0a4936aad",
+      "source_url": "https://raw.githubusercontent.com/fruits-360/fruits-360-multi/d6b0f819d9df88620b907d170c6377b194bbe629/test-multiple_fruits/pepper_20.JPG"
+    },
+    {
+      "category": "poivron",
+      "source_file": "test-multiple_fruits/pepper_51.JPG",
+      "git_blob_sha": "31a567ff7ac54cbcfce554ebccf6eb766f8f536d",
+      "source_url": "https://raw.githubusercontent.com/fruits-360/fruits-360-multi/d6b0f819d9df88620b907d170c6377b194bbe629/test-multiple_fruits/pepper_51.JPG"
+    },
+    {
+      "category": "poivron",
+      "source_file": "test-multiple_fruits/blackberry_potato_pepper.jpg",
+      "git_blob_sha": "31bf48c8b252076f34f2fc241028982a77ebe3b2",
+      "source_url": "https://raw.githubusercontent.com/fruits-360/fruits-360-multi/d6b0f819d9df88620b907d170c6377b194bbe629/test-multiple_fruits/blackberry_potato_pepper.jpg"
+    },
+    {
+      "category": "poivron",
+      "source_file": "test-multiple_fruits/pepper_60.JPG",
+      "git_blob_sha": "314e0fb6a56ba4b328db9bde789c3a4a86947c89",
+      "source_url": "https://raw.githubusercontent.com/fruits-360/fruits-360-multi/d6b0f819d9df88620b907d170c6377b194bbe629/test-multiple_fruits/pepper_60.JPG"
+    },
+    {
+      "category": "poivron",
+      "source_file": "test-multiple_fruits/cucumber_pepper_tomato.jpg",
+      "git_blob_sha": "e859207145ee7ad619e6beec84bc8dd3f6538062",
+      "source_url": "https://raw.githubusercontent.com/fruits-360/fruits-360-multi/d6b0f819d9df88620b907d170c6377b194bbe629/test-multiple_fruits/cucumber_pepper_tomato.jpg"
+    },
+    {
+      "category": "poivron",
+      "source_file": "test-multiple_fruits/pepper_79.jpg",
+      "git_blob_sha": "ab330cd878e4794c3099c87382ae05562e1ea4be",
+      "source_url": "https://raw.githubusercontent.com/fruits-360/fruits-360-multi/d6b0f819d9df88620b907d170c6377b194bbe629/test-multiple_fruits/pepper_79.jpg"
+    },
+    {
+      "category": "poivron",
+      "source_file": "test-multiple_fruits/cabbage_carrot_pepper_1.jpg",
+      "git_blob_sha": "7fc7adabc0e447b38c078e24808ffdebcb337937",
+      "source_url": "https://raw.githubusercontent.com/fruits-360/fruits-360-multi/d6b0f819d9df88620b907d170c6377b194bbe629/test-multiple_fruits/cabbage_carrot_pepper_1.jpg"
+    },
+    {
+      "category": "poivron",
+      "source_file": "test-multiple_fruits/pepper_73.jpg",
+      "git_blob_sha": "4285f56a620995f2c28f5904dcb67a10c2f4bf57",
+      "source_url": "https://raw.githubusercontent.com/fruits-360/fruits-360-multi/d6b0f819d9df88620b907d170c6377b194bbe629/test-multiple_fruits/pepper_73.jpg"
+    },
+    {
+      "category": "poivron",
+      "source_file": "test-multiple_fruits/cucumber_pepper_tomato_1.jpg",
+      "git_blob_sha": "504dcddff6e071697dbef503363d29db025d9ac7",
+      "source_url": "https://raw.githubusercontent.com/fruits-360/fruits-360-multi/d6b0f819d9df88620b907d170c6377b194bbe629/test-multiple_fruits/cucumber_pepper_tomato_1.jpg"
+    },
+    {
+      "category": "poivron",
+      "source_file": "test-multiple_fruits/pepper_11.jpg",
+      "git_blob_sha": "cee3e3d977233b267d99888d62986d1fc925a86d",
+      "source_url": "https://raw.githubusercontent.com/fruits-360/fruits-360-multi/d6b0f819d9df88620b907d170c6377b194bbe629/test-multiple_fruits/pepper_11.jpg"
+    },
+    {
+      "category": "poivron",
+      "source_file": "test-multiple_fruits/pepper_63.JPG",
+      "git_blob_sha": "e858e2d1cb8724b8843afcf54bfcb78c991ab2bf",
+      "source_url": "https://raw.githubusercontent.com/fruits-360/fruits-360-multi/d6b0f819d9df88620b907d170c6377b194bbe629/test-multiple_fruits/pepper_63.JPG"
+    },
+    {
+      "category": "poivron",
+      "source_file": "test-multiple_fruits/pepper_40.jpg",
+      "git_blob_sha": "e4fb0b69cddc4b7a878f4fd468fe822b94d036c7",
+      "source_url": "https://raw.githubusercontent.com/fruits-360/fruits-360-multi/d6b0f819d9df88620b907d170c6377b194bbe629/test-multiple_fruits/pepper_40.jpg"
+    },
+    {
+      "category": "poivron",
+      "source_file": "test-multiple_fruits/pepper_50.JPG",
+      "git_blob_sha": "6f4986b74b94f79209e6b0a8daf002a669b9b674",
+      "source_url": "https://raw.githubusercontent.com/fruits-360/fruits-360-multi/d6b0f819d9df88620b907d170c6377b194bbe629/test-multiple_fruits/pepper_50.JPG"
+    },
+    {
+      "category": "poivron",
+      "source_file": "test-multiple_fruits/pepper_82.jpg",
+      "git_blob_sha": "1fb397308b9dcde630a739291f433449821398aa",
+      "source_url": "https://raw.githubusercontent.com/fruits-360/fruits-360-multi/d6b0f819d9df88620b907d170c6377b194bbe629/test-multiple_fruits/pepper_82.jpg"
+    },
+    {
+      "category": "poivron",
+      "source_file": "test-multiple_fruits/pepper_44.JPG",
+      "git_blob_sha": "915625e11d74dd8903689352df2b7c5e790fffa0",
+      "source_url": "https://raw.githubusercontent.com/fruits-360/fruits-360-multi/d6b0f819d9df88620b907d170c6377b194bbe629/test-multiple_fruits/pepper_44.JPG"
+    },
+    {
+      "category": "poivron",
+      "source_file": "test-multiple_fruits/pepper_23.JPG",
+      "git_blob_sha": "0bc96e89e9ace166f8df3f703b63601bbdb90501",
+      "source_url": "https://raw.githubusercontent.com/fruits-360/fruits-360-multi/d6b0f819d9df88620b907d170c6377b194bbe629/test-multiple_fruits/pepper_23.JPG"
+    },
+    {
+      "category": "poivron",
+      "source_file": "test-multiple_fruits/pepper_potato_1.jpg",
+      "git_blob_sha": "3f9d9547e06cec7a7d5f4330459ea454d3f27bc1",
+      "source_url": "https://raw.githubusercontent.com/fruits-360/fruits-360-multi/d6b0f819d9df88620b907d170c6377b194bbe629/test-multiple_fruits/pepper_potato_1.jpg"
+    },
+    {
+      "category": "poivron",
+      "source_file": "test-multiple_fruits/pepper_14.jpg",
+      "git_blob_sha": "6f2faa5464511007dc2ba5025e5ef5746b2fc3ac",
+      "source_url": "https://raw.githubusercontent.com/fruits-360/fruits-360-multi/d6b0f819d9df88620b907d170c6377b194bbe629/test-multiple_fruits/pepper_14.jpg"
+    },
+    {
+      "category": "poivron",
+      "source_file": "test-multiple_fruits/pepper_53.JPG",
+      "git_blob_sha": "cdc9029c16f7dbc6c8dd46b6ec57c23a3271f650",
+      "source_url": "https://raw.githubusercontent.com/fruits-360/fruits-360-multi/d6b0f819d9df88620b907d170c6377b194bbe629/test-multiple_fruits/pepper_53.JPG"
+    },
+    {
+      "category": "poivron",
+      "source_file": "test-multiple_fruits/pepper_29.JPG",
+      "git_blob_sha": "a0a2f728df02353086dbeaa6790bbb4b4afab738",
+      "source_url": "https://raw.githubusercontent.com/fruits-360/fruits-360-multi/d6b0f819d9df88620b907d170c6377b194bbe629/test-multiple_fruits/pepper_29.JPG"
+    },
+    {
+      "category": "poivron",
+      "source_file": "test-multiple_fruits/pepper_55.JPG",
+      "git_blob_sha": "0e9ae68271943e764ceac5ad27356d97f1e963e2",
+      "source_url": "https://raw.githubusercontent.com/fruits-360/fruits-360-multi/d6b0f819d9df88620b907d170c6377b194bbe629/test-multiple_fruits/pepper_55.JPG"
+    },
+    {
+      "category": "poivron",
+      "source_file": "test-multiple_fruits/pepper_30.JPG",
+      "git_blob_sha": "3a62d0a632a00834f7d16d75c66042236c4845e8",
+      "source_url": "https://raw.githubusercontent.com/fruits-360/fruits-360-multi/d6b0f819d9df88620b907d170c6377b194bbe629/test-multiple_fruits/pepper_30.JPG"
+    },
+    {
+      "category": "poivron",
+      "source_file": "test-multiple_fruits/pepper_10.jpg",
+      "git_blob_sha": "25598d87e28921e5a31f22ef1562602f7274f38e",
+      "source_url": "https://raw.githubusercontent.com/fruits-360/fruits-360-multi/d6b0f819d9df88620b907d170c6377b194bbe629/test-multiple_fruits/pepper_10.jpg"
+    },
+    {
+      "category": "poivron",
+      "source_file": "test-multiple_fruits/pepper_6.jpg",
+      "git_blob_sha": "896c3896b05952d235e0d278e2ac0a671711f2e1",
+      "source_url": "https://raw.githubusercontent.com/fruits-360/fruits-360-multi/d6b0f819d9df88620b907d170c6377b194bbe629/test-multiple_fruits/pepper_6.jpg"
+    },
+    {
+      "category": "poivron",
+      "source_file": "test-multiple_fruits/pepper_43.JPG",
+      "git_blob_sha": "f94f804ffc4ed7017790620c325f29bc868cf556",
+      "source_url": "https://raw.githubusercontent.com/fruits-360/fruits-360-multi/d6b0f819d9df88620b907d170c6377b194bbe629/test-multiple_fruits/pepper_43.JPG"
+    },
+    {
+      "category": "poivron",
+      "source_file": "test-multiple_fruits/orange_pepper.jpg",
+      "git_blob_sha": "cc86a1ff5304f99e6640b468c1464ac2a8eba155",
+      "source_url": "https://raw.githubusercontent.com/fruits-360/fruits-360-multi/d6b0f819d9df88620b907d170c6377b194bbe629/test-multiple_fruits/orange_pepper.jpg"
+    },
+    {
+      "category": "poivron",
+      "source_file": "test-multiple_fruits/pepper.jpg",
+      "git_blob_sha": "2487d73ec319027471ff16009be2dea2349554c7",
+      "source_url": "https://raw.githubusercontent.com/fruits-360/fruits-360-multi/d6b0f819d9df88620b907d170c6377b194bbe629/test-multiple_fruits/pepper.jpg"
+    },
+    {
+      "category": "poivron",
+      "source_file": "test-multiple_fruits/pepper_13.jpg",
+      "git_blob_sha": "6cb87958ddddee79276e8d80a873782a81796c34",
+      "source_url": "https://raw.githubusercontent.com/fruits-360/fruits-360-multi/d6b0f819d9df88620b907d170c6377b194bbe629/test-multiple_fruits/pepper_13.jpg"
+    },
+    {
+      "category": "poivron",
+      "source_file": "test-multiple_fruits/pepper_21.JPG",
+      "git_blob_sha": "a2c665ea9d35428bd6735273dc96a5f7b2d1c081",
+      "source_url": "https://raw.githubusercontent.com/fruits-360/fruits-360-multi/d6b0f819d9df88620b907d170c6377b194bbe629/test-multiple_fruits/pepper_21.JPG"
+    },
+    {
+      "category": "poivron",
+      "source_file": "test-multiple_fruits/pepper_85.jpg",
+      "git_blob_sha": "53ba8b7c492731f3ed4857f0ca68fc456f752c4d",
+      "source_url": "https://raw.githubusercontent.com/fruits-360/fruits-360-multi/d6b0f819d9df88620b907d170c6377b194bbe629/test-multiple_fruits/pepper_85.jpg"
+    },
+    {
+      "category": "poivron",
+      "source_file": "test-multiple_fruits/pepper_71.jpg",
+      "git_blob_sha": "50257444bf92936db18894a6993635ea34492924",
+      "source_url": "https://raw.githubusercontent.com/fruits-360/fruits-360-multi/d6b0f819d9df88620b907d170c6377b194bbe629/test-multiple_fruits/pepper_71.jpg"
+    },
+    {
+      "category": "poivron",
+      "source_file": "test-multiple_fruits/pepper_67.jpg",
+      "git_blob_sha": "579d7f452815dbe5af01834c1b7b3550527fdccc",
+      "source_url": "https://raw.githubusercontent.com/fruits-360/fruits-360-multi/d6b0f819d9df88620b907d170c6377b194bbe629/test-multiple_fruits/pepper_67.jpg"
+    },
+    {
+      "category": "poivron",
+      "source_file": "test-multiple_fruits/pepper_tomato_1.jpg",
+      "git_blob_sha": "b5cfd48accb3055adbb2cf8e289fb95cbd2200a6",
+      "source_url": "https://raw.githubusercontent.com/fruits-360/fruits-360-multi/d6b0f819d9df88620b907d170c6377b194bbe629/test-multiple_fruits/pepper_tomato_1.jpg"
+    },
+    {
+      "category": "poivron",
+      "source_file": "test-multiple_fruits/pepper_77.jpg",
+      "git_blob_sha": "8b0eb796ad594191f5d413aef6d961741f28a1ed",
+      "source_url": "https://raw.githubusercontent.com/fruits-360/fruits-360-multi/d6b0f819d9df88620b907d170c6377b194bbe629/test-multiple_fruits/pepper_77.jpg"
+    },
+    {
+      "category": "poivron",
+      "source_file": "test-multiple_fruits/pepper_35.JPG",
+      "git_blob_sha": "7ee2b077123115fceefdc1e1c2e9b15860fd52e1",
+      "source_url": "https://raw.githubusercontent.com/fruits-360/fruits-360-multi/d6b0f819d9df88620b907d170c6377b194bbe629/test-multiple_fruits/pepper_35.JPG"
+    },
+    {
+      "category": "poivron",
+      "source_file": "test-multiple_fruits/pepper_68.jpg",
+      "git_blob_sha": "241b90e9220547a8fafcbdf14cb3bc939886c10a",
+      "source_url": "https://raw.githubusercontent.com/fruits-360/fruits-360-multi/d6b0f819d9df88620b907d170c6377b194bbe629/test-multiple_fruits/pepper_68.jpg"
+    },
+    {
+      "category": "poivron",
+      "source_file": "test-multiple_fruits/pepper_41.JPG",
+      "git_blob_sha": "2259b9a460e3627acc7d2f6683f71fecb626e335",
+      "source_url": "https://raw.githubusercontent.com/fruits-360/fruits-360-multi/d6b0f819d9df88620b907d170c6377b194bbe629/test-multiple_fruits/pepper_41.JPG"
+    },
+    {
+      "category": "poivron",
+      "source_file": "test-multiple_fruits/pepper_61.JPG",
+      "git_blob_sha": "f1b7c4cff812c6aad51a196bd4900bcbad619810",
+      "source_url": "https://raw.githubusercontent.com/fruits-360/fruits-360-multi/d6b0f819d9df88620b907d170c6377b194bbe629/test-multiple_fruits/pepper_61.JPG"
+    },
+    {
+      "category": "poivron",
+      "source_file": "test-multiple_fruits/pepper_7.jpg",
+      "git_blob_sha": "dba1a54eae7e1edd7772ea43f03b3f0019fd26de",
+      "source_url": "https://raw.githubusercontent.com/fruits-360/fruits-360-multi/d6b0f819d9df88620b907d170c6377b194bbe629/test-multiple_fruits/pepper_7.jpg"
+    },
+    {
+      "category": "poivron",
+      "source_file": "test-multiple_fruits/pepper_84.jpg",
+      "git_blob_sha": "c875064f43001b433d5c00368bfee7edce7d019c",
+      "source_url": "https://raw.githubusercontent.com/fruits-360/fruits-360-multi/d6b0f819d9df88620b907d170c6377b194bbe629/test-multiple_fruits/pepper_84.jpg"
+    },
+    {
+      "category": "poivron",
+      "source_file": "test-multiple_fruits/pepper_46.JPG",
+      "git_blob_sha": "2d9190e592ec2e23ad3c59ba5b664577002cc2c7",
+      "source_url": "https://raw.githubusercontent.com/fruits-360/fruits-360-multi/d6b0f819d9df88620b907d170c6377b194bbe629/test-multiple_fruits/pepper_46.JPG"
+    },
+    {
+      "category": "poivron",
+      "source_file": "test-multiple_fruits/pepper_18.JPG",
+      "git_blob_sha": "3ab5515bddf43fa59a0146e4147492436253fa22",
+      "source_url": "https://raw.githubusercontent.com/fruits-360/fruits-360-multi/d6b0f819d9df88620b907d170c6377b194bbe629/test-multiple_fruits/pepper_18.JPG"
+    },
+    {
+      "category": "poivron",
+      "source_file": "test-multiple_fruits/pepper_49.JPG",
+      "git_blob_sha": "a607c8c2e5726a8864f447df1f8734b8180c3d62",
+      "source_url": "https://raw.githubusercontent.com/fruits-360/fruits-360-multi/d6b0f819d9df88620b907d170c6377b194bbe629/test-multiple_fruits/pepper_49.JPG"
+    },
+    {
+      "category": "poivron",
+      "source_file": "test-multiple_fruits/pepper_2.jpg",
+      "git_blob_sha": "ac52f185ae87c67bf9c606dfb9ae26f9d0e817df",
+      "source_url": "https://raw.githubusercontent.com/fruits-360/fruits-360-multi/d6b0f819d9df88620b907d170c6377b194bbe629/test-multiple_fruits/pepper_2.jpg"
+    },
+    {
+      "category": "poivron",
+      "source_file": "test-multiple_fruits/pepper_75.jpg",
+      "git_blob_sha": "254fb83945701247d380c6dc9fb902268d6a4b1d",
+      "source_url": "https://raw.githubusercontent.com/fruits-360/fruits-360-multi/d6b0f819d9df88620b907d170c6377b194bbe629/test-multiple_fruits/pepper_75.jpg"
+    },
+    {
+      "category": "poivron",
+      "source_file": "test-multiple_fruits/pepper_34.JPG",
+      "git_blob_sha": "28a04851151b1e3e4340581ceb0d3d487159da99",
+      "source_url": "https://raw.githubusercontent.com/fruits-360/fruits-360-multi/d6b0f819d9df88620b907d170c6377b194bbe629/test-multiple_fruits/pepper_34.JPG"
+    },
+    {
+      "category": "poivron",
+      "source_file": "test-multiple_fruits/pepper_12.jpg",
+      "git_blob_sha": "a238f5ec74da03223b9a6eb698321994ab474f53",
+      "source_url": "https://raw.githubusercontent.com/fruits-360/fruits-360-multi/d6b0f819d9df88620b907d170c6377b194bbe629/test-multiple_fruits/pepper_12.jpg"
+    },
+    {
+      "category": "poivron",
+      "source_file": "test-multiple_fruits/pepper_37.JPG",
+      "git_blob_sha": "3bb2d15bae4d73c13571114ef886d8f7b7afa05f",
+      "source_url": "https://raw.githubusercontent.com/fruits-360/fruits-360-multi/d6b0f819d9df88620b907d170c6377b194bbe629/test-multiple_fruits/pepper_37.JPG"
+    },
+    {
+      "category": "poivron",
+      "source_file": "test-multiple_fruits/pepper_19.JPG",
+      "git_blob_sha": "47b960554705e0dfefaa2db0f2d834b1ae177b19",
+      "source_url": "https://raw.githubusercontent.com/fruits-360/fruits-360-multi/d6b0f819d9df88620b907d170c6377b194bbe629/test-multiple_fruits/pepper_19.JPG"
+    },
+    {
+      "category": "poivron",
+      "source_file": "test-multiple_fruits/pepper_70.jpg",
+      "git_blob_sha": "cf5c31853a20ac5091c38500da3233527971c82c",
+      "source_url": "https://raw.githubusercontent.com/fruits-360/fruits-360-multi/d6b0f819d9df88620b907d170c6377b194bbe629/test-multiple_fruits/pepper_70.jpg"
+    },
+    {
+      "category": "poivron",
+      "source_file": "test-multiple_fruits/pepper_5.jpg",
+      "git_blob_sha": "8788c52f4b2660d310adb910ede21e105d347173",
+      "source_url": "https://raw.githubusercontent.com/fruits-360/fruits-360-multi/d6b0f819d9df88620b907d170c6377b194bbe629/test-multiple_fruits/pepper_5.jpg"
+    },
+    {
+      "category": "poivron",
+      "source_file": "test-multiple_fruits/pepper_52.JPG",
+      "git_blob_sha": "5cb0361791b2595ed399fbaa5103535f2d050cb6",
+      "source_url": "https://raw.githubusercontent.com/fruits-360/fruits-360-multi/d6b0f819d9df88620b907d170c6377b194bbe629/test-multiple_fruits/pepper_52.JPG"
+    },
+    {
+      "category": "poivron",
+      "source_file": "test-multiple_fruits/pepper_80.jpg",
+      "git_blob_sha": "0d2fec285dcb55826a81e625ba70105b7765b06e",
+      "source_url": "https://raw.githubusercontent.com/fruits-360/fruits-360-multi/d6b0f819d9df88620b907d170c6377b194bbe629/test-multiple_fruits/pepper_80.jpg"
+    },
+    {
+      "category": "poivron",
+      "source_file": "test-multiple_fruits/pepper_76.jpg",
+      "git_blob_sha": "dd32ff4ceda4773fd147a2addfda9dd665a15e77",
+      "source_url": "https://raw.githubusercontent.com/fruits-360/fruits-360-multi/d6b0f819d9df88620b907d170c6377b194bbe629/test-multiple_fruits/pepper_76.jpg"
+    },
+    {
+      "category": "poivron",
+      "source_file": "test-multiple_fruits/cucumber_pepper_1.jpg",
+      "git_blob_sha": "823da4b11657ad4c3cc28afc10b152cad2619a27",
+      "source_url": "https://raw.githubusercontent.com/fruits-360/fruits-360-multi/d6b0f819d9df88620b907d170c6377b194bbe629/test-multiple_fruits/cucumber_pepper_1.jpg"
+    },
+    {
+      "category": "poivron",
+      "source_file": "test-multiple_fruits/pepper_62.JPG",
+      "git_blob_sha": "a5d4af0178f80cd823c6b5282d59b4fda8e436b9",
+      "source_url": "https://raw.githubusercontent.com/fruits-360/fruits-360-multi/d6b0f819d9df88620b907d170c6377b194bbe629/test-multiple_fruits/pepper_62.JPG"
+    },
+    {
+      "category": "poivron",
+      "source_file": "test-multiple_fruits/carrot_cucumber_pepper_1.jpg",
+      "git_blob_sha": "cc73bda118b364d3a52ab59de9e0df704138d7d7",
+      "source_url": "https://raw.githubusercontent.com/fruits-360/fruits-360-multi/d6b0f819d9df88620b907d170c6377b194bbe629/test-multiple_fruits/carrot_cucumber_pepper_1.jpg"
+    },
+    {
+      "category": "poivron",
+      "source_file": "test-multiple_fruits/pepper_78.jpg",
+      "git_blob_sha": "54bbb5a2aa46c5b48045dd33b65b222226575885",
+      "source_url": "https://raw.githubusercontent.com/fruits-360/fruits-360-multi/d6b0f819d9df88620b907d170c6377b194bbe629/test-multiple_fruits/pepper_78.jpg"
+    },
+    {
+      "category": "poivron",
+      "source_file": "test-multiple_fruits/pepper_72.jpg",
+      "git_blob_sha": "72388ef8f8a533435855ca8260eb792d9340fe2c",
+      "source_url": "https://raw.githubusercontent.com/fruits-360/fruits-360-multi/d6b0f819d9df88620b907d170c6377b194bbe629/test-multiple_fruits/pepper_72.jpg"
+    },
+    {
+      "category": "poivron",
+      "source_file": "test-multiple_fruits/pepper_42.JPG",
+      "git_blob_sha": "3d10a8cee367542f4df13804cdf34dccc68ac47f",
+      "source_url": "https://raw.githubusercontent.com/fruits-360/fruits-360-multi/d6b0f819d9df88620b907d170c6377b194bbe629/test-multiple_fruits/pepper_42.JPG"
+    },
+    {
+      "category": "poivron",
+      "source_file": "test-multiple_fruits/pepper_45.JPG",
+      "git_blob_sha": "87e6f358c671254c4a14068218009011f18b9e28",
+      "source_url": "https://raw.githubusercontent.com/fruits-360/fruits-360-multi/d6b0f819d9df88620b907d170c6377b194bbe629/test-multiple_fruits/pepper_45.JPG"
+    },
+    {
+      "category": "poivron",
+      "source_file": "test-multiple_fruits/pepper_74.jpg",
+      "git_blob_sha": "6a86e2ec979620c3edb5db3d93f67d5bda952f33",
+      "source_url": "https://raw.githubusercontent.com/fruits-360/fruits-360-multi/d6b0f819d9df88620b907d170c6377b194bbe629/test-multiple_fruits/pepper_74.jpg"
+    },
+    {
+      "category": "poivron",
+      "source_file": "test-multiple_fruits/pepper_47.JPG",
+      "git_blob_sha": "813a70c4c531fa64db58f1b33a303371f51aa78f",
+      "source_url": "https://raw.githubusercontent.com/fruits-360/fruits-360-multi/d6b0f819d9df88620b907d170c6377b194bbe629/test-multiple_fruits/pepper_47.JPG"
+    },
+    {
+      "category": "poivron",
+      "source_file": "test-multiple_fruits/pepper_15.jpg",
+      "git_blob_sha": "b7868fcee698b92e5cf8f5e2389d3d067531c90a",
+      "source_url": "https://raw.githubusercontent.com/fruits-360/fruits-360-multi/d6b0f819d9df88620b907d170c6377b194bbe629/test-multiple_fruits/pepper_15.jpg"
+    },
+    {
+      "category": "poivron",
+      "source_file": "test-multiple_fruits/cucumber_pepper_2.jpg",
+      "git_blob_sha": "9019cd810fa29a696c9c0ed25cad515510ad501e",
+      "source_url": "https://raw.githubusercontent.com/fruits-360/fruits-360-multi/d6b0f819d9df88620b907d170c6377b194bbe629/test-multiple_fruits/cucumber_pepper_2.jpg"
+    },
+    {
+      "category": "poivron",
+      "source_file": "test-multiple_fruits/pepper_64.JPG",
+      "git_blob_sha": "6c799ea65fe14d40c7071308dc537c2441e83e85",
+      "source_url": "https://raw.githubusercontent.com/fruits-360/fruits-360-multi/d6b0f819d9df88620b907d170c6377b194bbe629/test-multiple_fruits/pepper_64.JPG"
+    },
+    {
+      "category": "poivron",
+      "source_file": "test-multiple_fruits/pepper_36.JPG",
+      "git_blob_sha": "058f941a15c00cfe5c2c5673192375a7368ef373",
+      "source_url": "https://raw.githubusercontent.com/fruits-360/fruits-360-multi/d6b0f819d9df88620b907d170c6377b194bbe629/test-multiple_fruits/pepper_36.JPG"
+    },
+    {
+      "category": "poivron",
+      "source_file": "test-multiple_fruits/pepper_39.JPG",
+      "git_blob_sha": "4eee07429656c754373e2865789527cb28bb156c",
+      "source_url": "https://raw.githubusercontent.com/fruits-360/fruits-360-multi/d6b0f819d9df88620b907d170c6377b194bbe629/test-multiple_fruits/pepper_39.JPG"
+    },
+    {
+      "category": "poivron",
+      "source_file": "test-multiple_fruits/pepper_81.jpg",
+      "git_blob_sha": "a3ecc27efdc42443430f17adb552b0022333f4d2",
+      "source_url": "https://raw.githubusercontent.com/fruits-360/fruits-360-multi/d6b0f819d9df88620b907d170c6377b194bbe629/test-multiple_fruits/pepper_81.jpg"
+    },
+    {
+      "category": "poivron",
+      "source_file": "test-multiple_fruits/pepper_59.JPG",
+      "git_blob_sha": "acad34a0427cf192465fa5ac99a628d596aa7156",
+      "source_url": "https://raw.githubusercontent.com/fruits-360/fruits-360-multi/d6b0f819d9df88620b907d170c6377b194bbe629/test-multiple_fruits/pepper_59.JPG"
+    },
+    {
+      "category": "poivron",
+      "source_file": "test-multiple_fruits/pepper_56.JPG",
+      "git_blob_sha": "3caeac7d2ddf736d23d7ddc8f2e7a47596e78573",
+      "source_url": "https://raw.githubusercontent.com/fruits-360/fruits-360-multi/d6b0f819d9df88620b907d170c6377b194bbe629/test-multiple_fruits/pepper_56.JPG"
+    },
+    {
+      "category": "poivron",
+      "source_file": "test-multiple_fruits/pepper_66.jpg",
+      "git_blob_sha": "d07552b87aac7b0e52dd252271a6f4ac727326fe",
+      "source_url": "https://raw.githubusercontent.com/fruits-360/fruits-360-multi/d6b0f819d9df88620b907d170c6377b194bbe629/test-multiple_fruits/pepper_66.jpg"
+    },
+    {
+      "category": "poivron",
+      "source_file": "test-multiple_fruits/pepper_33.JPG",
+      "git_blob_sha": "fcbc79a15bc9257b2398e3f1fd261f2dc4ee9791",
+      "source_url": "https://raw.githubusercontent.com/fruits-360/fruits-360-multi/d6b0f819d9df88620b907d170c6377b194bbe629/test-multiple_fruits/pepper_33.JPG"
+    },
+    {
+      "category": "poivron",
+      "source_file": "test-multiple_fruits/peach_pepper_1.jpg",
+      "git_blob_sha": "8843df40c42b19382c1a02bf34c7d637c96e02f0",
+      "source_url": "https://raw.githubusercontent.com/fruits-360/fruits-360-multi/d6b0f819d9df88620b907d170c6377b194bbe629/test-multiple_fruits/peach_pepper_1.jpg"
+    },
+    {
+      "category": "poivron",
+      "source_file": "test-multiple_fruits/pepper_69.jpg",
+      "git_blob_sha": "8e49e0856aafe7e812933717ae560bcdb3f6c29c",
+      "source_url": "https://raw.githubusercontent.com/fruits-360/fruits-360-multi/d6b0f819d9df88620b907d170c6377b194bbe629/test-multiple_fruits/pepper_69.jpg"
+    },
+    {
+      "category": "poivron",
+      "source_file": "test-multiple_fruits/pepper_zucchini.jpg",
+      "git_blob_sha": "741c203ae4049e0cfc2d5ee919ae6c96ccecaf1d",
+      "source_url": "https://raw.githubusercontent.com/fruits-360/fruits-360-multi/d6b0f819d9df88620b907d170c6377b194bbe629/test-multiple_fruits/pepper_zucchini.jpg"
+    }
+  ],
+  "category_status": "hypothese_par_nom_source_a_confirmer_visuellement"
+}

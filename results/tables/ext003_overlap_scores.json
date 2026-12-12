@@ -1,0 +1,11 @@
+{
+  "image_id": "ext003",
+  "image_sha256": "f562f05b2d4b84459c54b418781a57e112ffd439e2e7fb0d5f41856747314135",
+  "annotation_sha256": "14cb411d8b6cb88712c5417972271670bfe7e7899d982802a235ca4432e0ac61",
+  "archive_sha256": "1b4467f591729e1c00863a3544bb36170c49bb8dce426f18ac78480ab3398339",
+  "selection_method": "border_majority_2pct",
+  "mask_code_sha256": "dee3b41f6614278155988b0ca4f94662849e91658b641cc388bc4642d1de5733",
+  "n_configurations": 12,
+  "status": "exploratory_comparison",
+  "note": "Référence approximative acceptée visuellement. Aucune configuration choisie sur cette image ne constitue un test indépendant."
+}

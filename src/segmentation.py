@@ -5,13 +5,12 @@ import time
 from sklearn.metrics import silhouette_score
 from PIL import Image
 from color_spaces import prepare_color_features
-import matplotlib.pyplot as plt
 import os
 
 
 # fonction pour segmenter les pixels en utilisant KMeans
-def segment_kmeans(features, k):
-    model = KMeans(n_clusters=k, init='k-means++', n_init=10, max_iter=300, algorithm='lloyd', random_state=42)
+def segment_kmeans(features, k, seed=42):
+    model = KMeans(n_clusters=k, init='k-means++', n_init=10, max_iter=300, algorithm='lloyd', random_state=seed)
     labels = model.fit_predict(features)
     return model, labels
 
@@ -32,6 +31,7 @@ def reconstruct_rgb(rgb, labels, k):
 
 
 def run_experiments(image_id) :
+    import matplotlib.pyplot as plt
     image = Image.open(f"data/processed/{image_id}.png")
     rgb = np.array(image).astype(np.float32) / 255.0
     features = prepare_color_features(rgb)

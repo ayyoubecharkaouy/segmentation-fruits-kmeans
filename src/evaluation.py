@@ -1,3 +1,4 @@
+from segmentation_metrics import create_predicted_mask, compute_overlap_scores
 import pandas as pd
 import numpy as np
 from PIL import Image
@@ -41,31 +42,6 @@ tuning_summary.to_csv("results/tables/tuning_summary.csv", index=False)
 # charger une exemple de fichier qui contient les label (groupe) de chaque pixel
 label_map = np.load("results/labels/img001_RGB_k3_seed42_labels.npy")
 
-def create_predicted_mask(label_map):
-    height, width = label_map.shape
-    # counteur size de 2% du plus petit cote avec un min de 1
-    border_width = max(1, round(0.02 * min(width, height)))
-
-    # Création de la bande du contour pour identifier le groupe du fond.
-    border_mask = np.zeros_like(label_map, dtype=bool) # des 0 en False donne meme size de label_map mais avec des valeur "False"
-    # ajouter le border dans mask
-    border_mask[:border_width,:] = True # bord supérieur
-    border_mask[:,:border_width] = True # bord gauche
-    border_mask[-border_width:, :] = True  # bord inférieur
-    border_mask[:, -border_width:] = True  # bord droit
-
-    # reuprer les goupes de pixel de border (groupes de contour)
-    border_labels = label_map[border_mask == True] 
-
-    # le nombre de pixels pour chaque groupe (contour)
-    border_counts = np.bincount(border_labels)
-
-    # Le groupe le plus fréquent sur le contour représente le fond.
-    background_cluster = np.argmax(border_counts)
-
-    predicted_mask = label_map != background_cluster  # False : fond ; True : produit.
-
-    return predicted_mask, background_cluster
 
 predicted_mask, background_cluster = create_predicted_mask(label_map)
 
@@ -73,20 +49,6 @@ image = Image.open("data/masks/img001_mask.png") # charger image 001 qui on a de
 reference_mask = np.array(image) # image en array (numpy)
 reference_mask = reference_mask > 0 # transformer array en boolean array (fond: False, fruit: True )
 
-def compute_overlap_scores(reference_mask, predicted_mask):
-    # Intersection et union des masques de référence et de prédiction.
-    intersection =  (reference_mask & predicted_mask).sum()  # Nombre de pixels de produit communs.
-    union =  (reference_mask | predicted_mask).sum()
-    iou = np.nan
-    if union > 0:
-        iou = intersection / union # SCORE: 1 bon 0 mauvise 
-
-
-    dice = np.nan
-    if (intersection + union) != 0:
-        dice = (2 * intersection) / (intersection + union) # 2eme SCORE: 1 pour un accord parfait et 0 sans zone commune
-
-    return iou, dice
 
 iou, dice = compute_overlap_scores(reference_mask, predicted_mask)
 

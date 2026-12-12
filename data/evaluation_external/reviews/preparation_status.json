@@ -1,0 +1,35 @@
+{
+  "status": "drafts_pending_user_review",
+  "n_annotations": 24,
+  "created": [
+    "ext003",
+    "ext004",
+    "ext005",
+    "ext006",
+    "ext007",
+    "ext008",
+    "ext009",
+    "ext010",
+    "ext011",
+    "ext012",
+    "ext013",
+    "ext014",
+    "ext015",
+    "ext016",
+    "ext017",
+    "ext018",
+    "ext019",
+    "ext020",
+    "ext021",
+    "ext022",
+    "ext023",
+    "ext024"
+  ],
+  "preserved": [
+    "ext001",
+    "ext002"
+  ],
+  "n_review_sheets": 6,
+  "method": "manual visual polygons and polygonized manual ellipses; no predictive model",
+  "note": "Propositions destinées à la revue ; aucune nouvelle mesure IoU/Dice publiée."
+}

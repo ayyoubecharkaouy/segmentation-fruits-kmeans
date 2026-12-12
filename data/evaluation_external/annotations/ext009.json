@@ -1,0 +1,137 @@
+{
+  "version": "7.9.1",
+  "flags": {
+    "validation_requise": true
+  },
+  "shapes": [
+    {
+      "label": "fruit",
+      "points": [
+        [
+          2718.244,
+          939.96
+        ],
+        [
+          2740.617,
+          828.06
+        ],
+        [
+          2781.633,
+          772.11
+        ],
+        [
+          2822.649,
+          772.11
+        ],
+        [
+          2845.021,
+          835.52
+        ],
+        [
+          2867.393,
+          787.03
+        ],
+        [
+          2919.596,
+          723.62
+        ],
+        [
+          2975.527,
+          719.89
+        ],
+        [
+          3009.085,
+          764.65
+        ],
+        [
+          3020.271,
+          857.9
+        ],
+        [
+          3020.271,
+          1301.77
+        ],
+        [
+          2986.713,
+          1365.18
+        ],
+        [
+          2934.51,
+          1380.1
+        ],
+        [
+          2871.122,
+          1342.8
+        ],
+        [
+          2811.462,
+          1286.85
+        ],
+        [
+          2774.175,
+          1212.25
+        ],
+        [
+          2751.803,
+          1126.46
+        ],
+        [
+          2748.074,
+          1040.67
+        ],
+        [
+          2710.787,
+          1010.83
+        ]
+      ],
+      "group_id": 1,
+      "shape_type": "polygon",
+      "flags": {
+        "contour_approximatif": true
+      },
+      "description": "manual_polygon"
+    },
+    {
+      "label": "fruit",
+      "points": [
+        [
+          2964.34,
+          693.78
+        ],
+        [
+          2982.984,
+          675.13
+        ],
+        [
+          3016.543,
+          678.86
+        ],
+        [
+          3020.271,
+          779.57
+        ],
+        [
+          2986.713,
+          775.84
+        ]
+      ],
+      "group_id": 2,
+      "shape_type": "polygon",
+      "flags": {
+        "contour_approximatif": true
+      },
+      "description": "manual_polygon"
+    }
+  ],
+  "imagePath": "../images/ext009.jpg",
+  "imageData": null,
+  "imageWidth": 3024,
+  "imageHeight": 3730,
+  "annotation_provenance": {
+    "method": "manual_visual_outline_proposals",
+    "status": "draft_pending_user_review",
+    "note": "Les fruits des trois caisses et ceux de gauche sont des pêches/nectarines, exclus. Seules les bananes à droite sont proposées.",
+    "geometry_source": "manual_outline_proposals.json",
+    "geometry_source_sha256": "cc3a499b8e81eacd6cbc0bb350b1063837bdd1b915e00738c8a09cd9566ff031"
+  }
+}

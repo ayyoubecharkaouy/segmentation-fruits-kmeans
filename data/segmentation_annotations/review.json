@@ -1,0 +1,8 @@
+{
+  "img051": {
+    "status": "approved_complete",
+    "annotation_sha256": "2489630b20d2a93de55f41f846770416133d9b2878f51db958289964edf7c97f",
+    "note": "Annotation complétée par l’auteur et vérifiée visuellement : 32 polygones de pommes conservés, 12 polygones ajoutés pour les parties visibles des bananes. Référence initiale conservée dans data/masks.",
+    "source_annotation": "data/processed/img051.json"
+  }
+}

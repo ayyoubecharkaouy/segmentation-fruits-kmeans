@@ -1,0 +1,134 @@
+{
+  "status": "completed",
+  "seeds": [
+    0,
+    1,
+    7,
+    21,
+    42
+  ],
+  "color_spaces": [
+    "RGB",
+    "HSV_circulaire",
+    "Lab"
+  ],
+  "ks": [
+    3,
+    4,
+    5,
+    6
+  ],
+  "methods": [
+    "border_majority_2pct",
+    "border_connected",
+    "neutral_multibg_connected"
+  ],
+  "rule_parameters": {
+    "border_fraction": 0.02,
+    "min_border_share": 0.1,
+    "max_neutral_chroma": 12.0,
+    "connectivity": 8
+  },
+  "annotation_ids": [
+    "img001",
+    "img003",
+    "img007",
+    "img009",
+    "img013",
+    "img021",
+    "img024",
+    "img027",
+    "img032",
+    "img041",
+    "img046",
+    "img051",
+    "img020",
+    "img055",
+    "img056"
+  ],
+  "tuning_only_selection": true,
+  "stability_status": "retrospective_analysis",
+  "independent_evaluation_status": "awaiting_new_annotated_images",
+  "protected_file_sha256": {
+    "data/metadata.csv": "4efd50647d8a9974a82bfc796fcbc1a3b7ad4e903f1ef4d8edfa83fec67170e4",
+    "results/tables/final_overlap_scores.csv": "680bd17e33b7cd1788492707b8107f36d335110c40735ccc4333987ab04b868f"
+  },
+  "versions": {
+    "numpy": "2.5.4",
+    "scikit-learn": "1.9.1",
+    "scikit-image": "0.26.0",
+    "Pillow": "13.0.0"
+  },
+  "n_cluster_runs": 600,
+  "n_mask_assessments": 1800,
+  "n_selection_images": 10,
+  "reference_audit": {
+    "img001": {
+      "annotation_path": "data/masks/img001.json",
+      "annotation_sha256": "7d41043e07128d7df56f6766bc0634c42f88dd494a0940491b9e4dade7f7da7c",
+      "eligible_for_selection": true,
+      "reference_scope": "reference_disponible"
+    },
+    "img003": {
+      "annotation_path": "data/masks/img003.json",
+      "annotation_sha256": "1d6870a1a759f906b847fbfb0e7fcf4a6fab6b557034039feab16fdeb32f7a9c",
+      "eligible_for_selection": true,
+      "reference_scope": "reference_disponible"
+    },
+    "img013": {
+      "annotation_path": "data/masks/img013.json",
+      "annotation_sha256": "392d8745f7d8d2106d5f80a8050e41f35f1be243da54e9fad872678ff2894755",
+      "eligible_for_selection": true,
+      "reference_scope": "reference_disponible"
+    },
+    "img021": {
+      "annotation_path": "data/masks/img021.json",
+      "annotation_sha256": "e252bff68eb8589a7d2a62fe4bd1e621a4507e63cf4a68acc28bdc08aeb86988",
+      "eligible_for_selection": true,
+      "reference_scope": "reference_disponible"
+    },
+    "img024": {
+      "annotation_path": "data/masks/img024.json",
+      "annotation_sha256": "777d9fa3e453d7ca478e69b018fe3a82019b66d2b361dbaecd8b1cfe94639f2e",
+      "eligible_for_selection": true,
+      "reference_scope": "reference_disponible"
+    },
+    "img032": {
+      "annotation_path": "data/masks/img032.json",
+      "annotation_sha256": "837524ae123779683fe400978b8e0c323b9b30973a7be7aa44b7b476c2353114",
+      "eligible_for_selection": true,
+      "reference_scope": "reference_disponible"
+    },
+    "img046": {
+      "annotation_path": "data/masks/img046.json",
+      "annotation_sha256": "74dc8c7e7e1642f02a7e838ad9ee716b49d691d72e50b8db442869c9c3fdb2ed",
+      "eligible_for_selection": true,
+      "reference_scope": "reference_disponible"
+    },
+    "img051": {
+      "annotation_path": "data/segmentation_annotations/img051.json",
+      "annotation_sha256": "2489630b20d2a93de55f41f846770416133d9b2878f51db958289964edf7c97f",
+      "eligible_for_selection": true,
+      "reference_scope": "reference_complete_approuvee"
+    },
+    "img055": {
+      "annotation_path": "data/masks/img055.json",
+      "annotation_sha256": "1699c0c74370104672ea73cecf21663c0b5d3c026757147db23f81a7579e23d9",
+      "eligible_for_selection": true,
+      "reference_scope": "reference_disponible"
+    },
+    "img056": {
+      "annotation_path": "data/masks/img056.json",
+      "annotation_sha256": "503a6be7b17c78218ac51c30cd6d34f8aa5cad903981ce3f950e68b556768cbf",
+      "eligible_for_selection": true,
+      "reference_scope": "reference_disponible"
+    }
+  },
+  "retrospective_reference_images": 5,
+  "selected_configuration": {
+    "color_space": "Lab",
+    "k": 4,
+    "method": "neutral_multibg_connected",
+    "seed": 42
+  }
+}

@@ -1,0 +1,208 @@
+{
+  "status": "completed_exploratory_comparison",
+  "n_images": 24,
+  "n_completed": 24,
+  "purpose": "comparaison_exploratoire",
+  "seed": 42,
+  "ks": [
+    3,
+    4,
+    5,
+    6
+  ],
+  "color_spaces": [
+    "RGB",
+    "HSV_circulaire",
+    "Lab"
+  ],
+  "protected_sha256": {
+    "data/metadata.csv": "4efd50647d8a9974a82bfc796fcbc1a3b7ad4e903f1ef4d8edfa83fec67170e4",
+    "results/robustness/frozen_protocol.json": "6941c095b43e2084bb572b2dc10bc1adad82cdfb403f92740f496f8ac54d7f2e",
+    "results/tables/final_overlap_scores.csv": "680bd17e33b7cd1788492707b8107f36d335110c40735ccc4333987ab04b868f",
+    "data/evaluation_external/manifest.csv": "9e355deabbfaa5d0ef2436a104591e3a4afc142a9ecbbd0b7f38b5dba4e5947e"
+  },
+  "independent_evaluation": false,
+  "code_sha256": {
+    "web_inference.py": "1fb27d5fb8b99c0c017f2ae42dba4eb3e62e096d6d9215bae276d1ea45331ee5",
+    "segmentation.py": "de27047b6ad00ba55299c38fe5923dcffbd20761dee3178cd85331fe70ebe0c1",
+    "color_spaces.py": "a49f6a5cc4a6fef35395950ce1f9085580b962402c1d82320d42bcb304587f9b",
+    "segmentation_io.py": "8e6e0d8450a149eaa8c7fa9056cc5b63734641e0f717669d56591340d751fa88"
+  },
+  "images": [
+    {
+      "image_id": "ext001",
+      "image_sha256": "024318ce2f95fda3561ad0a65b898fa35e9a89694e471b017076597e29a25552",
+      "archive_sha256": "19718b821fa1115933d620d8f18a8ea8f1b93667ef2c172c4431d3217f25a5b8",
+      "archive_origin": "batch_computed"
+    },
+    {
+      "image_id": "ext002",
+      "image_sha256": "1c1c6b0d59d38e025db6081243d5d18a68bdfe135fa084987b1d6f412369c8c1",
+      "archive_sha256": "d16e83cb27ae75cd1664bf09e9763becbffa17e27130023e96033c75ee950897",
+      "archive_origin": "batch_computed"
+    },
+    {
+      "image_id": "ext003",
+      "image_sha256": "f562f05b2d4b84459c54b418781a57e112ffd439e2e7fb0d5f41856747314135",
+      "archive_sha256": "1b4467f591729e1c00863a3544bb36170c49bb8dce426f18ac78480ab3398339",
+      "archive_origin": "existing_export"
+    },
+    {
+      "image_id": "ext004",
+      "image_sha256": "83efcb7f570af14d3a55c61a9a2efb755f812163723aa29bd32e42d009e2d624",
+      "archive_sha256": "de863052042f013110025e4d525a2b6766f452160b5c15b5af5d3fe9037860fc",
+      "archive_origin": "batch_computed"
+    },
+    {
+      "image_id": "ext005",
+      "image_sha256": "f18a45e7c772865bd15b76a3695b50ddd652dd875f01dd56d38d8597756f6ac5",
+      "archive_sha256": "1dc7b8943c1990139cc80decaddae0fe37d0900fda672f05171183ab9096f6a9",
+      "archive_origin": "batch_computed"
+    },
+    {
+      "image_id": "ext006",
+      "image_sha256": "7234c453d93d8c713dd5f9b452c8f3098e89a7e39d67cf0925bbc13275f85a20",
+      "archive_sha256": "306457bb3032eba0e771037bd7f5a05fd8cc4eda9ba6c72406822897afda8421",
+      "archive_origin": "batch_computed"
+    },
+    {
+      "image_id": "ext007",
+      "image_sha256": "7a875bd051b5867a5f1923d4e4bc01e4c3fd48c7399b289ad6945ea9ab80d700",
+      "archive_sha256": "129dfa8b223882018d099f7c25acd69ceb240979c526631ed0425644ccea2d59",
+      "archive_origin": "batch_computed"
+    },
+    {
+      "image_id": "ext008",
+      "image_sha256": "6a9696614ae7baf3eddd1dc534e657ce1203c797bc1c391f972da04dc1d02cfa",
+      "archive_sha256": "4325e86f585707df54590c7c0195959bcbe8bbac1b41d653c0ff4d8d865933a6",
+      "archive_origin": "batch_computed"
+    },
+    {
+      "image_id": "ext009",
+      "image_sha256": "3ec7a86eae12b422ea7a04824542ff40c9389c1c6a0b2260ceab25b9164a583c",
+      "archive_sha256": "8623487137b32e4fb8aa4f2f0a9e2b9cf5fb8d54f16fa5078ee4e570b85f7355",
+      "archive_origin": "batch_computed"
+    },
+    {
+      "image_id": "ext010",
+      "image_sha256": "6fdc1f7245b3b9ed29b1c474a3167e350772236af6662b51a1cdd90a78f447a3",
+      "archive_sha256": "89602514668fd09c666381a2d20c7d15780bbdf631b35ba2ca1a56f545bf635a",
+      "archive_origin": "existing_export"
+    },
+    {
+      "image_id": "ext011",
+      "image_sha256": "74625df47dd1d79908038467e0930693964c19d6dec6eefdb2e0288ded1a5006",
+      "archive_sha256": "29c800975c34775f2d6cdac2790a5204132c90b6fc4f47a809cacd81b5e32d47",
+      "archive_origin": "batch_computed"
+    },
+    {
+      "image_id": "ext012",
+      "image_sha256": "6fbd7fcabc8b8b7bff11323f2538a426ec9b7a1788446572995d74829870ec9d",
+      "archive_sha256": "7cd5d40fcfbcf9b9c39a32f0d0213e0ffb14af6954f6e96c7ee2fa11a8ff49e7",
+      "archive_origin": "batch_computed"
+    },
+    {
+      "image_id": "ext013",
+      "image_sha256": "73f378ab336103a389b1e068c1949e21910615fb0d39a8cde9c7d65861c1acca",
+      "archive_sha256": "a88c9be725d0ab235cfcfc60aeb3f745e657c4e9172b61f564d33262960495a6",
+      "archive_origin": "batch_computed"
+    },
+    {
+      "image_id": "ext014",
+      "image_sha256": "f42e2fb4de120c9970c1acfe22743b02a5c2bda79610a2ceb8818d76108956a3",
+      "archive_sha256": "573cd97707b754917170d852ca4882514e775c7efe4b461e49a7eaa5c58f8e39",
+      "archive_origin": "batch_computed"
+    },
+    {
+      "image_id": "ext015",
+      "image_sha256": "237ee78a5a18cf9ceb2087c724325d1a5995eb33fd885bf15050007df8edbcef",
+      "archive_sha256": "612ad6bc00cab785d79f1ce253a984e086a4c0d26b2a246be71f353813ab38fb",
+      "archive_origin": "batch_computed"
+    },
+    {
+      "image_id": "ext016",
+      "image_sha256": "5cf31cd99db69e203bac70fa9b9319983143ba1e659d3a3858d530402afed489",
+      "archive_sha256": "0ec1bed1687b19a6303ab7bc0659194d090ef4b0fb569fe17291bf0cebf5eecb",
+      "archive_origin": "batch_computed"
+    },
+    {
+      "image_id": "ext017",
+      "image_sha256": "2ca2af8b758a0bc6b732edbeea0b7115363ea49de1cf995d2217e04eee105238",
+      "archive_sha256": "1627b270d765e2aeb5e80c3219ee5596ec4e3e282634df4effd03eaeacc7ab93",
+      "archive_origin": "batch_computed"
+    },
+    {
+      "image_id": "ext018",
+      "image_sha256": "0d279af5a5c2af3191109a40b684197c907ae3dce5b8d9ddd69c306f4a2d4e0b",
+      "archive_sha256": "e42d1a8354e1f3978d8d53f45f06f9e56d2e9723b31e209613a3452721c44688",
+      "archive_origin": "batch_computed"
+    },
+    {
+      "image_id": "ext019",
+      "image_sha256": "ec683c4bd8845a059c459969c714a2c24d054f240c2b2716a39ca8fae83c2210",
+      "archive_sha256": "d33c72349d1ecb729a303d7ec46e40cfed9aff80172c33a2969fe47ff0fcd37a",
+      "archive_origin": "batch_computed"
+    },
+    {
+      "image_id": "ext020",
+      "image_sha256": "f948e8fd75aacf040b34b89c41ee8d81687cfecb991cc17fc6b234226ccd6d9e",
+      "archive_sha256": "0371ba5630fdb984d04e7b263506d838675f0a8322161d832c4c1784997f4424",
+      "archive_origin": "batch_computed"
+    },
+    {
+      "image_id": "ext021",
+      "image_sha256": "6f1663ab762e07af7fb6fa145b6b41178257ee045ac01d6772f6b8167be6a54b",
+      "archive_sha256": "5f259e61400477d173a89593f8aab33d1a6ba5d96453cd128c00cd766a4a536c",
+      "archive_origin": "batch_computed"
+    },
+    {
+      "image_id": "ext022",
+      "image_sha256": "d1b0060bbb29380ac956ae050b34f3460a544a87b85e9a11028780b5d5e49a08",
+      "archive_sha256": "5aad5153821ec411e5ac78be845c6668c0175e3505400a82256a38755dc3785b",
+      "archive_origin": "batch_computed"
+    },
+    {
+      "image_id": "ext023",
+      "image_sha256": "e36c701fe03f32e6f95e7939c213783c3fb97f536150c77c8985435ed1e35132",
+      "archive_sha256": "650acc06efa080cd98f72c1a51675e75e9f4320fd64d29439320db0164976d71",
+      "archive_origin": "batch_computed"
+    },
+    {
+      "image_id": "ext024",
+      "image_sha256": "02a1190802b37d18dc4a9ba229b6c0df66e45fafeeb7357d30692ddda298eeca",
+      "archive_sha256": "36b17dc18995dd13eb4379ffa66ca6f543d040ec474390697a75ff261bf7482a",
+      "archive_origin": "batch_computed"
+    }
+  ],
+  "approved_mask_ids": [
+    "ext002",
+    "ext003",
+    "ext010"
+  ],
+  "pending_mask_ids": [
+    "ext001",
+    "ext004",
+    "ext005",
+    "ext006",
+    "ext007",
+    "ext008",
+    "ext009",
+    "ext011",
+    "ext012",
+    "ext013",
+    "ext014",
+    "ext015",
+    "ext016",
+    "ext017",
+    "ext018",
+    "ext019",
+    "ext020",
+    "ext021",
+    "ext022",
+    "ext023",
+    "ext024"
+  ],
+  "n_configurations": 288,
+  "n_accepted_reference_images": 3,
+  "note": "Mesures internes sur toutes les photos ; IoU/Dice seulement sur les références acceptées. Références approximatives, sous-ensemble non représentatif, indépendance non certifiée. Aucun nouveau choix ne remplace la configuration figée."
+}

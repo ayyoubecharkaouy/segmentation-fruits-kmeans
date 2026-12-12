@@ -5,6 +5,7 @@ import numpy as np
 from PIL import Image
 
 from segmentation import reconstruct_rgb
+from segmentation_metrics import create_predicted_mask, compute_overlap_scores
 
 
 def create_color_space_comparison(image_id, k=3, seed=42):
@@ -115,21 +116,8 @@ def create_mask_comparison(image_id, space_name='Lab', k=3, seed=42):
     if label_map.shape != original.shape[:2] or reference_mask.shape != label_map.shape:
         raise ValueError(f'Dimensions des images et des masques différentes : {image_id}')
 
-    # Même règle que dans evaluation.py : contour de 2 %, un groupe de fond.
-    height, width = label_map.shape
-    border_width = max(1, round(0.02 * min(height, width)))
-    border_mask = np.zeros_like(label_map, dtype=bool)
-    border_mask[:border_width, :] = True
-    border_mask[-border_width:, :] = True
-    border_mask[:, :border_width] = True
-    border_mask[:, -border_width:] = True
-    background_cluster = np.argmax(np.bincount(label_map[border_mask]))
-    predicted_mask = label_map != background_cluster
-
-    intersection = (reference_mask & predicted_mask).sum()
-    union = (reference_mask | predicted_mask).sum()
-    iou = intersection / union if union > 0 else np.nan
-    dice = 2 * intersection / (intersection + union) if intersection + union > 0 else np.nan
+    predicted_mask, background_cluster = create_predicted_mask(label_map)
+    iou, dice = compute_overlap_scores(reference_mask, predicted_mask)
 
     fig, axes = plt.subplots(1, 3, figsize=(12, 4.8))
     axes[0].imshow(original, interpolation='nearest')
