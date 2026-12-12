@@ -1,0 +1,11 @@
+{
+  "model_sha256": "e157acbf6feb8ff3bc8c0ec7e229f435bfabe57994b6c96833f4acc188e55f9d",
+  "protocol_sha256": "928ebb3f2494716c21082536d130c0e9d1be41c7d255f040433d712f06823992",
+  "selection_split": "validation",
+  "test_used_for_selection": false,
+  "scene_sets_disjoint": true,
+  "real_complete_images": 4,
+  "controlled_composites": 9,
+  "real_complex_images": 0,
+  "independent_real_world_test": false
+}

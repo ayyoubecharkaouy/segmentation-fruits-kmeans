@@ -1,0 +1,25 @@
+image_id,capture_datetime,suggested_scene_id,requires_visual_confirmation,rule
+ext001,2018:02:04 17:35:49,fruits360_multi_session_20180204,True,Regroupement conservateur par jour ; vérifier le contexte et les quasi-doublons.
+ext002,2026:07:29 19:17:06,fruits360_multi_session_20260729,True,Regroupement conservateur par jour ; vérifier le contexte et les quasi-doublons.
+ext003,2022:09:16 15:59:40,fruits360_multi_session_20220916,True,Regroupement conservateur par jour ; vérifier le contexte et les quasi-doublons.
+ext004,2026:08:31 13:17:19,fruits360_multi_session_20260831,True,Regroupement conservateur par jour ; vérifier le contexte et les quasi-doublons.
+ext005,2026:07:29 19:25:07,fruits360_multi_session_20260729,True,Regroupement conservateur par jour ; vérifier le contexte et les quasi-doublons.
+ext006,2026:02:22 10:52:57,fruits360_multi_session_20260222,True,Regroupement conservateur par jour ; vérifier le contexte et les quasi-doublons.
+ext007,2026:08:24 10:35:48,fruits360_multi_session_20260824,True,Regroupement conservateur par jour ; vérifier le contexte et les quasi-doublons.
+ext008,2026:02:22 10:52:42,fruits360_multi_session_20260222,True,Regroupement conservateur par jour ; vérifier le contexte et les quasi-doublons.
+ext009,2026:06:12 14:43:09,fruits360_multi_session_20260612,True,Regroupement conservateur par jour ; vérifier le contexte et les quasi-doublons.
+ext010,2026:10:30 13:30:49,fruits360_multi_session_20261030,True,Regroupement conservateur par jour ; vérifier le contexte et les quasi-doublons.
+ext011,2026:10:30 13:30:42,fruits360_multi_session_20261030,True,Regroupement conservateur par jour ; vérifier le contexte et les quasi-doublons.
+ext012,2026:06:15 16:05:23,fruits360_multi_session_20260615,True,Regroupement conservateur par jour ; vérifier le contexte et les quasi-doublons.
+ext013,2026:02:22 11:00:54,fruits360_multi_session_20260222,True,Regroupement conservateur par jour ; vérifier le contexte et les quasi-doublons.
+ext014,2026:02:23 13:09:17,fruits360_multi_session_20260223,True,Regroupement conservateur par jour ; vérifier le contexte et les quasi-doublons.
+ext015,2026:06:15 16:05:22,fruits360_multi_session_20260615,True,Regroupement conservateur par jour ; vérifier le contexte et les quasi-doublons.
+ext016,2026:06:15 16:05:14,fruits360_multi_session_20260615,True,Regroupement conservateur par jour ; vérifier le contexte et les quasi-doublons.
+ext017,2026:07:25 20:28:00,fruits360_multi_session_20260725,True,Regroupement conservateur par jour ; vérifier le contexte et les quasi-doublons.
+ext018,2026:10:28 17:36:51,fruits360_multi_session_20261028,True,Regroupement conservateur par jour ; vérifier le contexte et les quasi-doublons.
+ext019,2026:10:28 17:29:49,fruits360_multi_session_20261028,True,Regroupement conservateur par jour ; vérifier le contexte et les quasi-doublons.
+ext020,2026:05:21 19:43:52,fruits360_multi_session_20260521,True,Regroupement conservateur par jour ; vérifier le contexte et les quasi-doublons.
+ext021,2026:10:28 17:29:37,fruits360_multi_session_20261028,True,Regroupement conservateur par jour ; vérifier le contexte et les quasi-doublons.
+ext022,2022:09:24 13:16:04,fruits360_multi_session_20220924,True,Regroupement conservateur par jour ; vérifier le contexte et les quasi-doublons.
+ext023,2026:07:21 20:34:07,fruits360_multi_session_20260721,True,Regroupement conservateur par jour ; vérifier le contexte et les quasi-doublons.
+ext024,2026:07:04 12:50:14,fruits360_multi_session_20260704,True,Regroupement conservateur par jour ; vérifier le contexte et les quasi-doublons.

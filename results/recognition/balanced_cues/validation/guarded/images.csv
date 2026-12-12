@@ -1,0 +1,13 @@
+image_id,domain,n_reference,raw_regions,accepted_regions,unrecognized_regions
+img001,real_complete,1,1,1,0
+img013,real_complete,1,1,1,0
+img024,real_complete,1,1,0,1
+synthetic_validation_000,controlled_composite,0,0,0,0
+synthetic_validation_001,controlled_composite,4,3,0,3
+synthetic_validation_002,controlled_composite,2,2,1,1
+synthetic_validation_003,controlled_composite,3,3,1,2
+synthetic_validation_004,controlled_composite,5,4,2,2
+synthetic_validation_005,controlled_composite,0,0,0,0
+synthetic_validation_006,controlled_composite,4,2,1,1
+synthetic_validation_007,controlled_composite,3,2,1,1
+synthetic_validation_008,controlled_composite,4,2,1,1

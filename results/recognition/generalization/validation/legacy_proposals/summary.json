@@ -1,0 +1,17 @@
+{
+  "config": {
+    "name": "legacy_proposals",
+    "classifier": "svm_probability_c1",
+    "proposal_mode": "legacy",
+    "object_threshold": 0.6,
+    "kind": "baseline"
+  },
+  "domain_macro_f1": {
+    "controlled_composite": 0.44688644688644685,
+    "real_complete": 1.0
+  },
+  "selection_score": 0.44688644688644685,
+  "empty_images": 2,
+  "false_positives_per_empty_image": 0.0,
+  "false_positives": 1
+}

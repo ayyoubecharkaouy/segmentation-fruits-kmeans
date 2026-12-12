@@ -1,0 +1,23 @@
+{
+  "config": {
+    "name": "balanced_c1.0",
+    "classifier": "balanced_c1.0",
+    "proposal_mode": "universal",
+    "object_threshold": 0.4,
+    "kind": "candidate",
+    "c": 1.0,
+    "cue_weights": [
+      0.3333333333333333,
+      0.3333333333333333,
+      0.3333333333333333
+    ]
+  },
+  "domain_macro_f1": {
+    "controlled_composite": 0.6337719298245613,
+    "real_complete": 1.0
+  },
+  "selection_score": 0.6337719298245613,
+  "empty_images": 2,
+  "false_positives_per_empty_image": 0.0,
+  "false_positives": 5
+}

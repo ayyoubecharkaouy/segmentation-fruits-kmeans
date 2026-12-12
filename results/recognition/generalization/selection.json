@@ -1,0 +1,20 @@
+{
+  "status": "frozen_before_test",
+  "config": {
+    "name": "svm_probability_c0.3_objects_0.4",
+    "classifier": "svm_probability_c0.3",
+    "proposal_mode": "universal",
+    "object_threshold": 0.4,
+    "kind": "candidate"
+  },
+  "model_sha256": "e157acbf6feb8ff3bc8c0ec7e229f435bfabe57994b6c96833f4acc188e55f9d",
+  "protocol_sha256": "928ebb3f2494716c21082536d130c0e9d1be41c7d255f040433d712f06823992",
+  "source_sha256": "8963fde9a77ee2043e425d83d0a33479e748ca1eed0d5f0d171a4d6eb4c58606",
+  "selection_split": "validation",
+  "validation_score": 0.5619932183399676,
+  "baseline_validation_score": 0.44688644688644685,
+  "real_complex_test_ready": false,
+  "complete_real_reference_count": 11,
+  "scope": "F1 macro par domaine ; sélection du meilleur score du domaine de validation le plus faible.",
+  "note": "Un composite évalue un cas contrôlé et ne prouve pas une généralisation aux scènes naturelles complexes."
+}

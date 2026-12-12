@@ -1,0 +1,17 @@
+{
+  "config": {
+    "name": "balanced_1_hybrid_objects0.6_area0.0",
+    "classifier": "balanced_1",
+    "object_threshold": 0.6,
+    "rank_area_power": 0.0,
+    "proposal_family": "hybrid"
+  },
+  "domain_macro_f1": {
+    "controlled_composite": 0.5092592592592592,
+    "real_complete": 0.6666666666666666
+  },
+  "selection_score": 0.5092592592592592,
+  "false_positives": 1,
+  "empty_images": 2,
+  "false_positives_per_empty_image": 0.0
+}

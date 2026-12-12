@@ -118,6 +118,14 @@ def object_masks(mask):
     return [labels == region.label for region in regions]
 
 
+def mask_contours(mask, output_size):
+    """Contours de chaque région en coordonnées de la photo orientée."""
+    scale = np.array([output_size[0] / mask.shape[1], output_size[1] / mask.shape[0]])
+    boundaries = measure.find_contours(np.pad(mask.astype(np.uint8), 1), 0.5)
+    return [np.clip((boundary[:, ::-1] - 1 + 0.5) * scale, [0, 0],
+                    np.array(output_size) - 1).round(2).tolist() for boundary in boundaries]
+
+
 def extract_features(rgb, mask, correct_alignment=False, appearance_only=False):
     """Décrire une région ; conserver l'alignement historique pour les modèles v1.
 
@@ -378,11 +386,23 @@ def load_classifier(path=DEFAULT_MODEL):
         if not required <= bundle.keys() or not 0 <= bundle['background_threshold'] <= 1:
             raise ValueError('Modèle de rejet du fond absent ou incompatible.')
         bundle['model_sha256'] = hashlib.sha256(Path(path).read_bytes()).hexdigest()
+    if bundle.get('localisation') == 'universal_kmeans_objectness_v1':
+        required = {'objectness_estimator', 'objectness_columns', 'object_threshold', 'protocol_sha256',
+                    'training_scene_ids', 'validation_scene_ids', 'test_scene_ids', 'localisation_parameters'}
+        if not required <= bundle.keys() or not 0 <= bundle['object_threshold'] <= 1:
+            raise ValueError('Modèle par scènes incomplet ou incompatible.')
+        train, validation, test = map(set, (bundle['training_scene_ids'], bundle['validation_scene_ids'], bundle['test_scene_ids']))
+        if train & validation or train & test or validation & test:
+            raise ValueError('Une scène du modèle traverse les partitions.')
+        bundle['model_sha256'] = hashlib.sha256(Path(path).read_bytes()).hexdigest()
     return bundle
 
 
 def predict_photo(image_path, bundle, min_score=None, max_side=512):
     """Reconnaître chaque région sans consulter les noms de fichiers ou les annotations."""
+    if bundle.get('localisation') == 'universal_kmeans_objectness_v1':
+        from general_recognition import predict_general_photo
+        return predict_general_photo(image_path, bundle, min_score)
     if bundle.get('localisation') == 'kmeans_regions_with_background_rejection_v2':
         from region_recognition import predict_regions
         return predict_regions(image_path, bundle, min_score, max_side)
@@ -411,6 +431,7 @@ def predict_photo(image_path, bundle, min_score=None, max_side=512):
                      min(original.width, int(np.ceil((xx.max() + 1) * scale_x))),
                      min(original.height, int(np.ceil((yy.max() + 1) * scale_y)))],
             'area_processing_pixels': int(component.sum()),
+            'contours': mask_contours(component, original.size),
         })
     counts = Counter(item['label'] for item in detections if item['label'] in CLASSES)
     result = {
@@ -426,21 +447,20 @@ def predict_photo(image_path, bundle, min_score=None, max_side=512):
     return result, original, mask
 
 
-def save_prediction(result, original, mask, output_dir):
-    output_dir = Path(output_dir)
-    output_dir.mkdir(parents=True, exist_ok=True)
-    stem = Path(result['image']).stem
+def render_prediction(result, original, draw_boxes=True, font_size=None):
+    """Dessiner les étiquettes ; les rectangles restent facultatifs."""
     annotated = original.copy()
     draw = ImageDraw.Draw(annotated)
     try:
-        font = ImageFont.truetype('DejaVuSans.ttf', max(12, min(22, min(original.size) // 55)))
+        size = font_size if font_size is not None else max(12, min(22, min(original.size) // 55))
+        font = ImageFont.truetype('DejaVuSans.ttf', size)
     except OSError:
         font = ImageFont.load_default()
     colours = {'pomme': '#e34b4b', 'banane': '#e6aa00', 'poivron': '#18a070', 'indetermine': '#666666'}
     label_boxes = []
     # Tracer toutes les boîtes avant les textes pour qu'une boîte suivante
     # ne traverse pas l'étiquette déjà posée d'un autre objet.
-    for detection in result['detections']:
+    for detection in result['detections'] if draw_boxes else []:
         x0, y0, x1, y1 = detection['bbox']
         ink = colours[detection['label']]
         draw.rectangle((x0, y0, x1 - 1, y1 - 1), outline=ink, width=max(2, original.width // 350))
@@ -461,6 +481,14 @@ def save_prediction(result, original, mask, output_dir):
         label_boxes.append((tx, ty, tx + text_width, ty + text_height))
         draw.rectangle((tx, ty, min(original.width - 1, tx + text_width), ty + text_height), fill=ink)
         draw.text((tx + 4, ty + 4 - bounds[1]), text, fill='white', font=font)
+    return annotated
+
+
+def save_prediction(result, original, mask, output_dir):
+    output_dir = Path(output_dir)
+    output_dir.mkdir(parents=True, exist_ok=True)
+    stem = Path(result['image']).stem
+    annotated = render_prediction(result, original)
     image_path = output_dir / f'{stem}_recognition.png'
     json_path = output_dir / f'{stem}_recognition.json'
     mask_path = output_dir / f'{stem}_foreground.png'

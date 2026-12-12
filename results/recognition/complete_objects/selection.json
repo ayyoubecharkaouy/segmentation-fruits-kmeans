@@ -1,0 +1,47 @@
+{
+  "selection_split": "validation",
+  "config": {
+    "name": "balanced_1_hybrid_objects0.4_area0.0",
+    "classifier": "balanced_1",
+    "object_threshold": 0.4,
+    "rank_area_power": 0.0,
+    "proposal_family": "hybrid"
+  },
+  "validation_score": 0.6332658569500674,
+  "selection_rule": "Couverture des trois classes sur validation réelle, puis F1 du domaine le plus faible, puis faux positifs.",
+  "covers_three_real_classes": true,
+  "additional_training": {
+    "registry_sha256": "f19b1c922e468b820e5bd98631f772e86414d09f92e56550371d7cab26d89ffa",
+    "images": [
+      "ext001",
+      "ext003",
+      "ext010",
+      "ext011",
+      "ext014",
+      "ext021",
+      "ext023",
+      "ext024"
+    ],
+    "scenes": [
+      "fruits360_multi_session_20180204",
+      "fruits360_multi_session_20220916",
+      "fruits360_multi_session_20260223",
+      "fruits360_multi_session_20260704",
+      "fruits360_multi_session_20260721",
+      "fruits360_multi_session_20261028",
+      "fruits360_multi_session_20261030"
+    ],
+    "n_regions": 22,
+    "exhaustive_target_annotation": false,
+    "excluded_capture_days": [
+      "20180616",
+      "20260615"
+    ]
+  },
+  "model_sha256": "c7f891cd74da19db279cb686e3907b7346a17f32d84b9fcc0a49d075ea48e505",
+  "object_source_sha256": "efc68adbe67242cdf32f1b4b859cedee6372263bf5321f7377375b00747360c1",
+  "parent_source_sha256": "8963fde9a77ee2043e425d83d0a33479e748ca1eed0d5f0d171a4d6eb4c58606",
+  "protocol_sha256": "928ebb3f2494716c21082536d130c0e9d1be41c7d255f040433d712f06823992",
+  "test_previously_used_for_diagnostics": true,
+  "independent_real_complex_test": false
+}

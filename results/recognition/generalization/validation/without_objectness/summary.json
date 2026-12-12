@@ -1,0 +1,17 @@
+{
+  "config": {
+    "name": "without_objectness",
+    "classifier": "svm_probability_c1",
+    "proposal_mode": "universal",
+    "object_threshold": 0.0,
+    "kind": "ablation"
+  },
+  "domain_macro_f1": {
+    "controlled_composite": 0.5042016806722689,
+    "real_complete": 0.7272727272727272
+  },
+  "selection_score": 0.5042016806722689,
+  "empty_images": 2,
+  "false_positives_per_empty_image": 1.5,
+  "false_positives": 43
+}

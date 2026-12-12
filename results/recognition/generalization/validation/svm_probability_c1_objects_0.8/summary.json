@@ -1,0 +1,17 @@
+{
+  "config": {
+    "name": "svm_probability_c1_objects_0.8",
+    "classifier": "svm_probability_c1",
+    "proposal_mode": "universal",
+    "object_threshold": 0.8,
+    "kind": "candidate"
+  },
+  "domain_macro_f1": {
+    "controlled_composite": 0.30718954248366015,
+    "real_complete": 0.6666666666666666
+  },
+  "selection_score": 0.30718954248366015,
+  "empty_images": 2,
+  "false_positives_per_empty_image": 0.0,
+  "false_positives": 4
+}

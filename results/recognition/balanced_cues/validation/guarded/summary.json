@@ -1,0 +1,8 @@
+{
+  "domain_macro_f1": {
+    "controlled_composite": 0.3988095238095238,
+    "real_complete": 0.6666666666666666
+  },
+  "false_positives": 0,
+  "unrecognized_regions": 12
+}

@@ -1,0 +1,52 @@
+{
+  "model_sha256": "b0df22a37532db0de68ff1048c1073f9035d955774ab32142262a9cc54bb8970",
+  "selection_model_sha256": "c7f891cd74da19db279cb686e3907b7346a17f32d84b9fcc0a49d075ea48e505",
+  "object_source_sha256": "efc68adbe67242cdf32f1b4b859cedee6372263bf5321f7377375b00747360c1",
+  "training_scope": "train_and_validation_after_selection",
+  "fit_splits": [
+    "train",
+    "validation"
+  ],
+  "classes": [
+    "banane",
+    "poivron",
+    "pomme"
+  ],
+  "additional_training": {
+    "registry_sha256": "f19b1c922e468b820e5bd98631f772e86414d09f92e56550371d7cab26d89ffa",
+    "images": [
+      "ext001",
+      "ext003",
+      "ext010",
+      "ext011",
+      "ext014",
+      "ext021",
+      "ext023",
+      "ext024"
+    ],
+    "scenes": [
+      "fruits360_multi_session_20180204",
+      "fruits360_multi_session_20220916",
+      "fruits360_multi_session_20260223",
+      "fruits360_multi_session_20260704",
+      "fruits360_multi_session_20260721",
+      "fruits360_multi_session_20261028",
+      "fruits360_multi_session_20261030"
+    ],
+    "n_regions": 22,
+    "exhaustive_target_annotation": false,
+    "excluded_capture_days": [
+      "20180616",
+      "20260615"
+    ]
+  },
+  "protocol_sha256": "928ebb3f2494716c21082536d130c0e9d1be41c7d255f040433d712f06823992",
+  "n_classification_regions": 1560,
+  "test_used_for_fitting": false,
+  "independent_real_complex_test": false,
+  "note": "La validation a servi au choix, puis au réentraînement. Ses anciens scores ne mesurent pas ce modèle.",
+  "diagnostic_domain_macro_f1": {
+    "controlled_composite": 0.3272727272727273,
+    "real_complete": 0.3333333333333333
+  }
+}

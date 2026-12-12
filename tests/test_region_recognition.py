@@ -65,11 +65,194 @@ class RegionRecognitionTests(unittest.TestCase):
         self.assertTrue(all(d['reason'] == 'background' for d in result['rejected_regions']))
         self.assertFalse(mask.any())
 
+    def test_split_region_requires_consistent_class_and_foreground_scores(self):
+        _, rgb = recognition.load_photo(self.path)
+        proposals = recognition.object_masks(recognition.foreground_mask(rgb))
+        classifier = bundle(0.6)
+        with patch.object(regions, 'region_proposals', return_value=(proposals, 'uniform_border_split_regions')), \
+                patch.object(classifier['estimator'], 'predict_proba', return_value=np.tile([0.6, 0.2, 0.2], (2, 1))), \
+                patch.object(regions, '_regularize_instance') as refine:
+            result, _, mask = recognition.predict_photo(self.path, classifier)
+        refine.assert_not_called()
+        self.assertTrue(result['background_rejection_applied'])
+        self.assertEqual(result['detections'], [])
+        self.assertTrue(all(d['reason'] == 'uncertain_region' for d in result['rejected_regions']))
+        self.assertFalse(mask.any())
+
     def test_uniform_background_keeps_confirmed_foreground_components(self):
         result, _, mask = recognition.predict_photo(self.path, bundle(0.05))
         self.assertFalse(result['background_rejection_applied'])
         self.assertEqual(len(result['detections']), 2)
         self.assertTrue(mask.any())
+
+    def test_large_touching_colour_regions_are_not_one_uniform_background_object(self):
+        image = Image.new('RGB', (240, 160), 'white')
+        draw = ImageDraw.Draw(image)
+        for box, colour in (((15, 25, 100, 125), 'red'),
+                            ((75, 25, 160, 125), 'green'),
+                            ((135, 25, 220, 125), 'yellow')):
+            draw.ellipse(box, fill=colour)
+        rgb = np.asarray(image).astype(np.float32) / 255
+        initial = recognition.foreground_mask(rgb)
+        self.assertEqual(len(recognition.object_masks(initial)), 1)
+        self.assertGreater(initial.mean(), regions.PARAMETERS['max_area_fraction'])
+        proposals, mode = regions.region_proposals(rgb)
+        self.assertEqual(mode, 'uniform_border_split_regions')
+        self.assertEqual(len(proposals), 3)
+        for target_colour in ((1, 0, 0), (0, 128 / 255, 0), (1, 1, 0)):
+            target = np.all(np.isclose(rgb, target_colour), axis=2)
+            best_iou = max(np.count_nonzero(part & target) / np.count_nonzero(part | target)
+                           for part in proposals)
+            self.assertGreater(best_iou, 0.9)
+        self.assertTrue(all(not np.any(part & ~initial) for part in proposals))
+
+    def test_large_single_colour_object_is_preserved_without_split_evidence(self):
+        image = Image.new('RGB', (160, 140), 'white')
+        ImageDraw.Draw(image).ellipse((10, 10, 150, 130), fill='red')
+        rgb = np.asarray(image).astype(np.float32) / 255
+        initial = recognition.foreground_mask(rgb)
+        self.assertGreater(initial.mean(), regions.PARAMETERS['max_area_fraction'])
+        proposals, mode = regions.region_proposals(rgb)
+        self.assertEqual(mode, 'uniform_border_components')
+        self.assertEqual(len(proposals), 1)
+        np.testing.assert_array_equal(proposals[0], initial)
+
+    def test_shadow_bridges_are_removed_at_several_object_sizes_and_light_levels(self):
+        for canvas_scale, illumination in ((1, 1.0), (2, 0.8), (4, 0.6)):
+            with self.subTest(canvas_scale=canvas_scale, illumination=illumination):
+                background = round(255 * illumination)
+                image = Image.new('RGB', (240 * canvas_scale, 160 * canvas_scale), (background,) * 3)
+                draw = ImageDraw.Draw(image)
+                draw.line((35, 90, 195, 90), fill=(round(150 * illumination),) * 3, width=6)
+                targets = []
+                for box, colour in (((15, 25, 100, 125), (230, 20, 20)),
+                                    ((125, 25, 210, 125), (230, 200, 20))):
+                    draw.ellipse(box, fill=tuple(round(v * illumination) for v in colour))
+                    target = Image.new('1', image.size)
+                    ImageDraw.Draw(target).ellipse(box, fill=1)
+                    targets.append(np.asarray(target))
+                rgb = np.asarray(image).astype(np.float32) / 255
+                initial = recognition.foreground_mask(rgb)
+                self.assertEqual(len(recognition.object_masks(initial)), 1)
+                if canvas_scale > 1:
+                    self.assertLess(initial.mean(), regions.PARAMETERS['max_area_fraction'])
+                proposals, mode = regions.region_proposals(rgb)
+                self.assertEqual(mode, 'uniform_border_split_regions')
+                self.assertEqual(len(proposals), 2)
+                for target in targets:
+                    self.assertGreater(max(np.count_nonzero(p & target) / np.count_nonzero(p | target)
+                                           for p in proposals), 0.95)
+
+    def test_touching_colours_are_separated_without_requiring_large_image_coverage(self):
+        for canvas_scale, angle in ((1, 0), (3, 90)):
+            with self.subTest(canvas_scale=canvas_scale, angle=angle):
+                image = Image.new('RGB', (240 * canvas_scale, 160 * canvas_scale), 'white')
+                draw = ImageDraw.Draw(image)
+                draw.ellipse((15, 25, 105, 125), fill='red')
+                draw.ellipse((95, 25, 185, 125), fill='yellow')
+                image = image.rotate(angle, expand=True, fillcolor='white')
+                rgb = np.asarray(image).astype(np.float32) / 255
+                proposals, mode = regions.region_proposals(rgb)
+                self.assertEqual(mode, 'uniform_border_split_regions')
+                self.assertEqual(len(proposals), 2)
+                self.assertFalse(np.any(proposals[0] & proposals[1]))
+
+    def test_round_bicolour_object_is_not_two_fruits(self):
+        image = Image.new('RGB', (240, 160), 'white')
+        draw = ImageDraw.Draw(image)
+        draw.ellipse((45, 20, 185, 145), fill='red')
+        draw.pieslice((45, 20, 185, 145), -90, 90, fill='yellow')
+        rgb = np.asarray(image).astype(np.float32) / 255
+        proposals, mode = regions.region_proposals(rgb)
+        self.assertEqual(mode, 'uniform_border_components')
+        self.assertEqual(len(proposals), 1)
+        np.testing.assert_array_equal(proposals[0], recognition.foreground_mask(rgb))
+
+    def test_curved_single_object_is_not_split_at_multiple_distance_peaks(self):
+        image = Image.new('RGB', (260, 160), 'white')
+        draw = ImageDraw.Draw(image)
+        draw.ellipse((15, 20, 245, 150), fill='yellow')
+        draw.ellipse((10, 0, 250, 105), fill='white')
+        rgb = np.asarray(image).astype(np.float32) / 255
+        proposals, mode = regions.region_proposals(rgb)
+        self.assertEqual(mode, 'uniform_border_components')
+        self.assertEqual(len(proposals), 1)
+
+    def test_same_colour_objects_linked_by_a_thin_neck_are_separated(self):
+        image = Image.new('RGB', (240, 160), 'white')
+        draw = ImageDraw.Draw(image)
+        draw.line((55, 85, 175, 85), fill='red', width=5)
+        draw.ellipse((15, 25, 100, 125), fill='red')
+        draw.ellipse((135, 25, 220, 125), fill='red')
+        rgb = np.asarray(image).astype(np.float32) / 255
+        proposals, mode = regions.region_proposals(rgb)
+        self.assertEqual(mode, 'uniform_border_split_regions')
+        self.assertEqual(len(proposals), 2)
+
+    def test_low_chroma_single_object_is_preserved(self):
+        image = Image.new('RGB', (160, 140), 'white')
+        ImageDraw.Draw(image).ellipse((30, 20, 130, 120), fill=(110, 110, 110))
+        rgb = np.asarray(image).astype(np.float32) / 255
+        proposals, mode = regions.region_proposals(rgb)
+        self.assertEqual(mode, 'uniform_border_components')
+        self.assertEqual(len(proposals), 1)
+        np.testing.assert_array_equal(proposals[0], recognition.foreground_mask(rgb))
+
+    def test_small_highlight_hole_is_filled_but_background_pocket_is_preserved(self):
+        mask = np.zeros((80, 100), bool)
+        mask[10:70, 10:90] = True
+        mask[20:23, 20:23] = False
+        mask[30:60, 40:80] = False
+        original = mask.copy()
+        cleaned = regions._fill_small_holes(mask, 30)
+        self.assertTrue(cleaned[21, 21])
+        self.assertFalse(cleaned[45, 60])
+        self.assertFalse(cleaned[0, 0])
+        np.testing.assert_array_equal(mask, original)
+
+    def test_instance_cleanup_removes_thin_background_appendage_and_preserves_body(self):
+        yy, xx = np.ogrid[:100, :140]
+        body = (yy - 45)**2 + (xx - 45)**2 <= 25**2
+        mask = body.copy()
+        mask[45, 45:130] = True
+        original = mask.copy()
+        cleaned = regions._regularize_instance(mask, 0.1)
+        self.assertFalse(cleaned[45, 120])
+        self.assertTrue(cleaned[45, 45])
+        self.assertGreater(np.count_nonzero(cleaned & body) / np.count_nonzero(body), 0.98)
+        self.assertFalse(np.any(cleaned & ~mask))
+        np.testing.assert_array_equal(mask, original)
+
+
+    def test_stem_and_surface_spots_do_not_define_extra_object_markers(self):
+        for variant in ('stem', 'spots'):
+            with self.subTest(variant=variant):
+                image = Image.new('RGB', (240, 180), 'white')
+                draw = ImageDraw.Draw(image)
+                draw.ellipse((50, 60, 180, 155), fill=(230, 200, 20))
+                if variant == 'stem':
+                    draw.rectangle((108, 30, 119, 70), fill=(230, 200, 20))
+                    draw.ellipse((104, 20, 123, 42), fill=(80, 30, 20))
+                else:
+                    for box in ((70, 80, 85, 92), (100, 100, 125, 116), (140, 85, 158, 101)):
+                        draw.ellipse(box, fill=(90, 35, 15))
+                rgb = np.asarray(image).astype(np.float32) / 255
+                proposals, _ = regions.region_proposals(rgb)
+                self.assertEqual(len(proposals), 1)
+
+    def test_exported_contours_follow_original_coordinates_and_each_detection(self):
+        result, original, _ = recognition.predict_photo(self.path, bundle())
+        for detection in result['detections']:
+            self.assertTrue(detection['contours'])
+            points = np.concatenate(detection['contours'])
+            self.assertTrue(np.isfinite(points).all())
+            self.assertTrue(np.all(points >= 0))
+            self.assertTrue(np.all(points <= np.array(original.size) - 1))
+            x0, y0, x1, y1 = detection['bbox']
+            self.assertGreaterEqual(points[:, 0].min(), x0 - 1)
+            self.assertLessEqual(points[:, 0].max(), x1 + 1)
+            self.assertGreaterEqual(points[:, 1].min(), y0 - 1)
+            self.assertLessEqual(points[:, 1].max(), y1 + 1)
 
     def test_fast_appearance_extraction_matches_complete_descriptor(self):
         _, rgb = recognition.load_photo(self.path)
@@ -157,6 +340,21 @@ class RegionRecognitionTests(unittest.TestCase):
         contained = item([20, 20, 50, 60], 'pomme', 0.8)
         separate = item([100, 20, 140, 100], 'banane', 0.85)
         self.assertEqual(regions.suppress_duplicates([duplicate, separate, contained, first]), [first, separate])
+
+    def test_duplicate_suppression_keeps_distinct_masks_with_overlapping_boxes(self):
+        crescent = np.zeros((100, 100), bool)
+        crescent[10:90, 10:25] = True
+        crescent[75:90, 10:90] = True
+        enclosed = np.zeros_like(crescent)
+        enclosed[30:65, 35:70] = True
+        banana = dict(bbox=[10, 10, 90, 90], label='banane', score=0.9,
+                      foreground_score=0.9, proposal_index=0)
+        apple = dict(bbox=[35, 30, 70, 65], label='pomme', score=0.8,
+                     foreground_score=0.9, proposal_index=1)
+        duplicate = {**banana, 'score': 0.7, 'proposal_index': 2}
+        kept = regions.suppress_duplicates([banana, apple, duplicate],
+                                           masks=[crescent, enclosed, crescent.copy()])
+        self.assertEqual(kept, [banana, apple])
 
     def test_kmeans_proposals_are_deterministic_on_heterogeneous_background(self):
         rgb = np.empty((100, 160, 3), np.float32)

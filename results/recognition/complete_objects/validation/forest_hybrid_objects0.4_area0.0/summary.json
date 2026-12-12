@@ -1,0 +1,17 @@
+{
+  "config": {
+    "name": "forest_hybrid_objects0.4_area0.0",
+    "classifier": "forest",
+    "object_threshold": 0.4,
+    "rank_area_power": 0.0,
+    "proposal_family": "hybrid"
+  },
+  "domain_macro_f1": {
+    "controlled_composite": 0.4227395411605938,
+    "real_complete": 0.5555555555555555
+  },
+  "selection_score": 0.4227395411605938,
+  "false_positives": 9,
+  "empty_images": 2,
+  "false_positives_per_empty_image": 0.0
+}

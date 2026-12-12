@@ -1,0 +1,53 @@
+{
+  "model_sha256": "890017eea263bea7fd3252d3ad404c2e7d0f0841cfd7db3d7785900f368e37e3",
+  "selection_sha256": "6e7f34e6207d94404a881a64e9939e08c566704ecf7f96015752c95efa871abe",
+  "protocol_sha256": "928ebb3f2494716c21082536d130c0e9d1be41c7d255f040433d712f06823992",
+  "guard_source_sha256": "20248168dc223c31146c87bae3d588e0a2eb904ea6d12966dc7d104a1fddad06",
+  "guard_rule": "classwise_support_loo_quantile99",
+  "calibration": "Supports d’apprentissage seulement ; aucun seuil ajusté sur le test.",
+  "real_world_generalization_proven": false,
+  "domains": {
+    "validation": {
+      "images": {
+        "controlled_composite": 9,
+        "real_complete": 3
+      },
+      "raw_macro_f1": {
+        "controlled_composite": 0.6337719298245613,
+        "real_complete": 1.0
+      },
+      "guarded_macro_f1": {
+        "controlled_composite": 0.3988095238095238,
+        "real_complete": 0.6666666666666666
+      },
+      "raw_false_positives": 5,
+      "domain_macro_f1": {
+        "controlled_composite": 0.3988095238095238,
+        "real_complete": 0.6666666666666666
+      },
+      "false_positives": 0,
+      "unrecognized_regions": 12
+    },
+    "test": {
+      "images": {
+        "controlled_composite": 9,
+        "real_complete": 4
+      },
+      "raw_macro_f1": {
+        "controlled_composite": 0.4222222222222222,
+        "real_complete": 0.3333333333333333
+      },
+      "guarded_macro_f1": {
+        "controlled_composite": 0.25641025641025644,
+        "real_complete": 0.3333333333333333
+      },
+      "raw_false_positives": 16,
+      "domain_macro_f1": {
+        "controlled_composite": 0.25641025641025644,
+        "real_complete": 0.3333333333333333
+      },
+      "false_positives": 2,
+      "unrecognized_regions": 18
+    }
+  }
+}

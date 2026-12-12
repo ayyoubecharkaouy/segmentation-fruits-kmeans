@@ -1,0 +1,14 @@
+image_id,domain,tp,fp,fn,n_reference,n_predictions,n_proposals,proposal_recall
+img003,real_complete,1,0,0,1,1,44,1.0
+img020,real_complete,0,3,1,1,3,58,1.0
+img055,real_complete,0,0,1,1,0,13,1.0
+img056,real_complete,0,0,1,1,0,16,1.0
+synthetic_test_000,controlled_composite,0,0,0,0,0,0,
+synthetic_test_001,controlled_composite,2,0,0,2,2,31,1.0
+synthetic_test_002,controlled_composite,1,3,4,5,4,30,0.8
+synthetic_test_003,controlled_composite,2,1,2,4,3,39,1.0
+synthetic_test_004,controlled_composite,1,0,1,2,1,13,0.5
+synthetic_test_005,controlled_composite,0,0,0,0,0,3,
+synthetic_test_006,controlled_composite,0,1,2,2,1,36,1.0
+synthetic_test_007,controlled_composite,0,1,2,2,1,15,0.5
+synthetic_test_008,controlled_composite,1,1,1,2,2,16,1.0

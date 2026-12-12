@@ -1,0 +1,19 @@
+{
+  "selection_split": "validation",
+  "config": {
+    "name": "texture_forest_complete_objects0.4_area0.5",
+    "classifier": "texture_forest",
+    "object_threshold": 0.4,
+    "rank_area_power": 0.5,
+    "proposal_family": "complete"
+  },
+  "validation_score": 0.44688644688644685,
+  "selection_rule": "Couverture des trois classes sur validation réelle, puis F1 du domaine le plus faible, puis faux positifs.",
+  "covers_three_real_classes": true,
+  "model_sha256": "ff16df85286b6fcdc7e06e5f7bff804ef70423fbd0e030d561b31209ef30c8db",
+  "object_source_sha256": "efc68adbe67242cdf32f1b4b859cedee6372263bf5321f7377375b00747360c1",
+  "parent_source_sha256": "8963fde9a77ee2043e425d83d0a33479e748ca1eed0d5f0d171a4d6eb4c58606",
+  "protocol_sha256": "928ebb3f2494716c21082536d130c0e9d1be41c7d255f040433d712f06823992",
+  "test_previously_used_for_diagnostics": true,
+  "independent_real_complex_test": false
+}

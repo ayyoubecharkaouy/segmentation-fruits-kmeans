@@ -1,0 +1,7 @@
+domain,class_name,tp,fp,fn,precision,recall,f1
+controlled_composite,banane,2,0,3,1.0,0.4,0.5714285714285714
+controlled_composite,poivron,5,5,4,0.5,0.5555555555555556,0.5263157894736842
+controlled_composite,pomme,5,1,6,0.8333333333333334,0.45454545454545453,0.5882352941176471
+real_complete,banane,1,0,0,1.0,1.0,1.0
+real_complete,poivron,1,0,0,1.0,1.0,1.0
+real_complete,pomme,1,0,0,1.0,1.0,1.0

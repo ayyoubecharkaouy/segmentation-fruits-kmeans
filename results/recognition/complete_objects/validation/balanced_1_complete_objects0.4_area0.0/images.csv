@@ -1,0 +1,13 @@
+image_id,domain,tp,fp,fn,n_reference,n_predictions,n_proposals,proposal_recall
+img001,real_complete,1,0,0,1,1,1,1.0
+img013,real_complete,1,0,0,1,1,1,1.0
+img024,real_complete,1,0,0,1,1,1,1.0
+synthetic_validation_000,controlled_composite,0,0,0,0,0,0,
+synthetic_validation_001,controlled_composite,2,0,2,4,2,5,0.75
+synthetic_validation_002,controlled_composite,2,0,0,2,2,4,1.0
+synthetic_validation_003,controlled_composite,0,0,3,3,0,1,0.3333333333333333
+synthetic_validation_004,controlled_composite,1,0,4,5,1,7,0.6
+synthetic_validation_005,controlled_composite,0,0,0,0,0,3,
+synthetic_validation_006,controlled_composite,1,0,3,4,1,2,0.5
+synthetic_validation_007,controlled_composite,0,0,3,3,0,6,0.6666666666666666
+synthetic_validation_008,controlled_composite,1,1,3,4,2,5,0.5

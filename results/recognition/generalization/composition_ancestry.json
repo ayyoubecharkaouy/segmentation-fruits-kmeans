@@ -1,0 +1,392 @@
+[
+  {
+    "image_id": "img007",
+    "split": "train",
+    "domain": "real_complete",
+    "parent_scenes": [
+      "pomme_granny"
+    ]
+  },
+  {
+    "image_id": "img009",
+    "split": "train",
+    "domain": "real_complete",
+    "parent_scenes": [
+      "pomme_pink_lady"
+    ]
+  },
+  {
+    "image_id": "img021",
+    "split": "train",
+    "domain": "real_complete",
+    "parent_scenes": [
+      "poivron_red"
+    ]
+  },
+  {
+    "image_id": "img027",
+    "split": "train",
+    "domain": "real_complete",
+    "parent_scenes": [
+      "poivron_yellow"
+    ]
+  },
+  {
+    "image_id": "synthetic_train_000",
+    "split": "train",
+    "domain": "controlled_composite",
+    "parent_scenes": [],
+    "independent_real_photo": false
+  },
+  {
+    "image_id": "synthetic_train_001",
+    "split": "train",
+    "domain": "controlled_composite",
+    "parent_scenes": [
+      "banane_4"
+    ],
+    "independent_real_photo": false
+  },
+  {
+    "image_id": "synthetic_train_002",
+    "split": "train",
+    "domain": "controlled_composite",
+    "parent_scenes": [
+      "banane_1",
+      "banane_4",
+      "poivron_red",
+      "pomme_braeburn",
+      "pomme_pink_lady"
+    ],
+    "independent_real_photo": false
+  },
+  {
+    "image_id": "synthetic_train_003",
+    "split": "train",
+    "domain": "controlled_composite",
+    "parent_scenes": [
+      "banane_4",
+      "poivron_orange",
+      "pomme_granny"
+    ],
+    "independent_real_photo": false
+  },
+  {
+    "image_id": "synthetic_train_004",
+    "split": "train",
+    "domain": "controlled_composite",
+    "parent_scenes": [
+      "banane_4",
+      "poivron_yellow",
+      "poivrons_multi",
+      "pomme_braeburn",
+      "pomme_granny"
+    ],
+    "independent_real_photo": false
+  },
+  {
+    "image_id": "synthetic_train_005",
+    "split": "train",
+    "domain": "controlled_composite",
+    "parent_scenes": [],
+    "independent_real_photo": false
+  },
+  {
+    "image_id": "synthetic_train_006",
+    "split": "train",
+    "domain": "controlled_composite",
+    "parent_scenes": [
+      "poivron_red",
+      "pomme_granny"
+    ],
+    "independent_real_photo": false
+  },
+  {
+    "image_id": "synthetic_train_007",
+    "split": "train",
+    "domain": "controlled_composite",
+    "parent_scenes": [
+      "banane_1",
+      "banane_4",
+      "pomme_braeburn",
+      "pommes_multi"
+    ],
+    "independent_real_photo": false
+  },
+  {
+    "image_id": "synthetic_train_008",
+    "split": "train",
+    "domain": "controlled_composite",
+    "parent_scenes": [
+      "poivron_red",
+      "pomme_pink_lady",
+      "pommes_multi"
+    ],
+    "independent_real_photo": false
+  },
+  {
+    "image_id": "synthetic_train_009",
+    "split": "train",
+    "domain": "controlled_composite",
+    "parent_scenes": [
+      "pomme_braeburn"
+    ],
+    "independent_real_photo": false
+  },
+  {
+    "image_id": "synthetic_train_010",
+    "split": "train",
+    "domain": "controlled_composite",
+    "parent_scenes": [],
+    "independent_real_photo": false
+  },
+  {
+    "image_id": "synthetic_train_011",
+    "split": "train",
+    "domain": "controlled_composite",
+    "parent_scenes": [
+      "banane_4",
+      "pomme_braeburn"
+    ],
+    "independent_real_photo": false
+  },
+  {
+    "image_id": "synthetic_train_012",
+    "split": "train",
+    "domain": "controlled_composite",
+    "parent_scenes": [
+      "banane_4",
+      "poivron_red",
+      "pomme_granny"
+    ],
+    "independent_real_photo": false
+  },
+  {
+    "image_id": "synthetic_train_013",
+    "split": "train",
+    "domain": "controlled_composite",
+    "parent_scenes": [
+      "poivron_yellow",
+      "pomme_braeburn",
+      "pomme_granny"
+    ],
+    "independent_real_photo": false
+  },
+  {
+    "image_id": "synthetic_train_014",
+    "split": "train",
+    "domain": "controlled_composite",
+    "parent_scenes": [
+      "banane_4",
+      "poivron_orange",
+      "poivron_red",
+      "poivron_yellow"
+    ],
+    "independent_real_photo": false
+  },
+  {
+    "image_id": "synthetic_train_015",
+    "split": "train",
+    "domain": "controlled_composite",
+    "parent_scenes": [],
+    "independent_real_photo": false
+  },
+  {
+    "image_id": "synthetic_train_016",
+    "split": "train",
+    "domain": "controlled_composite",
+    "parent_scenes": [
+      "banane_4",
+      "poivron_yellow",
+      "pomme_granny"
+    ],
+    "independent_real_photo": false
+  },
+  {
+    "image_id": "synthetic_train_017",
+    "split": "train",
+    "domain": "controlled_composite",
+    "parent_scenes": [
+      "banane_1",
+      "banane_4",
+      "poivron_orange"
+    ],
+    "independent_real_photo": false
+  },
+  {
+    "image_id": "synthetic_train_018",
+    "split": "train",
+    "domain": "controlled_composite",
+    "parent_scenes": [
+      "banane_4",
+      "pomme_braeburn",
+      "pommes_multi"
+    ],
+    "independent_real_photo": false
+  },
+  {
+    "image_id": "synthetic_train_019",
+    "split": "train",
+    "domain": "controlled_composite",
+    "parent_scenes": [
+      "banane_1",
+      "poivron_orange",
+      "pomme_braeburn"
+    ],
+    "independent_real_photo": false
+  },
+  {
+    "image_id": "synthetic_train_020",
+    "split": "train",
+    "domain": "controlled_composite",
+    "parent_scenes": [],
+    "independent_real_photo": false
+  },
+  {
+    "image_id": "synthetic_train_021",
+    "split": "train",
+    "domain": "controlled_composite",
+    "parent_scenes": [
+      "banane_1",
+      "banane_4",
+      "pomme_braeburn"
+    ],
+    "independent_real_photo": false
+  },
+  {
+    "image_id": "synthetic_train_022",
+    "split": "train",
+    "domain": "controlled_composite",
+    "parent_scenes": [
+      "banane_4",
+      "poivron_yellow",
+      "pomme_granny"
+    ],
+    "independent_real_photo": false
+  },
+  {
+    "image_id": "synthetic_train_023",
+    "split": "train",
+    "domain": "controlled_composite",
+    "parent_scenes": [
+      "banane_4",
+      "poivron_orange",
+      "poivron_yellow"
+    ],
+    "independent_real_photo": false
+  },
+  {
+    "image_id": "img001",
+    "split": "validation",
+    "domain": "real_complete",
+    "parent_scenes": [
+      "pomme_red"
+    ]
+  },
+  {
+    "image_id": "img013",
+    "split": "validation",
+    "domain": "real_complete",
+    "parent_scenes": [
+      "banane_3"
+    ]
+  },
+  {
+    "image_id": "img024",
+    "split": "validation",
+    "domain": "real_complete",
+    "parent_scenes": [
+      "poivron_green"
+    ]
+  },
+  {
+    "image_id": "synthetic_validation_000",
+    "split": "validation",
+    "domain": "controlled_composite",
+    "parent_scenes": [],
+    "independent_real_photo": false
+  },
+  {
+    "image_id": "synthetic_validation_001",
+    "split": "validation",
+    "domain": "controlled_composite",
+    "parent_scenes": [
+      "banane_3",
+      "poivron_green",
+      "pomme_red"
+    ],
+    "independent_real_photo": false
+  },
+  {
+    "image_id": "synthetic_validation_002",
+    "split": "validation",
+    "domain": "controlled_composite",
+    "parent_scenes": [
+      "banane_3",
+      "pomme_red"
+    ],
+    "independent_real_photo": false
+  },
+  {
+    "image_id": "synthetic_validation_003",
+    "split": "validation",
+    "domain": "controlled_composite",
+    "parent_scenes": [
+      "poivron_green",
+      "pomme_red"
+    ],
+    "independent_real_photo": false
+  },
+  {
+    "image_id": "synthetic_validation_004",
+    "split": "validation",
+    "domain": "controlled_composite",
+    "parent_scenes": [
+      "banane_3",
+      "melanges_pommes_bananes",
+      "poivron_green",
+      "pomme_red"
+    ],
+    "independent_real_photo": false
+  },
+  {
+    "image_id": "synthetic_validation_005",
+    "split": "validation",
+    "domain": "controlled_composite",
+    "parent_scenes": [],
+    "independent_real_photo": false
+  },
+  {
+    "image_id": "synthetic_validation_006",
+    "split": "validation",
+    "domain": "controlled_composite",
+    "parent_scenes": [
+      "banane_3",
+      "poivron_green",
+      "pomme_red"
+    ],
+    "independent_real_photo": false
+  },
+  {
+    "image_id": "synthetic_validation_007",
+    "split": "validation",
+    "domain": "controlled_composite",
+    "parent_scenes": [
+      "melanges_pommes_bananes",
+      "poivron_green",
+      "pomme_red"
+    ],
+    "independent_real_photo": false
+  },
+  {
+    "image_id": "synthetic_validation_008",
+    "split": "validation",
+    "domain": "controlled_composite",
+    "parent_scenes": [
+      "banane_3",
+      "poivron_green",
+      "pomme_red"
+    ],
+    "independent_real_photo": false
+  }
+]

@@ -1,0 +1,176 @@
+{
+  "review_actor": "assistant_visual_review",
+  "review_scope": "Classes et pixels des groupes sélectionnés vérifiés sur les aperçus ; contours approximatifs, absence d’exhaustivité.",
+  "images": {
+    "ext001": {
+      "filename": "data/recognition_benchmark/review_images/ext001.png",
+      "annotation": "data/recognition_benchmark/review_annotations/ext001.json",
+      "raw_filename": "data/evaluation_external/images/ext001.jpg",
+      "sha256": "a3d7ec672213e19c2637974ce0e068add8b455a8213f15e2b30912d54bb9d160",
+      "annotation_sha256": "c116da411448610d5915622ef19b5adbd70ecc87643797d4f98bb4888e063826",
+      "raw_sha256": "024318ce2f95fda3561ad0a65b898fa35e9a89694e471b017076597e29a25552",
+      "capture_day": "20180204",
+      "scene_id": "fruits360_multi_session_20180204",
+      "split": "train",
+      "class_name": "pomme",
+      "reviewed_group_ids": [
+        1,
+        3,
+        4
+      ],
+      "exhaustive_target_annotation": false,
+      "whole_visible_region_groups": [
+        1,
+        3,
+        4
+      ]
+    },
+    "ext003": {
+      "filename": "data/recognition_benchmark/review_images/ext003.png",
+      "annotation": "data/recognition_benchmark/review_annotations/ext003.json",
+      "raw_filename": "data/evaluation_external/images/ext003.jpg",
+      "sha256": "174ecf29a4c0ba97e77b275c563b121b752497c0cece25334958cef7867ee51d",
+      "annotation_sha256": "0aaf1a18e20afe8ec50b4cb1e2fca39003cb1bf33021305aa201564b45e016be",
+      "raw_sha256": "f562f05b2d4b84459c54b418781a57e112ffd439e2e7fb0d5f41856747314135",
+      "capture_day": "20220916",
+      "scene_id": "fruits360_multi_session_20220916",
+      "split": "train",
+      "class_name": "pomme",
+      "reviewed_group_ids": [
+        8,
+        13,
+        15,
+        28,
+        31,
+        34
+      ],
+      "exhaustive_target_annotation": false,
+      "whole_visible_region_groups": []
+    },
+    "ext010": {
+      "filename": "data/recognition_benchmark/review_images/ext010.png",
+      "annotation": "data/recognition_benchmark/review_annotations/ext010.json",
+      "raw_filename": "data/evaluation_external/images/ext010.jpg",
+      "sha256": "5461efab6ed0abfb53d0b7d18ddbfb4e749661bb202d6f4a7cb80057b5b96d14",
+      "annotation_sha256": "0f2b36985eb817e2f48be102f6fbc72a178bfc5edc9eb9b6eec652de30592d33",
+      "raw_sha256": "6fdc1f7245b3b9ed29b1c474a3167e350772236af6662b51a1cdd90a78f447a3",
+      "capture_day": "20261030",
+      "scene_id": "fruits360_multi_session_20261030",
+      "split": "train",
+      "class_name": "banane",
+      "reviewed_group_ids": [
+        1
+      ],
+      "exhaustive_target_annotation": false,
+      "whole_visible_region_groups": [
+        1
+      ]
+    },
+    "ext011": {
+      "filename": "data/recognition_benchmark/review_images/ext011.png",
+      "annotation": "data/recognition_benchmark/review_annotations/ext011.json",
+      "raw_filename": "data/evaluation_external/images/ext011.jpg",
+      "sha256": "0ec8c76365117a0e4033b1f4e87225e05db9d89345c57331599929be52594f88",
+      "annotation_sha256": "05f52e7a54a48c0bd85f6d1a6f7ad6e879f64d08a0251bec93eb7ab565fe84b9",
+      "raw_sha256": "74625df47dd1d79908038467e0930693964c19d6dec6eefdb2e0288ded1a5006",
+      "capture_day": "20261030",
+      "scene_id": "fruits360_multi_session_20261030",
+      "split": "train",
+      "class_name": "banane",
+      "reviewed_group_ids": [
+        1
+      ],
+      "exhaustive_target_annotation": false,
+      "whole_visible_region_groups": [
+        1
+      ]
+    },
+    "ext014": {
+      "filename": "data/recognition_benchmark/review_images/ext014.png",
+      "annotation": "data/recognition_benchmark/review_annotations/ext014.json",
+      "raw_filename": "data/evaluation_external/images/ext014.jpg",
+      "sha256": "b33b6224fc5fa272436b91a1971f776b48fa02efd62b11c337556fd19e4175ca",
+      "annotation_sha256": "6802a763b0c60268856510445629d7fe5bfb77f4c5b0d847872a2721841fde70",
+      "raw_sha256": "f42e2fb4de120c9970c1acfe22743b02a5c2bda79610a2ceb8818d76108956a3",
+      "capture_day": "20260223",
+      "scene_id": "fruits360_multi_session_20260223",
+      "split": "train",
+      "class_name": "banane",
+      "reviewed_group_ids": [
+        9,
+        16,
+        17
+      ],
+      "exhaustive_target_annotation": false,
+      "whole_visible_region_groups": []
+    },
+    "ext021": {
+      "filename": "data/recognition_benchmark/review_images/ext021.png",
+      "annotation": "data/recognition_benchmark/review_annotations/ext021.json",
+      "raw_filename": "data/evaluation_external/images/ext021.jpg",
+      "sha256": "c2315947294aea5629386a46d5c9683fcbd62aa18a4096cccacd9f2d50f9afff",
+      "annotation_sha256": "8ab669d60715e9e9c2e22250e289c435f313eb8b2198298aff113c08e86b9cea",
+      "raw_sha256": "6f1663ab762e07af7fb6fa145b6b41178257ee045ac01d6772f6b8167be6a54b",
+      "capture_day": "20261028",
+      "scene_id": "fruits360_multi_session_20261028",
+      "split": "train",
+      "class_name": "poivron",
+      "reviewed_group_ids": [
+        1,
+        2
+      ],
+      "exhaustive_target_annotation": false,
+      "whole_visible_region_groups": [
+        1,
+        2
+      ]
+    },
+    "ext023": {
+      "filename": "data/recognition_benchmark/review_images/ext023.png",
+      "annotation": "data/recognition_benchmark/review_annotations/ext023.json",
+      "raw_filename": "data/evaluation_external/images/ext023.jpg",
+      "sha256": "cdfef2b40b100d225146f8e8d7153ff9c8bba76cbd883c83ce6a5bac82387343",
+      "annotation_sha256": "d1804b4d0c3132423fc6c746711f007bc0e17b53e1befb5338ff7d68748a6207",
+      "raw_sha256": "e36c701fe03f32e6f95e7939c213783c3fb97f536150c77c8985435ed1e35132",
+      "capture_day": "20260721",
+      "scene_id": "fruits360_multi_session_20260721",
+      "split": "train",
+      "class_name": "poivron",
+      "reviewed_group_ids": [
+        2,
+        4,
+        7
+      ],
+      "exhaustive_target_annotation": false,
+      "whole_visible_region_groups": [
+        2,
+        4,
+        7
+      ]
+    },
+    "ext024": {
+      "filename": "data/recognition_benchmark/review_images/ext024.png",
+      "annotation": "data/recognition_benchmark/review_annotations/ext024.json",
+      "raw_filename": "data/evaluation_external/images/ext024.jpg",
+      "sha256": "db009eb5f5badc81ae2d3ee617223a07809468293f1396e017d69f93b8bcfe0d",
+      "annotation_sha256": "ff7bec1296ab3847d5b42397269a62cf2b3d14624add56b6a54742109d0e6315",
+      "raw_sha256": "02a1190802b37d18dc4a9ba229b6c0df66e45fafeeb7357d30692ddda298eeca",
+      "capture_day": "20260704",
+      "scene_id": "fruits360_multi_session_20260704",
+      "split": "train",
+      "class_name": "poivron",
+      "reviewed_group_ids": [
+        4,
+        5,
+        8
+      ],
+      "exhaustive_target_annotation": false,
+      "whole_visible_region_groups": []
+    }
+  },
+  "excluded_images": {
+    "ext012": "Séance 20260615 partagée avec img051 de validation.",
+    "ext015": "Séance 20260615 partagée avec img051 de validation.",
+    "ext016": "Séance 20260615 partagée avec img051 de validation."
+  }
+}

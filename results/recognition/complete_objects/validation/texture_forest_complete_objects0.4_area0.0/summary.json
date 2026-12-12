@@ -1,0 +1,17 @@
+{
+  "config": {
+    "name": "texture_forest_complete_objects0.4_area0.0",
+    "classifier": "texture_forest",
+    "object_threshold": 0.4,
+    "rank_area_power": 0.0,
+    "proposal_family": "complete"
+  },
+  "domain_macro_f1": {
+    "controlled_composite": 0.3412698412698412,
+    "real_complete": 0.5555555555555555
+  },
+  "selection_score": 0.3412698412698412,
+  "false_positives": 4,
+  "empty_images": 2,
+  "false_positives_per_empty_image": 0.0
+}

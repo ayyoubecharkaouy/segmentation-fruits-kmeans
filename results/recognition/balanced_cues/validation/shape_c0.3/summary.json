@@ -1,0 +1,23 @@
+{
+  "config": {
+    "name": "shape_c0.3",
+    "classifier": "shape_c0.3",
+    "proposal_mode": "universal",
+    "object_threshold": 0.4,
+    "kind": "candidate",
+    "c": 0.3,
+    "cue_weights": [
+      0.5,
+      0.3,
+      0.2
+    ]
+  },
+  "domain_macro_f1": {
+    "controlled_composite": 0.47826086956521735,
+    "real_complete": 1.0
+  },
+  "selection_score": 0.47826086956521735,
+  "empty_images": 2,
+  "false_positives_per_empty_image": 0.0,
+  "false_positives": 9
+}

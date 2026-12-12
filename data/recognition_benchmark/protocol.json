@@ -1,0 +1,775 @@
+{
+  "version": 1,
+  "seed": 42,
+  "images": [
+    {
+      "image_id": "img001",
+      "filename": "data/processed/img001.png",
+      "source": "fruits360_simple",
+      "scene_id": "pomme_red",
+      "classes": [
+        "pomme"
+      ],
+      "split": "validation",
+      "sha256": "42c6112f579ba3a56722294874ef14a82cec41efbb44dcad57500587e88e2c5e",
+      "pixel_sha256": "827b510a7f468254a3022d62715bcdf1009083672dc9b39c666ed4df02e0dcc8",
+      "annotation": "data/masks/img001.json",
+      "annotation_sha256": "7d41043e07128d7df56f6766bc0634c42f88dd494a0940491b9e4dade7f7da7c",
+      "annotation_complete": true,
+      "review_actor": "assistant_visual_audit",
+      "status": "available",
+      "domain": "isolated"
+    },
+    {
+      "image_id": "img002",
+      "filename": "data/processed/img002.png",
+      "source": "fruits360_simple",
+      "scene_id": "pomme_red",
+      "classes": [
+        "pomme"
+      ],
+      "split": "validation",
+      "sha256": "b022b4e563f4214838df401df56002705c08805d15b8fcccdd48f71c09ef5f81",
+      "pixel_sha256": "b0500d51bc5df59f5163ef0d86f9ae99289481bde17f9bc11397f91bfd12c4db",
+      "annotation": null,
+      "annotation_sha256": null,
+      "annotation_complete": false,
+      "review_actor": null,
+      "status": "available",
+      "domain": "isolated"
+    },
+    {
+      "image_id": "img003",
+      "filename": "data/processed/img003.png",
+      "source": "fruits360_simple",
+      "scene_id": "pomme_golden",
+      "classes": [
+        "pomme"
+      ],
+      "split": "test",
+      "sha256": "6611de6cc74aa9b4d0ac564bd483293f1cf9b5f5158ec9f51c1a0846f8563203",
+      "pixel_sha256": "97508144e289cf0e26ef2dff1d342b37733389a023c5d546abf00900e0ea11eb",
+      "annotation": "data/masks/img003.json",
+      "annotation_sha256": "1d6870a1a759f906b847fbfb0e7fcf4a6fab6b557034039feab16fdeb32f7a9c",
+      "annotation_complete": true,
+      "review_actor": "assistant_visual_audit",
+      "status": "available",
+      "domain": "isolated"
+    },
+    {
+      "image_id": "img004",
+      "filename": "data/processed/img004.png",
+      "source": "fruits360_simple",
+      "scene_id": "pomme_golden",
+      "classes": [
+        "pomme"
+      ],
+      "split": "test",
+      "sha256": "54802a9d4daad26501bc10b85f2b44a816f09bc85c4bd51865c1b1a89f36ba7e",
+      "pixel_sha256": "29c7ed57db68c785ffb4f87d1bb1cc86ded9fa2757b8106c5e31f90452f8f252",
+      "annotation": null,
+      "annotation_sha256": null,
+      "annotation_complete": false,
+      "review_actor": null,
+      "status": "available",
+      "domain": "isolated"
+    },
+    {
+      "image_id": "img005",
+      "filename": "data/processed/img005.png",
+      "source": "fruits360_simple",
+      "scene_id": "pomme_braeburn",
+      "classes": [
+        "pomme"
+      ],
+      "split": "train",
+      "sha256": "337afe6c3bde8f35ae96159ca52e7edf7ccabe3013b68e130260edf7741e0eb2",
+      "pixel_sha256": "b7519a2db812e8c1eb5dfa757aeca3893c0758214ff1c0a0b72413d06574b221",
+      "annotation": null,
+      "annotation_sha256": null,
+      "annotation_complete": false,
+      "review_actor": null,
+      "status": "available",
+      "domain": "isolated"
+    },
+    {
+      "image_id": "img006",
+      "filename": "data/processed/img006.png",
+      "source": "fruits360_simple",
+      "scene_id": "pomme_braeburn",
+      "classes": [
+        "pomme"
+      ],
+      "split": "train",
+      "sha256": "37cf015bfd08092f144f1bd08ff89ebddf4b995e65a98cfb7a1414d83b91c2ac",
+      "pixel_sha256": "60392f23d20fb9bfbd73d40e79e3312c61f72f9321fae3e14e8b0f4178176134",
+      "annotation": null,
+      "annotation_sha256": null,
+      "annotation_complete": false,
+      "review_actor": null,
+      "status": "available",
+      "domain": "isolated"
+    },
+    {
+      "image_id": "img007",
+      "filename": "data/processed/img007.png",
+      "source": "fruits360_simple",
+      "scene_id": "pomme_granny",
+      "classes": [
+        "pomme"
+      ],
+      "split": "train",
+      "sha256": "329dba314b4da384da306bebef63495ae9c1d836dd9c9cc486e9fc768655e014",
+      "pixel_sha256": "c0e0dca6b36375fa4d194cbb225f2bfe70627c16caf87f21846fd3aa31e34fdd",
+      "annotation": "data/masks/img007.json",
+      "annotation_sha256": "d5d623834e2542b5cea04e8af2523455e08d93bc46ce749d8897f4ce6d7bfc40",
+      "annotation_complete": true,
+      "review_actor": "assistant_visual_audit",
+      "status": "available",
+      "domain": "isolated"
+    },
+    {
+      "image_id": "img008",
+      "filename": "data/processed/img008.png",
+      "source": "fruits360_simple",
+      "scene_id": "pomme_granny",
+      "classes": [
+        "pomme"
+      ],
+      "split": "train",
+      "sha256": "e778a3767962dd557115b54b132c2a627fdcb000fe5d865baddb0be833c8d2f1",
+      "pixel_sha256": "d05924f3820539ac91f7666fb7a5b59b2c6d59c8b8d3b9e3195a68231b084674",
+      "annotation": null,
+      "annotation_sha256": null,
+      "annotation_complete": false,
+      "review_actor": null,
+      "status": "available",
+      "domain": "isolated"
+    },
+    {
+      "image_id": "img009",
+      "filename": "data/processed/img009.png",
+      "source": "fruits360_simple",
+      "scene_id": "pomme_pink_lady",
+      "classes": [
+        "pomme"
+      ],
+      "split": "train",
+      "sha256": "63e1cfb2e5b79464e0d3a62a722acb600662ff82f7a9518bd07f38aa906ed7c1",
+      "pixel_sha256": "77b12d5529fb379a2611076e38fe232711efa5b5d59e689f1bb40477023bd811",
+      "annotation": "data/masks/img009.json",
+      "annotation_sha256": "32091b04bd167255ddf8bf1546f0157e2413c601887abc8035324de4f7368219",
+      "annotation_complete": true,
+      "review_actor": "assistant_visual_audit",
+      "status": "available",
+      "domain": "isolated"
+    },
+    {
+      "image_id": "img010",
+      "filename": "data/processed/img010.png",
+      "source": "fruits360_simple",
+      "scene_id": "pomme_pink_lady",
+      "classes": [
+        "pomme"
+      ],
+      "split": "train",
+      "sha256": "d588c9af6a556b0d5336b4cdff87db56aad1b110a5232016ba9b4948b1f995e6",
+      "pixel_sha256": "953c319ad05642f27552a3f55383f836689c1b2cb0cc7b76df58906d412045dd",
+      "annotation": null,
+      "annotation_sha256": null,
+      "annotation_complete": false,
+      "review_actor": null,
+      "status": "available",
+      "domain": "isolated"
+    },
+    {
+      "image_id": "img011",
+      "filename": "data/processed/img011.png",
+      "source": "fruits360_simple",
+      "scene_id": "banane_1",
+      "classes": [
+        "banane"
+      ],
+      "split": "train",
+      "sha256": "12cf18199b8d23df9bfd775ec0c273843d31c7d3c061ea61f721f159a7383033",
+      "pixel_sha256": "f42e5eaeef5f31670390f93c5f54df0e047afe9fc5aec1f356c651fed3706fb0",
+      "annotation": null,
+      "annotation_sha256": null,
+      "annotation_complete": false,
+      "review_actor": null,
+      "status": "crop_review_required",
+      "domain": "isolated"
+    },
+    {
+      "image_id": "img012",
+      "filename": "data/processed/img012.png",
+      "source": "fruits360_simple",
+      "scene_id": "banane_1",
+      "classes": [
+        "banane"
+      ],
+      "split": "train",
+      "sha256": "7f3ef69f11567084573d739c034eebb3962a0ba65c173ff581e8c4c407f9e9cb",
+      "pixel_sha256": "1074f074f8a92e70cfe8fd36e983578b3e46cee5fc41663b7733b6eb3f738c65",
+      "annotation": null,
+      "annotation_sha256": null,
+      "annotation_complete": false,
+      "review_actor": null,
+      "status": "available",
+      "domain": "isolated"
+    },
+    {
+      "image_id": "img013",
+      "filename": "data/processed/img013.png",
+      "source": "fruits360_simple",
+      "scene_id": "banane_3",
+      "classes": [
+        "banane"
+      ],
+      "split": "validation",
+      "sha256": "2fe5fd573daf1725a8a5381b9d38cdc7a9b45cfd0652261a95a9e98780fa27de",
+      "pixel_sha256": "836e70317a3ec5d57af47e69e02d651f974b29af9d57b59194cf2169e81b4242",
+      "annotation": "data/masks/img013.json",
+      "annotation_sha256": "392d8745f7d8d2106d5f80a8050e41f35f1be243da54e9fad872678ff2894755",
+      "annotation_complete": true,
+      "review_actor": "assistant_visual_audit",
+      "status": "available",
+      "domain": "isolated"
+    },
+    {
+      "image_id": "img014",
+      "filename": "data/processed/img014.png",
+      "source": "fruits360_simple",
+      "scene_id": "banane_3",
+      "classes": [
+        "banane"
+      ],
+      "split": "validation",
+      "sha256": "494fe78a3733ba435cde8f0c9a2bd9ced3694f66a8add0bef1c6fc48a25ff3cc",
+      "pixel_sha256": "8445b31d7bc9afe76f16957a3aba3bb8dd0e636efbe2f12e388080c844e04f56",
+      "annotation": null,
+      "annotation_sha256": null,
+      "annotation_complete": false,
+      "review_actor": null,
+      "status": "available",
+      "domain": "isolated"
+    },
+    {
+      "image_id": "img015",
+      "filename": "data/processed/img015.png",
+      "source": "fruits360_simple",
+      "scene_id": "banane_4",
+      "classes": [
+        "banane"
+      ],
+      "split": "train",
+      "sha256": "93fb749fbebd03755da55b37ba8a4e7cd0a1fc3a179b092b302aba51957570ab",
+      "pixel_sha256": "09e0c9fc7b774e8e0103b3f3b50dd356ab192113463db0e9fbd5c0722e1c50a9",
+      "annotation": null,
+      "annotation_sha256": null,
+      "annotation_complete": false,
+      "review_actor": null,
+      "status": "available",
+      "domain": "isolated"
+    },
+    {
+      "image_id": "img016",
+      "filename": "data/processed/img016.png",
+      "source": "fruits360_simple",
+      "scene_id": "banane_4",
+      "classes": [
+        "banane"
+      ],
+      "split": "train",
+      "sha256": "8c6902cb066b0265876efc0de1d63d41b177451037bc61253352560bb81d0d03",
+      "pixel_sha256": "229fe5771b269655aed57bed908e95756004d5f2df4751e775381e666b254d20",
+      "annotation": null,
+      "annotation_sha256": null,
+      "annotation_complete": false,
+      "review_actor": null,
+      "status": "available",
+      "domain": "isolated"
+    },
+    {
+      "image_id": "img017",
+      "filename": "data/processed/img017.png",
+      "source": "fruits360_simple",
+      "scene_id": "banane_red",
+      "classes": [
+        "banane"
+      ],
+      "split": "test",
+      "sha256": "b71376cb5677c37785805f2c53b16b015e9cdd4f875d009df51511419b899ab1",
+      "pixel_sha256": "55f1cf2218fcdc6e4d0fc239c44cf5817e16295e49627fae91589f04f8687e71",
+      "annotation": null,
+      "annotation_sha256": null,
+      "annotation_complete": false,
+      "review_actor": null,
+      "status": "crop_review_required",
+      "domain": "isolated"
+    },
+    {
+      "image_id": "img018",
+      "filename": "data/processed/img018.png",
+      "source": "fruits360_simple",
+      "scene_id": "banane_red",
+      "classes": [
+        "banane"
+      ],
+      "split": "test",
+      "sha256": "169892fd637488d29ce479be30f927820d554a755eaadabcfd49442af30f8b67",
+      "pixel_sha256": "0c017f1d7915c731ffdf34cc8b914f1215842732b4c6b1ac0f158878f6b2a568",
+      "annotation": null,
+      "annotation_sha256": null,
+      "annotation_complete": false,
+      "review_actor": null,
+      "status": "available",
+      "domain": "isolated"
+    },
+    {
+      "image_id": "img019",
+      "filename": "data/processed/img019.png",
+      "source": "fruits360_simple",
+      "scene_id": "banane_lady_finger",
+      "classes": [
+        "banane"
+      ],
+      "split": "test",
+      "sha256": "285d3bc3f5e5975d6acf21940b25a09d1a1e3729cb872b0f69706050c48f797f",
+      "pixel_sha256": "ab79733321670b27068f66b003d8b2b8a3ee0ec49f15dddcc17a4f3479c9abe4",
+      "annotation": null,
+      "annotation_sha256": null,
+      "annotation_complete": false,
+      "review_actor": null,
+      "status": "available",
+      "domain": "isolated"
+    },
+    {
+      "image_id": "img020",
+      "filename": "data/processed/img020.png",
+      "source": "fruits360_simple",
+      "scene_id": "banane_lady_finger",
+      "classes": [
+        "banane"
+      ],
+      "split": "test",
+      "sha256": "b783269648e0071d65bb69d6f126cad3dd9f3727198e0b951c94048f30b9acbb",
+      "pixel_sha256": "bde30fcfe4581e433d7f90584016008499552b692473d32f04bd3a0effe5a9aa",
+      "annotation": "data/masks/img020.json",
+      "annotation_sha256": "b9c0b4c4fe334a23fb9b07e2444b69932abaaa21327658abde6ed40eb8b04333",
+      "annotation_complete": true,
+      "review_actor": "assistant_visual_audit",
+      "status": "available",
+      "domain": "isolated"
+    },
+    {
+      "image_id": "img021",
+      "filename": "data/processed/img021.png",
+      "source": "fruits360_simple",
+      "scene_id": "poivron_red",
+      "classes": [
+        "poivron"
+      ],
+      "split": "train",
+      "sha256": "afdd16fcc4fa80a62d0e963c5da1aa32b374cf09c52f9a3f2f3c0a02f0438a72",
+      "pixel_sha256": "ed590de3c7f180cf8fd3a959e8fdbcac60b03dca99b0c320470e4e898e202c5e",
+      "annotation": "data/masks/img021.json",
+      "annotation_sha256": "e252bff68eb8589a7d2a62fe4bd1e621a4507e63cf4a68acc28bdc08aeb86988",
+      "annotation_complete": true,
+      "review_actor": "assistant_visual_audit",
+      "status": "available",
+      "domain": "isolated"
+    },
+    {
+      "image_id": "img022",
+      "filename": "data/processed/img022.png",
+      "source": "fruits360_simple",
+      "scene_id": "poivron_red",
+      "classes": [
+        "poivron"
+      ],
+      "split": "train",
+      "sha256": "5ebead7c6b041588c1633cfeeaff630b5faa5e12c4be3eac89dfeae9cbf3edf6",
+      "pixel_sha256": "66a6d8e40d59ecfd5acf0cf76bda4fdc2666104397d1adaaee34746bccd6746e",
+      "annotation": null,
+      "annotation_sha256": null,
+      "annotation_complete": false,
+      "review_actor": null,
+      "status": "available",
+      "domain": "isolated"
+    },
+    {
+      "image_id": "img023",
+      "filename": "data/processed/img023.png",
+      "source": "fruits360_simple",
+      "scene_id": "poivron_red",
+      "classes": [
+        "poivron"
+      ],
+      "split": "train",
+      "sha256": "03a84bd805cb39794e632f798ae09d4dfca86a602d0d4541a28978fb0dc7b185",
+      "pixel_sha256": "5029269521d30c669bd5370d8c307fcd60a15588e6be874c4dc18e961c16bc4f",
+      "annotation": null,
+      "annotation_sha256": null,
+      "annotation_complete": false,
+      "review_actor": null,
+      "status": "available",
+      "domain": "isolated"
+    },
+    {
+      "image_id": "img024",
+      "filename": "data/processed/img024.png",
+      "source": "fruits360_simple",
+      "scene_id": "poivron_green",
+      "classes": [
+        "poivron"
+      ],
+      "split": "validation",
+      "sha256": "66dc253cb6b72e9b2984a8d602e0b77a71951e90cdbb4516582d62106fafb0bf",
+      "pixel_sha256": "a1a075a1f0fb0dd3c45a6f8306d112c85a657093ed2d549da78b016581af9bb9",
+      "annotation": "data/masks/img024.json",
+      "annotation_sha256": "777d9fa3e453d7ca478e69b018fe3a82019b66d2b361dbaecd8b1cfe94639f2e",
+      "annotation_complete": true,
+      "review_actor": "assistant_visual_audit",
+      "status": "available",
+      "domain": "isolated"
+    },
+    {
+      "image_id": "img025",
+      "filename": "data/processed/img025.png",
+      "source": "fruits360_simple",
+      "scene_id": "poivron_green",
+      "classes": [
+        "poivron"
+      ],
+      "split": "validation",
+      "sha256": "616472d8c5003ac0e81fcf53154462599dc3a2bd997a9fe4d758fee40eb38597",
+      "pixel_sha256": "5858bfed661a4ae1cc90fb47e53be92a858eaced8359a041bd43a3d3075bf121",
+      "annotation": null,
+      "annotation_sha256": null,
+      "annotation_complete": false,
+      "review_actor": null,
+      "status": "available",
+      "domain": "isolated"
+    },
+    {
+      "image_id": "img026",
+      "filename": "data/processed/img026.png",
+      "source": "fruits360_simple",
+      "scene_id": "poivron_green",
+      "classes": [
+        "poivron"
+      ],
+      "split": "validation",
+      "sha256": "180862b48ceaf18d0e96f67e37cf1ac6f41eeb3007f210065f18d5dfa3d634d8",
+      "pixel_sha256": "10b0834d2504475312b203a27835bf5891db3477a752dee4a8b27e5d61b2a16d",
+      "annotation": null,
+      "annotation_sha256": null,
+      "annotation_complete": false,
+      "review_actor": null,
+      "status": "available",
+      "domain": "isolated"
+    },
+    {
+      "image_id": "img027",
+      "filename": "data/processed/img027.png",
+      "source": "fruits360_simple",
+      "scene_id": "poivron_yellow",
+      "classes": [
+        "poivron"
+      ],
+      "split": "train",
+      "sha256": "ed28e149db78579a5433f5aff93b66b8560efc068f45a15e65b65089fa01c30b",
+      "pixel_sha256": "e3f71f8ffec66cd77e36884e331d002b347b7b3a401c9b283ebb61243559d558",
+      "annotation": "data/masks/img027.json",
+      "annotation_sha256": "0a5df01d50ec3ad536d53e48214fb98ec71d4c8aec87369d52e06494ca8744bf",
+      "annotation_complete": true,
+      "review_actor": "assistant_visual_audit",
+      "status": "available",
+      "domain": "isolated"
+    },
+    {
+      "image_id": "img028",
+      "filename": "data/processed/img028.png",
+      "source": "fruits360_simple",
+      "scene_id": "poivron_yellow",
+      "classes": [
+        "poivron"
+      ],
+      "split": "train",
+      "sha256": "93f26d2141eddf7c4ecb0fb73ef6621a3753420886b3d354da9025a84636e6d6",
+      "pixel_sha256": "8a9f29dc9fab7c646fa51fd4f6ef092718c5afa2ccea76e185bb2c9984601447",
+      "annotation": null,
+      "annotation_sha256": null,
+      "annotation_complete": false,
+      "review_actor": null,
+      "status": "available",
+      "domain": "isolated"
+    },
+    {
+      "image_id": "img029",
+      "filename": "data/processed/img029.png",
+      "source": "fruits360_simple",
+      "scene_id": "poivron_orange",
+      "classes": [
+        "poivron"
+      ],
+      "split": "train",
+      "sha256": "6ba951b93b5cb96234fad94e91ef366909e2816bd2e33c65d2b327550f28b92b",
+      "pixel_sha256": "b4103c553f6ec9347b6f1111c3ed5c1869363cdf6b5b991d7649812d3e58d715",
+      "annotation": null,
+      "annotation_sha256": null,
+      "annotation_complete": false,
+      "review_actor": null,
+      "status": "available",
+      "domain": "isolated"
+    },
+    {
+      "image_id": "img030",
+      "filename": "data/processed/img030.png",
+      "source": "fruits360_simple",
+      "scene_id": "poivron_orange",
+      "classes": [
+        "poivron"
+      ],
+      "split": "train",
+      "sha256": "9d4f02f4da17eb318280d7f40ebb7355c5d3ae243908289ee882bb19d29dd07f",
+      "pixel_sha256": "aa106f00ec9dcedc8da4e24881727d28edde18a4e647834ba77933038db20aa1",
+      "annotation": null,
+      "annotation_sha256": null,
+      "annotation_complete": false,
+      "review_actor": null,
+      "status": "available",
+      "domain": "isolated"
+    },
+    {
+      "image_id": "img032",
+      "filename": "data/processed/img032.png",
+      "source": "fruits360_multi",
+      "scene_id": "pommes_multi",
+      "classes": [
+        "pomme"
+      ],
+      "split": "train",
+      "sha256": "0eb520c32fdc12b8e878e5fff8fd339b733c411aa5e8a0b0e576500b8b5e08c3",
+      "pixel_sha256": "955a0a42272badcec6ef0e171809ae2e7f432c94af40649fb65449d57d73bb44",
+      "annotation": "data/masks/img032.json",
+      "annotation_sha256": "837524ae123779683fe400978b8e0c323b9b30973a7be7aa44b7b476c2353114",
+      "annotation_complete": false,
+      "review_actor": null,
+      "status": "available",
+      "domain": "natural_scene"
+    },
+    {
+      "image_id": "img033",
+      "filename": "data/processed/img033.png",
+      "source": "fruits360_multi",
+      "scene_id": "pommes_multi",
+      "classes": [
+        "pomme"
+      ],
+      "split": "train",
+      "sha256": "c937233ebae9056247828d1e4f849a306d0c2a387bf49cefceeac9c7e0f520ac",
+      "pixel_sha256": "2115d9acd57a6b0f980970dfbd9afeee5aea5c84af4b1b3d907604e78a9aa250",
+      "annotation": null,
+      "annotation_sha256": null,
+      "annotation_complete": false,
+      "review_actor": null,
+      "status": "available",
+      "domain": "natural_scene"
+    },
+    {
+      "image_id": "img035",
+      "filename": "data/processed/img035.png",
+      "source": "fruits360_multi",
+      "scene_id": "pommes_multi",
+      "classes": [
+        "pomme"
+      ],
+      "split": "train",
+      "sha256": "771d55c670d094f658fa1a05ef901b1bcbabec068bd6b1703027384d6fb2cc6a",
+      "pixel_sha256": "13033b1147271e65f551fa3de426ce7145f07de47022d4278c2248744a0c5b58",
+      "annotation": null,
+      "annotation_sha256": null,
+      "annotation_complete": false,
+      "review_actor": null,
+      "status": "available",
+      "domain": "natural_scene"
+    },
+    {
+      "image_id": "img041",
+      "filename": "data/processed/img041.png",
+      "source": "fruits360_multi",
+      "scene_id": "banane_lady_finger",
+      "classes": [
+        "banane"
+      ],
+      "split": "test",
+      "sha256": "00e8bbf86a648f67cde044f162f34caefdd20996502f75b6f1d8a8a57155c6e2",
+      "pixel_sha256": "27a56911a149982f9e4342911717a5e0da88f844343de277254640db79656449",
+      "annotation": "data/masks/img041.json",
+      "annotation_sha256": "657f80de2da73559824ad51ac4567cd0a0ed577b6dac25820944af16671c35ee",
+      "annotation_complete": false,
+      "review_actor": null,
+      "status": "available",
+      "domain": "natural_scene"
+    },
+    {
+      "image_id": "img046",
+      "filename": "data/processed/img046.png",
+      "source": "fruits360_multi",
+      "scene_id": "poivrons_multi",
+      "classes": [
+        "poivron"
+      ],
+      "split": "train",
+      "sha256": "92f1e9d8f36888a7277d0df1db4e085980feb2c79c76789e0eeba1e2e3169662",
+      "pixel_sha256": "22363b6e5aefb3c2f7bc1b2268a8a563142e5b297a028db7f93713cb97f2cfeb",
+      "annotation": "data/masks/img046.json",
+      "annotation_sha256": "74dc8c7e7e1642f02a7e838ad9ee716b49d691d72e50b8db442869c9c3fdb2ed",
+      "annotation_complete": false,
+      "review_actor": null,
+      "status": "available",
+      "domain": "natural_scene"
+    },
+    {
+      "image_id": "img047",
+      "filename": "data/processed/img047.png",
+      "source": "fruits360_multi",
+      "scene_id": "poivrons_multi",
+      "classes": [
+        "poivron"
+      ],
+      "split": "train",
+      "sha256": "42d160cbe73e62caed68ffbf0859ae5e9fcdfae25c6e56e00c0bcbd2d206a3cf",
+      "pixel_sha256": "be70663e642c27adf3de6d87a883b43c38fc6d113dec803da6c1223093f8bdb1",
+      "annotation": null,
+      "annotation_sha256": null,
+      "annotation_complete": false,
+      "review_actor": null,
+      "status": "available",
+      "domain": "natural_scene"
+    },
+    {
+      "image_id": "img049",
+      "filename": "data/processed/img049.png",
+      "source": "fruits360_multi",
+      "scene_id": "poivrons_multi",
+      "classes": [
+        "poivron"
+      ],
+      "split": "train",
+      "sha256": "517f2ef584019c2fded3b04541373d195be2718b7ba7eeb0ea2e6f8a8964af35",
+      "pixel_sha256": "aceb8640ceb5760e3d022478ecd02689e55d98c4f74f085f7deef53ce12c811c",
+      "annotation": null,
+      "annotation_sha256": null,
+      "annotation_complete": false,
+      "review_actor": null,
+      "status": "available",
+      "domain": "natural_scene"
+    },
+    {
+      "image_id": "img050",
+      "filename": "data/processed/img050.png",
+      "source": "fruits360_multi",
+      "scene_id": "poivrons_multi",
+      "classes": [
+        "poivron"
+      ],
+      "split": "train",
+      "sha256": "be682b6b2a73f60fe05709b692a292ec70c44e3f600011febfa1b351c59d2d4d",
+      "pixel_sha256": "bbe19ff06ba1d9705a60ef68cdebc12cb45f930b3ec57d871383f3165809f6c7",
+      "annotation": null,
+      "annotation_sha256": null,
+      "annotation_complete": false,
+      "review_actor": null,
+      "status": "available",
+      "domain": "natural_scene"
+    },
+    {
+      "image_id": "img051",
+      "filename": "data/processed/img051.png",
+      "source": "fruits360_multi",
+      "scene_id": "melanges_pommes_bananes",
+      "classes": [
+        "banane",
+        "pomme"
+      ],
+      "split": "validation",
+      "sha256": "99f83941bb330c9cc53b7c0cbafa2e6b2fe8982edf79d8304280a1d85e0a5b56",
+      "pixel_sha256": "c4d473964a22d5fabe923b4d2e7490b07fca4ee8de7ed70b6f18249d7f02b52d",
+      "annotation": "data/masks/img051.json",
+      "annotation_sha256": "ca6e5568abc59293be203a18bf036de99abdc0ae492eadc721aa859acaa3d1f2",
+      "annotation_complete": false,
+      "review_actor": null,
+      "status": "available",
+      "domain": "natural_scene"
+    },
+    {
+      "image_id": "img055",
+      "filename": "data/processed/img055.png",
+      "source": "kaggle_chili",
+      "scene_id": "kaggle_chili_fond_simple",
+      "classes": [
+        "poivron"
+      ],
+      "split": "test",
+      "sha256": "fe0d6dac92a5013ecdef5cd2243d5d5e0ce96f64b4c86959592409d580668bee",
+      "pixel_sha256": "931335f578f612ed944a546f8ff1d5fbeb034b127be0301443a7d7c99d470985",
+      "annotation": "data/masks/img055.json",
+      "annotation_sha256": "1699c0c74370104672ea73cecf21663c0b5d3c026757147db23f81a7579e23d9",
+      "annotation_complete": true,
+      "review_actor": "assistant_visual_audit",
+      "status": "available",
+      "domain": "isolated"
+    },
+    {
+      "image_id": "img056",
+      "filename": "data/processed/img056.png",
+      "source": "kaggle_chili",
+      "scene_id": "kaggle_chili_fond_simple",
+      "classes": [
+        "poivron"
+      ],
+      "split": "test",
+      "sha256": "3a09f08a7887484741f8d08bf234a9a8f4e3bc6706613a18b7f49f72e1bc53a6",
+      "pixel_sha256": "da4d75e13860212926a3ba58fafdd928795910a4c97cd2afd0acd3ddca73c9f4",
+      "annotation": "data/masks/img056.json",
+      "annotation_sha256": "503a6be7b17c78218ac51c30cd6d34f8aa5cad903981ce3f950e68b556768cbf",
+      "annotation_complete": true,
+      "review_actor": "assistant_visual_audit",
+      "status": "available",
+      "domain": "isolated"
+    }
+  ],
+  "scene_splits": {
+    "melanges_pommes_bananes": "validation",
+    "banane_3": "validation",
+    "poivron_green": "validation",
+    "pomme_red": "validation",
+    "banane_lady_finger": "test",
+    "banane_red": "test",
+    "pomme_golden": "test",
+    "kaggle_chili_fond_simple": "test",
+    "poivron_orange": "train",
+    "poivron_yellow": "train",
+    "poivron_red": "train",
+    "pomme_granny": "train",
+    "pommes_multi": "train",
+    "banane_4": "train",
+    "banane_1": "train",
+    "pomme_braeburn": "train",
+    "poivrons_multi": "train",
+    "pomme_pink_lady": "train"
+  },
+  "partition_basis": "Métadonnées et couverture des références ; aucun score du modèle.",
+  "previous_models_eligible": false,
+  "scope": "Scènes tenues à l’écart de nouveaux poids ; références réelles complètes principalement sur fonds simples.",
+  "independent_real_world_test": false,
+  "annotation_policy": "Seules les références marquées complètes permettent le calcul de FP et de précision.",
+  "known_limitations": [
+    "Petit nombre de scènes et de références réelles complètes.",
+    "Le corpus et les méthodes ont déjà été examinés pendant le développement.",
+    "Les anciennes photos de diagnostic ne servent ni au fit ni à la sélection."
+  ]
+}
