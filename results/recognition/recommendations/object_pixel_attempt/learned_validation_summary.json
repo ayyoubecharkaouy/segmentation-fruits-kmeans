@@ -1,0 +1,9 @@
+{
+  "domain_micro_f1": {
+    "controlled_composite": 0.5365853658536586,
+    "real_isolated": 0.8,
+    "real_natural": 0.0
+  },
+  "objective": 0.0,
+  "mean_f1": 0.44552845528455287
+}

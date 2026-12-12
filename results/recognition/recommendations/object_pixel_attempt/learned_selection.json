@@ -1,0 +1,481 @@
+{
+  "selection_criterion": "Worst domain micro F1, mean domain F1, fewer false positives; validation only",
+  "selected": {
+    "classifier": "svm_c3",
+    "pixel_threshold": 0.7,
+    "split_instances": true,
+    "min_score": 0.4
+  },
+  "candidates": [
+    {
+      "classifier": "forest",
+      "pixel_threshold": 0.4,
+      "split_instances": false,
+      "min_score": 0.4,
+      "objective": 0.0,
+      "mean_f1": 0.23809523809523805,
+      "domain_micro_f1": {
+        "controlled_composite": 0.38095238095238093,
+        "real_isolated": 0.3333333333333333,
+        "real_natural": 0.0
+      }
+    },
+    {
+      "classifier": "forest",
+      "pixel_threshold": 0.4,
+      "split_instances": false,
+      "min_score": 0.55,
+      "objective": 0.0,
+      "mean_f1": 0.30701754385964913,
+      "domain_micro_f1": {
+        "controlled_composite": 0.42105263157894735,
+        "real_isolated": 0.5,
+        "real_natural": 0.0
+      }
+    },
+    {
+      "classifier": "forest",
+      "pixel_threshold": 0.4,
+      "split_instances": true,
+      "min_score": 0.4,
+      "objective": 0.0,
+      "mean_f1": 0.14772727272727273,
+      "domain_micro_f1": {
+        "controlled_composite": 0.3181818181818182,
+        "real_isolated": 0.125,
+        "real_natural": 0.0
+      }
+    },
+    {
+      "classifier": "forest",
+      "pixel_threshold": 0.4,
+      "split_instances": true,
+      "min_score": 0.55,
+      "objective": 0.0,
+      "mean_f1": 0.19074074074074074,
+      "domain_micro_f1": {
+        "controlled_composite": 0.35,
+        "real_isolated": 0.2222222222222222,
+        "real_natural": 0.0
+      }
+    },
+    {
+      "classifier": "forest",
+      "pixel_threshold": 0.55,
+      "split_instances": false,
+      "min_score": 0.4,
+      "objective": 0.0,
+      "mean_f1": 0.17407407407407405,
+      "domain_micro_f1": {
+        "controlled_composite": 0.3,
+        "real_isolated": 0.2222222222222222,
+        "real_natural": 0.0
+      }
+    },
+    {
+      "classifier": "forest",
+      "pixel_threshold": 0.55,
+      "split_instances": false,
+      "min_score": 0.55,
+      "objective": 0.0,
+      "mean_f1": 0.21637426900584797,
+      "domain_micro_f1": {
+        "controlled_composite": 0.3157894736842105,
+        "real_isolated": 0.3333333333333333,
+        "real_natural": 0.0
+      }
+    },
+    {
+      "classifier": "forest",
+      "pixel_threshold": 0.55,
+      "split_instances": true,
+      "min_score": 0.4,
+      "objective": 0.0,
+      "mean_f1": 0.17163504968383014,
+      "domain_micro_f1": {
+        "controlled_composite": 0.2926829268292683,
+        "real_isolated": 0.2222222222222222,
+        "real_natural": 0.0
+      }
+    },
+    {
+      "classifier": "forest",
+      "pixel_threshold": 0.55,
+      "split_instances": true,
+      "min_score": 0.55,
+      "objective": 0.0,
+      "mean_f1": 0.21367521367521367,
+      "domain_micro_f1": {
+        "controlled_composite": 0.3076923076923077,
+        "real_isolated": 0.3333333333333333,
+        "real_natural": 0.0
+      }
+    },
+    {
+      "classifier": "forest",
+      "pixel_threshold": 0.7,
+      "split_instances": false,
+      "min_score": 0.4,
+      "objective": 0.0,
+      "mean_f1": 0.24715447154471545,
+      "domain_micro_f1": {
+        "controlled_composite": 0.34146341463414637,
+        "real_isolated": 0.4,
+        "real_natural": 0.0
+      }
+    },
+    {
+      "classifier": "forest",
+      "pixel_threshold": 0.7,
+      "split_instances": false,
+      "min_score": 0.55,
+      "objective": 0.0,
+      "mean_f1": 0.2719298245614035,
+      "domain_micro_f1": {
+        "controlled_composite": 0.3157894736842105,
+        "real_isolated": 0.5,
+        "real_natural": 0.0
+      }
+    },
+    {
+      "classifier": "forest",
+      "pixel_threshold": 0.7,
+      "split_instances": true,
+      "min_score": 0.4,
+      "objective": 0.0,
+      "mean_f1": 0.2518518518518518,
+      "domain_micro_f1": {
+        "controlled_composite": 0.35555555555555557,
+        "real_isolated": 0.4,
+        "real_natural": 0.0
+      }
+    },
+    {
+      "classifier": "forest",
+      "pixel_threshold": 0.7,
+      "split_instances": true,
+      "min_score": 0.55,
+      "objective": 0.0,
+      "mean_f1": 0.27777777777777773,
+      "domain_micro_f1": {
+        "controlled_composite": 0.3333333333333333,
+        "real_isolated": 0.5,
+        "real_natural": 0.0
+      }
+    },
+    {
+      "classifier": "svm_c1",
+      "pixel_threshold": 0.4,
+      "split_instances": false,
+      "min_score": 0.4,
+      "objective": 0.0,
+      "mean_f1": 0.4148148148148148,
+      "domain_micro_f1": {
+        "controlled_composite": 0.4444444444444444,
+        "real_isolated": 0.8,
+        "real_natural": 0.0
+      }
+    },
+    {
+      "classifier": "svm_c1",
+      "pixel_threshold": 0.4,
+      "split_instances": false,
+      "min_score": 0.55,
+      "objective": 0.0,
+      "mean_f1": 0.4148148148148148,
+      "domain_micro_f1": {
+        "controlled_composite": 0.4444444444444444,
+        "real_isolated": 0.8,
+        "real_natural": 0.0
+      }
+    },
+    {
+      "classifier": "svm_c1",
+      "pixel_threshold": 0.4,
+      "split_instances": true,
+      "min_score": 0.4,
+      "objective": 0.0,
+      "mean_f1": 0.4070175438596491,
+      "domain_micro_f1": {
+        "controlled_composite": 0.42105263157894735,
+        "real_isolated": 0.8,
+        "real_natural": 0.0
+      }
+    },
+    {
+      "classifier": "svm_c1",
+      "pixel_threshold": 0.4,
+      "split_instances": true,
+      "min_score": 0.55,
+      "objective": 0.0,
+      "mean_f1": 0.4070175438596491,
+      "domain_micro_f1": {
+        "controlled_composite": 0.42105263157894735,
+        "real_isolated": 0.8,
+        "real_natural": 0.0
+      }
+    },
+    {
+      "classifier": "svm_c1",
+      "pixel_threshold": 0.55,
+      "split_instances": false,
+      "min_score": 0.4,
+      "objective": 0.0,
+      "mean_f1": 0.41081081081081083,
+      "domain_micro_f1": {
+        "controlled_composite": 0.43243243243243246,
+        "real_isolated": 0.8,
+        "real_natural": 0.0
+      }
+    },
+    {
+      "classifier": "svm_c1",
+      "pixel_threshold": 0.55,
+      "split_instances": false,
+      "min_score": 0.55,
+      "objective": 0.0,
+      "mean_f1": 0.41081081081081083,
+      "domain_micro_f1": {
+        "controlled_composite": 0.43243243243243246,
+        "real_isolated": 0.8,
+        "real_natural": 0.0
+      }
+    },
+    {
+      "classifier": "svm_c1",
+      "pixel_threshold": 0.55,
+      "split_instances": true,
+      "min_score": 0.4,
+      "objective": 0.0,
+      "mean_f1": 0.4034188034188035,
+      "domain_micro_f1": {
+        "controlled_composite": 0.41025641025641024,
+        "real_isolated": 0.8,
+        "real_natural": 0.0
+      }
+    },
+    {
+      "classifier": "svm_c1",
+      "pixel_threshold": 0.55,
+      "split_instances": true,
+      "min_score": 0.55,
+      "objective": 0.0,
+      "mean_f1": 0.4070175438596491,
+      "domain_micro_f1": {
+        "controlled_composite": 0.42105263157894735,
+        "real_isolated": 0.8,
+        "real_natural": 0.0
+      }
+    },
+    {
+      "classifier": "svm_c1",
+      "pixel_threshold": 0.7,
+      "split_instances": false,
+      "min_score": 0.4,
+      "objective": 0.0,
+      "mean_f1": 0.4166666666666667,
+      "domain_micro_f1": {
+        "controlled_composite": 0.45,
+        "real_isolated": 0.8,
+        "real_natural": 0.0
+      }
+    },
+    {
+      "classifier": "svm_c1",
+      "pixel_threshold": 0.7,
+      "split_instances": false,
+      "min_score": 0.55,
+      "objective": 0.0,
+      "mean_f1": 0.41081081081081083,
+      "domain_micro_f1": {
+        "controlled_composite": 0.43243243243243246,
+        "real_isolated": 0.8,
+        "real_natural": 0.0
+      }
+    },
+    {
+      "classifier": "svm_c1",
+      "pixel_threshold": 0.7,
+      "split_instances": true,
+      "min_score": 0.4,
+      "objective": 0.0,
+      "mean_f1": 0.4292682926829268,
+      "domain_micro_f1": {
+        "controlled_composite": 0.4878048780487805,
+        "real_isolated": 0.8,
+        "real_natural": 0.0
+      }
+    },
+    {
+      "classifier": "svm_c1",
+      "pixel_threshold": 0.7,
+      "split_instances": true,
+      "min_score": 0.55,
+      "objective": 0.0,
+      "mean_f1": 0.4205128205128205,
+      "domain_micro_f1": {
+        "controlled_composite": 0.46153846153846156,
+        "real_isolated": 0.8,
+        "real_natural": 0.0
+      }
+    },
+    {
+      "classifier": "svm_c3",
+      "pixel_threshold": 0.4,
+      "split_instances": false,
+      "min_score": 0.4,
+      "objective": 0.0,
+      "mean_f1": 0.43333333333333335,
+      "domain_micro_f1": {
+        "controlled_composite": 0.5,
+        "real_isolated": 0.8,
+        "real_natural": 0.0
+      }
+    },
+    {
+      "classifier": "svm_c3",
+      "pixel_threshold": 0.4,
+      "split_instances": false,
+      "min_score": 0.55,
+      "objective": 0.0,
+      "mean_f1": 0.41904761904761906,
+      "domain_micro_f1": {
+        "controlled_composite": 0.45714285714285713,
+        "real_isolated": 0.8,
+        "real_natural": 0.0
+      }
+    },
+    {
+      "classifier": "svm_c3",
+      "pixel_threshold": 0.4,
+      "split_instances": true,
+      "min_score": 0.4,
+      "objective": 0.0,
+      "mean_f1": 0.4205128205128205,
+      "domain_micro_f1": {
+        "controlled_composite": 0.46153846153846156,
+        "real_isolated": 0.8,
+        "real_natural": 0.0
+      }
+    },
+    {
+      "classifier": "svm_c3",
+      "pixel_threshold": 0.4,
+      "split_instances": true,
+      "min_score": 0.55,
+      "objective": 0.0,
+      "mean_f1": 0.41081081081081083,
+      "domain_micro_f1": {
+        "controlled_composite": 0.43243243243243246,
+        "real_isolated": 0.8,
+        "real_natural": 0.0
+      }
+    },
+    {
+      "classifier": "svm_c3",
+      "pixel_threshold": 0.55,
+      "split_instances": false,
+      "min_score": 0.4,
+      "objective": 0.0,
+      "mean_f1": 0.41081081081081083,
+      "domain_micro_f1": {
+        "controlled_composite": 0.43243243243243246,
+        "real_isolated": 0.8,
+        "real_natural": 0.0
+      }
+    },
+    {
+      "classifier": "svm_c3",
+      "pixel_threshold": 0.55,
+      "split_instances": false,
+      "min_score": 0.55,
+      "objective": 0.0,
+      "mean_f1": 0.41081081081081083,
+      "domain_micro_f1": {
+        "controlled_composite": 0.43243243243243246,
+        "real_isolated": 0.8,
+        "real_natural": 0.0
+      }
+    },
+    {
+      "classifier": "svm_c3",
+      "pixel_threshold": 0.55,
+      "split_instances": true,
+      "min_score": 0.4,
+      "objective": 0.0,
+      "mean_f1": 0.4205128205128205,
+      "domain_micro_f1": {
+        "controlled_composite": 0.46153846153846156,
+        "real_isolated": 0.8,
+        "real_natural": 0.0
+      }
+    },
+    {
+      "classifier": "svm_c3",
+      "pixel_threshold": 0.55,
+      "split_instances": true,
+      "min_score": 0.55,
+      "objective": 0.0,
+      "mean_f1": 0.41081081081081083,
+      "domain_micro_f1": {
+        "controlled_composite": 0.43243243243243246,
+        "real_isolated": 0.8,
+        "real_natural": 0.0
+      }
+    },
+    {
+      "classifier": "svm_c3",
+      "pixel_threshold": 0.7,
+      "split_instances": false,
+      "min_score": 0.4,
+      "objective": 0.0,
+      "mean_f1": 0.43333333333333335,
+      "domain_micro_f1": {
+        "controlled_composite": 0.5,
+        "real_isolated": 0.8,
+        "real_natural": 0.0
+      }
+    },
+    {
+      "classifier": "svm_c3",
+      "pixel_threshold": 0.7,
+      "split_instances": false,
+      "min_score": 0.55,
+      "objective": 0.0,
+      "mean_f1": 0.4288288288288289,
+      "domain_micro_f1": {
+        "controlled_composite": 0.4864864864864865,
+        "real_isolated": 0.8,
+        "real_natural": 0.0
+      }
+    },
+    {
+      "classifier": "svm_c3",
+      "pixel_threshold": 0.7,
+      "split_instances": true,
+      "min_score": 0.4,
+      "objective": 0.0,
+      "mean_f1": 0.44552845528455287,
+      "domain_micro_f1": {
+        "controlled_composite": 0.5365853658536586,
+        "real_isolated": 0.8,
+        "real_natural": 0.0
+      }
+    },
+    {
+      "classifier": "svm_c3",
+      "pixel_threshold": 0.7,
+      "split_instances": true,
+      "min_score": 0.55,
+      "objective": 0.0,
+      "mean_f1": 0.44552845528455287,
+      "domain_micro_f1": {
+        "controlled_composite": 0.5365853658536586,
+        "real_isolated": 0.8,
+        "real_natural": 0.0
+      }
+    }
+  ],
+  "pixel_foreground": "visible_objects",
+  "model_sha256": "d5d2e08ecd39df5ceeb00b0d20279272e0acb0a3e34fa1a6c1bada42a37dd1a4"
+}

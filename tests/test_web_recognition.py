@@ -15,9 +15,21 @@ sys.path.insert(0, str(Path(__file__).resolve().parents[1] / 'src'))
 from web_recognition import predict_uploaded_photo
 from recognition import mask_contours
 from object_recognition import METHOD as OBJECT_METHOD
+from learned_recognition import METHOD as LEARNED_METHOD
 
 
 class WebRecognitionTests(unittest.TestCase):
+    def test_learned_candidate_uses_its_own_inference_without_legacy_guard(self):
+        bundle = dict(localisation=LEARNED_METHOD)
+        with patch('web_recognition.predict_learned_photo', return_value=(self.result, self.original, self.mask)) as infer, \
+                patch('web_recognition.predict_photo') as legacy, \
+                patch('web_recognition.guard_uploaded_prediction') as guard:
+            payload = predict_uploaded_photo(self.content, 'outside.png', bundle)
+        self.assertEqual(payload['result']['image'], 'outside.png')
+        infer.assert_called_once()
+        legacy.assert_not_called()
+        guard.assert_not_called()
+
     def setUp(self):
         self.original = Image.new('RGB', (240, 160), 'white')
         buffer = io.BytesIO()

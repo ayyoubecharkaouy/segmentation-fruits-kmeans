@@ -1,0 +1,14 @@
+{
+  "model_sha256": "3176c5a76d9e150f7bf19010655f2d73907383674b21b2349375a857796b7862",
+  "baseline_sha256": "890017eea263bea7fd3252d3ad404c2e7d0f0841cfd7db3d7785900f368e37e3",
+  "baseline_guard_sha256": "20248168dc223c31146c87bae3d588e0a2eb904ea6d12966dc7d104a1fddad06",
+  "source_sha256": "3f63093c67d9e8ae91ae5fc20e1976c81cdd27d3a85059acac6945c031567742",
+  "protocol_sha256": "686f95740372ffd18e4db40a187723e9bf31d38f0eb90375161c1b69372d442a",
+  "annotation_quality": "approximate_visible_polygons",
+  "independent_test": false,
+  "baseline_processing_side": 256,
+  "candidate_processing_side": 384,
+  "all_three_classes_have_test_true_positives": true,
+  "application_default_changed": false,
+  "note": "Diagnostic de développement ; aucune décision de configuration ne provient des résultats test."
+}

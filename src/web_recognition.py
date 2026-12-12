@@ -15,6 +15,7 @@ from recognition import DEFAULT_MODEL, load_classifier, predict_photo, render_pr
 from web_inference import validate_upload
 from recognition_support import guard_uploaded_prediction
 from object_recognition import METHOD as OBJECT_METHOD, predict_object_photo
+from learned_recognition import METHOD as LEARNED_METHOD, predict_learned_photo
 
 
 @threadpool_limits.wrap(limits=1)
@@ -26,7 +27,9 @@ def predict_uploaded_photo(content, filename, bundle=None):
     with tempfile.TemporaryDirectory(prefix='fruit-web-recognition-') as temporary:
         source = Path(temporary) / 'photo'
         source.write_bytes(content)
-        if isinstance(bundle, dict) and bundle.get('localisation') == OBJECT_METHOD:
+        if isinstance(bundle, dict) and bundle.get('localisation') == LEARNED_METHOD:
+            result, original, mask = predict_learned_photo(source, bundle)
+        elif isinstance(bundle, dict) and bundle.get('localisation') == OBJECT_METHOD:
             result, original, mask = predict_object_photo(source, bundle)
             result['training_scope'] = bundle.get('training_scope', 'train_only_after_validation_selection')
             result['selection_model_sha256'] = bundle.get('selection_model_sha256', bundle.get('model_sha256'))

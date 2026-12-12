@@ -1,0 +1,12 @@
+{
+  "model_sha256": {
+    "historique": "c764246ee9f7abbac9313536e20d07676592fa4dc141f015271e3d1c0a70382e",
+    "equilibre": "890017eea263bea7fd3252d3ad404c2e7d0f0841cfd7db3d7785900f368e37e3",
+    "objets_selection": "c7f891cd74da19db279cb686e3907b7346a17f32d84b9fcc0a49d075ea48e505",
+    "objets_refit": "b0df22a37532db0de68ff1048c1073f9035d955774ab32142262a9cc54bb8970"
+  },
+  "protocol_sha256": "928ebb3f2494716c21082536d130c0e9d1be41c7d255f040433d712f06823992",
+  "used_for_fitting": false,
+  "evaluation_scope": "Diagnostic avec les références, pas une performance de localisation.",
+  "test_is_development_diagnostic": true
+}

@@ -1,0 +1,7320 @@
+{
+  "pixel_samples": [
+    {
+      "image_id": "ext011",
+      "label": 0,
+      "n_pixels": 900,
+      "augmentation": "original",
+      "quality": "approximate_visible_polygons"
+    },
+    {
+      "image_id": "ext011",
+      "label": 1,
+      "n_pixels": 900,
+      "augmentation": "original",
+      "quality": "approximate_visible_polygons"
+    },
+    {
+      "image_id": "ext011",
+      "label": 0,
+      "n_pixels": 900,
+      "augmentation": "exposure",
+      "quality": "approximate_visible_polygons"
+    },
+    {
+      "image_id": "ext011",
+      "label": 1,
+      "n_pixels": 900,
+      "augmentation": "exposure",
+      "quality": "approximate_visible_polygons"
+    },
+    {
+      "image_id": "ext019",
+      "label": 0,
+      "n_pixels": 900,
+      "augmentation": "original",
+      "quality": "approximate_visible_polygons"
+    },
+    {
+      "image_id": "ext019",
+      "label": 1,
+      "n_pixels": 900,
+      "augmentation": "original",
+      "quality": "approximate_visible_polygons"
+    },
+    {
+      "image_id": "ext019",
+      "label": 0,
+      "n_pixels": 900,
+      "augmentation": "exposure",
+      "quality": "approximate_visible_polygons"
+    },
+    {
+      "image_id": "ext019",
+      "label": 1,
+      "n_pixels": 900,
+      "augmentation": "exposure",
+      "quality": "approximate_visible_polygons"
+    },
+    {
+      "image_id": "ext021",
+      "label": 0,
+      "n_pixels": 900,
+      "augmentation": "original",
+      "quality": "approximate_visible_polygons"
+    },
+    {
+      "image_id": "ext021",
+      "label": 1,
+      "n_pixels": 900,
+      "augmentation": "original",
+      "quality": "approximate_visible_polygons"
+    },
+    {
+      "image_id": "ext021",
+      "label": 0,
+      "n_pixels": 900,
+      "augmentation": "exposure",
+      "quality": "approximate_visible_polygons"
+    },
+    {
+      "image_id": "ext021",
+      "label": 1,
+      "n_pixels": 900,
+      "augmentation": "exposure",
+      "quality": "approximate_visible_polygons"
+    },
+    {
+      "image_id": "ext018",
+      "label": 0,
+      "n_pixels": 900,
+      "augmentation": "original",
+      "quality": "approximate_visible_polygons"
+    },
+    {
+      "image_id": "ext018",
+      "label": 1,
+      "n_pixels": 900,
+      "augmentation": "original",
+      "quality": "approximate_visible_polygons"
+    },
+    {
+      "image_id": "ext018",
+      "label": 0,
+      "n_pixels": 900,
+      "augmentation": "exposure",
+      "quality": "approximate_visible_polygons"
+    },
+    {
+      "image_id": "ext018",
+      "label": 1,
+      "n_pixels": 900,
+      "augmentation": "exposure",
+      "quality": "approximate_visible_polygons"
+    },
+    {
+      "image_id": "img005",
+      "label": 0,
+      "n_pixels": 900,
+      "augmentation": "original",
+      "quality": "pseudo_single_foreground"
+    },
+    {
+      "image_id": "img005",
+      "label": 1,
+      "n_pixels": 900,
+      "augmentation": "original",
+      "quality": "pseudo_single_foreground"
+    },
+    {
+      "image_id": "img005",
+      "label": 0,
+      "n_pixels": 900,
+      "augmentation": "exposure",
+      "quality": "pseudo_single_foreground"
+    },
+    {
+      "image_id": "img005",
+      "label": 1,
+      "n_pixels": 900,
+      "augmentation": "exposure",
+      "quality": "pseudo_single_foreground"
+    },
+    {
+      "image_id": "img006",
+      "label": 0,
+      "n_pixels": 900,
+      "augmentation": "original",
+      "quality": "pseudo_single_foreground"
+    },
+    {
+      "image_id": "img006",
+      "label": 1,
+      "n_pixels": 900,
+      "augmentation": "original",
+      "quality": "pseudo_single_foreground"
+    },
+    {
+      "image_id": "img006",
+      "label": 0,
+      "n_pixels": 900,
+      "augmentation": "exposure",
+      "quality": "pseudo_single_foreground"
+    },
+    {
+      "image_id": "img006",
+      "label": 1,
+      "n_pixels": 900,
+      "augmentation": "exposure",
+      "quality": "pseudo_single_foreground"
+    },
+    {
+      "image_id": "img007",
+      "label": 0,
+      "n_pixels": 900,
+      "augmentation": "original",
+      "quality": "manual_visible_region"
+    },
+    {
+      "image_id": "img007",
+      "label": 1,
+      "n_pixels": 900,
+      "augmentation": "original",
+      "quality": "manual_visible_region"
+    },
+    {
+      "image_id": "img007",
+      "label": 0,
+      "n_pixels": 900,
+      "augmentation": "exposure",
+      "quality": "manual_visible_region"
+    },
+    {
+      "image_id": "img007",
+      "label": 1,
+      "n_pixels": 900,
+      "augmentation": "exposure",
+      "quality": "manual_visible_region"
+    },
+    {
+      "image_id": "img008",
+      "label": 0,
+      "n_pixels": 900,
+      "augmentation": "original",
+      "quality": "pseudo_single_foreground"
+    },
+    {
+      "image_id": "img008",
+      "label": 1,
+      "n_pixels": 900,
+      "augmentation": "original",
+      "quality": "pseudo_single_foreground"
+    },
+    {
+      "image_id": "img008",
+      "label": 0,
+      "n_pixels": 900,
+      "augmentation": "exposure",
+      "quality": "pseudo_single_foreground"
+    },
+    {
+      "image_id": "img008",
+      "label": 1,
+      "n_pixels": 900,
+      "augmentation": "exposure",
+      "quality": "pseudo_single_foreground"
+    },
+    {
+      "image_id": "img009",
+      "label": 0,
+      "n_pixels": 900,
+      "augmentation": "original",
+      "quality": "manual_visible_region"
+    },
+    {
+      "image_id": "img009",
+      "label": 1,
+      "n_pixels": 900,
+      "augmentation": "original",
+      "quality": "manual_visible_region"
+    },
+    {
+      "image_id": "img009",
+      "label": 0,
+      "n_pixels": 900,
+      "augmentation": "exposure",
+      "quality": "manual_visible_region"
+    },
+    {
+      "image_id": "img009",
+      "label": 1,
+      "n_pixels": 900,
+      "augmentation": "exposure",
+      "quality": "manual_visible_region"
+    },
+    {
+      "image_id": "img010",
+      "label": 0,
+      "n_pixels": 900,
+      "augmentation": "original",
+      "quality": "pseudo_single_foreground"
+    },
+    {
+      "image_id": "img010",
+      "label": 1,
+      "n_pixels": 900,
+      "augmentation": "original",
+      "quality": "pseudo_single_foreground"
+    },
+    {
+      "image_id": "img010",
+      "label": 0,
+      "n_pixels": 900,
+      "augmentation": "exposure",
+      "quality": "pseudo_single_foreground"
+    },
+    {
+      "image_id": "img010",
+      "label": 1,
+      "n_pixels": 900,
+      "augmentation": "exposure",
+      "quality": "pseudo_single_foreground"
+    },
+    {
+      "image_id": "img012",
+      "label": 0,
+      "n_pixels": 900,
+      "augmentation": "original",
+      "quality": "pseudo_single_foreground"
+    },
+    {
+      "image_id": "img012",
+      "label": 1,
+      "n_pixels": 900,
+      "augmentation": "original",
+      "quality": "pseudo_single_foreground"
+    },
+    {
+      "image_id": "img012",
+      "label": 0,
+      "n_pixels": 900,
+      "augmentation": "exposure",
+      "quality": "pseudo_single_foreground"
+    },
+    {
+      "image_id": "img012",
+      "label": 1,
+      "n_pixels": 900,
+      "augmentation": "exposure",
+      "quality": "pseudo_single_foreground"
+    },
+    {
+      "image_id": "img015",
+      "label": 0,
+      "n_pixels": 900,
+      "augmentation": "original",
+      "quality": "pseudo_single_foreground"
+    },
+    {
+      "image_id": "img015",
+      "label": 1,
+      "n_pixels": 900,
+      "augmentation": "original",
+      "quality": "pseudo_single_foreground"
+    },
+    {
+      "image_id": "img015",
+      "label": 0,
+      "n_pixels": 900,
+      "augmentation": "exposure",
+      "quality": "pseudo_single_foreground"
+    },
+    {
+      "image_id": "img015",
+      "label": 1,
+      "n_pixels": 900,
+      "augmentation": "exposure",
+      "quality": "pseudo_single_foreground"
+    },
+    {
+      "image_id": "img016",
+      "label": 0,
+      "n_pixels": 900,
+      "augmentation": "original",
+      "quality": "pseudo_single_foreground"
+    },
+    {
+      "image_id": "img016",
+      "label": 1,
+      "n_pixels": 900,
+      "augmentation": "original",
+      "quality": "pseudo_single_foreground"
+    },
+    {
+      "image_id": "img016",
+      "label": 0,
+      "n_pixels": 900,
+      "augmentation": "exposure",
+      "quality": "pseudo_single_foreground"
+    },
+    {
+      "image_id": "img016",
+      "label": 1,
+      "n_pixels": 900,
+      "augmentation": "exposure",
+      "quality": "pseudo_single_foreground"
+    },
+    {
+      "image_id": "img021",
+      "label": 0,
+      "n_pixels": 900,
+      "augmentation": "original",
+      "quality": "manual_visible_region"
+    },
+    {
+      "image_id": "img021",
+      "label": 1,
+      "n_pixels": 900,
+      "augmentation": "original",
+      "quality": "manual_visible_region"
+    },
+    {
+      "image_id": "img021",
+      "label": 0,
+      "n_pixels": 900,
+      "augmentation": "exposure",
+      "quality": "manual_visible_region"
+    },
+    {
+      "image_id": "img021",
+      "label": 1,
+      "n_pixels": 900,
+      "augmentation": "exposure",
+      "quality": "manual_visible_region"
+    },
+    {
+      "image_id": "img022",
+      "label": 0,
+      "n_pixels": 900,
+      "augmentation": "original",
+      "quality": "pseudo_single_foreground"
+    },
+    {
+      "image_id": "img022",
+      "label": 1,
+      "n_pixels": 900,
+      "augmentation": "original",
+      "quality": "pseudo_single_foreground"
+    },
+    {
+      "image_id": "img022",
+      "label": 0,
+      "n_pixels": 900,
+      "augmentation": "exposure",
+      "quality": "pseudo_single_foreground"
+    },
+    {
+      "image_id": "img022",
+      "label": 1,
+      "n_pixels": 900,
+      "augmentation": "exposure",
+      "quality": "pseudo_single_foreground"
+    },
+    {
+      "image_id": "img023",
+      "label": 0,
+      "n_pixels": 900,
+      "augmentation": "original",
+      "quality": "pseudo_single_foreground"
+    },
+    {
+      "image_id": "img023",
+      "label": 1,
+      "n_pixels": 900,
+      "augmentation": "original",
+      "quality": "pseudo_single_foreground"
+    },
+    {
+      "image_id": "img023",
+      "label": 0,
+      "n_pixels": 900,
+      "augmentation": "exposure",
+      "quality": "pseudo_single_foreground"
+    },
+    {
+      "image_id": "img023",
+      "label": 1,
+      "n_pixels": 900,
+      "augmentation": "exposure",
+      "quality": "pseudo_single_foreground"
+    },
+    {
+      "image_id": "img027",
+      "label": 0,
+      "n_pixels": 900,
+      "augmentation": "original",
+      "quality": "manual_visible_region"
+    },
+    {
+      "image_id": "img027",
+      "label": 1,
+      "n_pixels": 900,
+      "augmentation": "original",
+      "quality": "manual_visible_region"
+    },
+    {
+      "image_id": "img027",
+      "label": 0,
+      "n_pixels": 900,
+      "augmentation": "exposure",
+      "quality": "manual_visible_region"
+    },
+    {
+      "image_id": "img027",
+      "label": 1,
+      "n_pixels": 900,
+      "augmentation": "exposure",
+      "quality": "manual_visible_region"
+    },
+    {
+      "image_id": "img028",
+      "label": 0,
+      "n_pixels": 900,
+      "augmentation": "original",
+      "quality": "pseudo_single_foreground"
+    },
+    {
+      "image_id": "img028",
+      "label": 1,
+      "n_pixels": 900,
+      "augmentation": "original",
+      "quality": "pseudo_single_foreground"
+    },
+    {
+      "image_id": "img028",
+      "label": 0,
+      "n_pixels": 900,
+      "augmentation": "exposure",
+      "quality": "pseudo_single_foreground"
+    },
+    {
+      "image_id": "img028",
+      "label": 1,
+      "n_pixels": 900,
+      "augmentation": "exposure",
+      "quality": "pseudo_single_foreground"
+    },
+    {
+      "image_id": "img029",
+      "label": 0,
+      "n_pixels": 900,
+      "augmentation": "original",
+      "quality": "pseudo_single_foreground"
+    },
+    {
+      "image_id": "img029",
+      "label": 1,
+      "n_pixels": 900,
+      "augmentation": "original",
+      "quality": "pseudo_single_foreground"
+    },
+    {
+      "image_id": "img029",
+      "label": 0,
+      "n_pixels": 900,
+      "augmentation": "exposure",
+      "quality": "pseudo_single_foreground"
+    },
+    {
+      "image_id": "img029",
+      "label": 1,
+      "n_pixels": 900,
+      "augmentation": "exposure",
+      "quality": "pseudo_single_foreground"
+    },
+    {
+      "image_id": "img030",
+      "label": 0,
+      "n_pixels": 900,
+      "augmentation": "original",
+      "quality": "pseudo_single_foreground"
+    },
+    {
+      "image_id": "img030",
+      "label": 1,
+      "n_pixels": 900,
+      "augmentation": "original",
+      "quality": "pseudo_single_foreground"
+    },
+    {
+      "image_id": "img030",
+      "label": 0,
+      "n_pixels": 900,
+      "augmentation": "exposure",
+      "quality": "pseudo_single_foreground"
+    },
+    {
+      "image_id": "img030",
+      "label": 1,
+      "n_pixels": 900,
+      "augmentation": "exposure",
+      "quality": "pseudo_single_foreground"
+    },
+    {
+      "image_id": "img032",
+      "label": 0,
+      "n_pixels": 900,
+      "augmentation": "original",
+      "quality": "partial_positive_only"
+    },
+    {
+      "image_id": "img032",
+      "label": 1,
+      "n_pixels": 900,
+      "augmentation": "original",
+      "quality": "partial_positive_only"
+    },
+    {
+      "image_id": "img032",
+      "label": 0,
+      "n_pixels": 900,
+      "augmentation": "exposure",
+      "quality": "partial_positive_only"
+    },
+    {
+      "image_id": "img032",
+      "label": 1,
+      "n_pixels": 900,
+      "augmentation": "exposure",
+      "quality": "partial_positive_only"
+    },
+    {
+      "image_id": "img046",
+      "label": 1,
+      "n_pixels": 900,
+      "augmentation": "original",
+      "quality": "partial_positive_only"
+    },
+    {
+      "image_id": "img046",
+      "label": 1,
+      "n_pixels": 900,
+      "augmentation": "exposure",
+      "quality": "partial_positive_only"
+    },
+    {
+      "image_id": "ext001",
+      "label": 1,
+      "n_pixels": 900,
+      "augmentation": "original",
+      "quality": "partial_positive_only"
+    },
+    {
+      "image_id": "ext001",
+      "label": 1,
+      "n_pixels": 900,
+      "augmentation": "exposure",
+      "quality": "partial_positive_only"
+    },
+    {
+      "image_id": "ext003",
+      "label": 1,
+      "n_pixels": 900,
+      "augmentation": "original",
+      "quality": "partial_positive_only"
+    },
+    {
+      "image_id": "ext003",
+      "label": 1,
+      "n_pixels": 900,
+      "augmentation": "exposure",
+      "quality": "partial_positive_only"
+    },
+    {
+      "image_id": "ext010",
+      "label": 1,
+      "n_pixels": 900,
+      "augmentation": "original",
+      "quality": "partial_positive_only"
+    },
+    {
+      "image_id": "ext010",
+      "label": 1,
+      "n_pixels": 900,
+      "augmentation": "exposure",
+      "quality": "partial_positive_only"
+    },
+    {
+      "image_id": "ext014",
+      "label": 1,
+      "n_pixels": 900,
+      "augmentation": "original",
+      "quality": "partial_positive_only"
+    },
+    {
+      "image_id": "ext014",
+      "label": 1,
+      "n_pixels": 900,
+      "augmentation": "exposure",
+      "quality": "partial_positive_only"
+    },
+    {
+      "image_id": "ext023",
+      "label": 1,
+      "n_pixels": 900,
+      "augmentation": "original",
+      "quality": "partial_positive_only"
+    },
+    {
+      "image_id": "ext023",
+      "label": 1,
+      "n_pixels": 900,
+      "augmentation": "exposure",
+      "quality": "partial_positive_only"
+    },
+    {
+      "image_id": "ext024",
+      "label": 1,
+      "n_pixels": 900,
+      "augmentation": "original",
+      "quality": "partial_positive_only"
+    },
+    {
+      "image_id": "ext024",
+      "label": 1,
+      "n_pixels": 900,
+      "augmentation": "exposure",
+      "quality": "partial_positive_only"
+    },
+    {
+      "image_id": "synthetic_train_000",
+      "label": 0,
+      "n_pixels": 900,
+      "augmentation": "original",
+      "quality": "controlled_composite"
+    },
+    {
+      "image_id": "synthetic_train_000",
+      "label": 0,
+      "n_pixels": 900,
+      "augmentation": "exposure",
+      "quality": "controlled_composite"
+    },
+    {
+      "image_id": "synthetic_train_001",
+      "label": 0,
+      "n_pixels": 900,
+      "augmentation": "original",
+      "quality": "controlled_composite"
+    },
+    {
+      "image_id": "synthetic_train_001",
+      "label": 1,
+      "n_pixels": 900,
+      "augmentation": "original",
+      "quality": "controlled_composite"
+    },
+    {
+      "image_id": "synthetic_train_001",
+      "label": 0,
+      "n_pixels": 900,
+      "augmentation": "exposure",
+      "quality": "controlled_composite"
+    },
+    {
+      "image_id": "synthetic_train_001",
+      "label": 1,
+      "n_pixels": 900,
+      "augmentation": "exposure",
+      "quality": "controlled_composite"
+    },
+    {
+      "image_id": "synthetic_train_002",
+      "label": 0,
+      "n_pixels": 900,
+      "augmentation": "original",
+      "quality": "controlled_composite"
+    },
+    {
+      "image_id": "synthetic_train_002",
+      "label": 1,
+      "n_pixels": 900,
+      "augmentation": "original",
+      "quality": "controlled_composite"
+    },
+    {
+      "image_id": "synthetic_train_002",
+      "label": 0,
+      "n_pixels": 900,
+      "augmentation": "exposure",
+      "quality": "controlled_composite"
+    },
+    {
+      "image_id": "synthetic_train_002",
+      "label": 1,
+      "n_pixels": 900,
+      "augmentation": "exposure",
+      "quality": "controlled_composite"
+    },
+    {
+      "image_id": "synthetic_train_003",
+      "label": 0,
+      "n_pixels": 900,
+      "augmentation": "original",
+      "quality": "controlled_composite"
+    },
+    {
+      "image_id": "synthetic_train_003",
+      "label": 1,
+      "n_pixels": 900,
+      "augmentation": "original",
+      "quality": "controlled_composite"
+    },
+    {
+      "image_id": "synthetic_train_003",
+      "label": 0,
+      "n_pixels": 900,
+      "augmentation": "exposure",
+      "quality": "controlled_composite"
+    },
+    {
+      "image_id": "synthetic_train_003",
+      "label": 1,
+      "n_pixels": 900,
+      "augmentation": "exposure",
+      "quality": "controlled_composite"
+    },
+    {
+      "image_id": "synthetic_train_004",
+      "label": 0,
+      "n_pixels": 900,
+      "augmentation": "original",
+      "quality": "controlled_composite"
+    },
+    {
+      "image_id": "synthetic_train_004",
+      "label": 1,
+      "n_pixels": 900,
+      "augmentation": "original",
+      "quality": "controlled_composite"
+    },
+    {
+      "image_id": "synthetic_train_004",
+      "label": 0,
+      "n_pixels": 900,
+      "augmentation": "exposure",
+      "quality": "controlled_composite"
+    },
+    {
+      "image_id": "synthetic_train_004",
+      "label": 1,
+      "n_pixels": 900,
+      "augmentation": "exposure",
+      "quality": "controlled_composite"
+    },
+    {
+      "image_id": "synthetic_train_005",
+      "label": 0,
+      "n_pixels": 900,
+      "augmentation": "original",
+      "quality": "controlled_composite"
+    },
+    {
+      "image_id": "synthetic_train_005",
+      "label": 0,
+      "n_pixels": 900,
+      "augmentation": "exposure",
+      "quality": "controlled_composite"
+    },
+    {
+      "image_id": "synthetic_train_006",
+      "label": 0,
+      "n_pixels": 900,
+      "augmentation": "original",
+      "quality": "controlled_composite"
+    },
+    {
+      "image_id": "synthetic_train_006",
+      "label": 1,
+      "n_pixels": 900,
+      "augmentation": "original",
+      "quality": "controlled_composite"
+    },
+    {
+      "image_id": "synthetic_train_006",
+      "label": 0,
+      "n_pixels": 900,
+      "augmentation": "exposure",
+      "quality": "controlled_composite"
+    },
+    {
+      "image_id": "synthetic_train_006",
+      "label": 1,
+      "n_pixels": 900,
+      "augmentation": "exposure",
+      "quality": "controlled_composite"
+    },
+    {
+      "image_id": "synthetic_train_007",
+      "label": 0,
+      "n_pixels": 900,
+      "augmentation": "original",
+      "quality": "controlled_composite"
+    },
+    {
+      "image_id": "synthetic_train_007",
+      "label": 1,
+      "n_pixels": 900,
+      "augmentation": "original",
+      "quality": "controlled_composite"
+    },
+    {
+      "image_id": "synthetic_train_007",
+      "label": 0,
+      "n_pixels": 900,
+      "augmentation": "exposure",
+      "quality": "controlled_composite"
+    },
+    {
+      "image_id": "synthetic_train_007",
+      "label": 1,
+      "n_pixels": 900,
+      "augmentation": "exposure",
+      "quality": "controlled_composite"
+    },
+    {
+      "image_id": "synthetic_train_008",
+      "label": 0,
+      "n_pixels": 900,
+      "augmentation": "original",
+      "quality": "controlled_composite"
+    },
+    {
+      "image_id": "synthetic_train_008",
+      "label": 1,
+      "n_pixels": 900,
+      "augmentation": "original",
+      "quality": "controlled_composite"
+    },
+    {
+      "image_id": "synthetic_train_008",
+      "label": 0,
+      "n_pixels": 900,
+      "augmentation": "exposure",
+      "quality": "controlled_composite"
+    },
+    {
+      "image_id": "synthetic_train_008",
+      "label": 1,
+      "n_pixels": 900,
+      "augmentation": "exposure",
+      "quality": "controlled_composite"
+    },
+    {
+      "image_id": "synthetic_train_009",
+      "label": 0,
+      "n_pixels": 900,
+      "augmentation": "original",
+      "quality": "controlled_composite"
+    },
+    {
+      "image_id": "synthetic_train_009",
+      "label": 1,
+      "n_pixels": 900,
+      "augmentation": "original",
+      "quality": "controlled_composite"
+    },
+    {
+      "image_id": "synthetic_train_009",
+      "label": 0,
+      "n_pixels": 900,
+      "augmentation": "exposure",
+      "quality": "controlled_composite"
+    },
+    {
+      "image_id": "synthetic_train_009",
+      "label": 1,
+      "n_pixels": 900,
+      "augmentation": "exposure",
+      "quality": "controlled_composite"
+    },
+    {
+      "image_id": "synthetic_train_010",
+      "label": 0,
+      "n_pixels": 900,
+      "augmentation": "original",
+      "quality": "controlled_composite"
+    },
+    {
+      "image_id": "synthetic_train_010",
+      "label": 0,
+      "n_pixels": 900,
+      "augmentation": "exposure",
+      "quality": "controlled_composite"
+    },
+    {
+      "image_id": "synthetic_train_011",
+      "label": 0,
+      "n_pixels": 900,
+      "augmentation": "original",
+      "quality": "controlled_composite"
+    },
+    {
+      "image_id": "synthetic_train_011",
+      "label": 1,
+      "n_pixels": 900,
+      "augmentation": "original",
+      "quality": "controlled_composite"
+    },
+    {
+      "image_id": "synthetic_train_011",
+      "label": 0,
+      "n_pixels": 900,
+      "augmentation": "exposure",
+      "quality": "controlled_composite"
+    },
+    {
+      "image_id": "synthetic_train_011",
+      "label": 1,
+      "n_pixels": 900,
+      "augmentation": "exposure",
+      "quality": "controlled_composite"
+    },
+    {
+      "image_id": "synthetic_train_012",
+      "label": 0,
+      "n_pixels": 900,
+      "augmentation": "original",
+      "quality": "controlled_composite"
+    },
+    {
+      "image_id": "synthetic_train_012",
+      "label": 1,
+      "n_pixels": 900,
+      "augmentation": "original",
+      "quality": "controlled_composite"
+    },
+    {
+      "image_id": "synthetic_train_012",
+      "label": 0,
+      "n_pixels": 900,
+      "augmentation": "exposure",
+      "quality": "controlled_composite"
+    },
+    {
+      "image_id": "synthetic_train_012",
+      "label": 1,
+      "n_pixels": 900,
+      "augmentation": "exposure",
+      "quality": "controlled_composite"
+    },
+    {
+      "image_id": "synthetic_train_013",
+      "label": 0,
+      "n_pixels": 900,
+      "augmentation": "original",
+      "quality": "controlled_composite"
+    },
+    {
+      "image_id": "synthetic_train_013",
+      "label": 1,
+      "n_pixels": 900,
+      "augmentation": "original",
+      "quality": "controlled_composite"
+    },
+    {
+      "image_id": "synthetic_train_013",
+      "label": 0,
+      "n_pixels": 900,
+      "augmentation": "exposure",
+      "quality": "controlled_composite"
+    },
+    {
+      "image_id": "synthetic_train_013",
+      "label": 1,
+      "n_pixels": 900,
+      "augmentation": "exposure",
+      "quality": "controlled_composite"
+    },
+    {
+      "image_id": "synthetic_train_014",
+      "label": 0,
+      "n_pixels": 900,
+      "augmentation": "original",
+      "quality": "controlled_composite"
+    },
+    {
+      "image_id": "synthetic_train_014",
+      "label": 1,
+      "n_pixels": 900,
+      "augmentation": "original",
+      "quality": "controlled_composite"
+    },
+    {
+      "image_id": "synthetic_train_014",
+      "label": 0,
+      "n_pixels": 900,
+      "augmentation": "exposure",
+      "quality": "controlled_composite"
+    },
+    {
+      "image_id": "synthetic_train_014",
+      "label": 1,
+      "n_pixels": 900,
+      "augmentation": "exposure",
+      "quality": "controlled_composite"
+    },
+    {
+      "image_id": "synthetic_train_015",
+      "label": 0,
+      "n_pixels": 900,
+      "augmentation": "original",
+      "quality": "controlled_composite"
+    },
+    {
+      "image_id": "synthetic_train_015",
+      "label": 0,
+      "n_pixels": 900,
+      "augmentation": "exposure",
+      "quality": "controlled_composite"
+    },
+    {
+      "image_id": "synthetic_train_016",
+      "label": 0,
+      "n_pixels": 900,
+      "augmentation": "original",
+      "quality": "controlled_composite"
+    },
+    {
+      "image_id": "synthetic_train_016",
+      "label": 1,
+      "n_pixels": 900,
+      "augmentation": "original",
+      "quality": "controlled_composite"
+    },
+    {
+      "image_id": "synthetic_train_016",
+      "label": 0,
+      "n_pixels": 900,
+      "augmentation": "exposure",
+      "quality": "controlled_composite"
+    },
+    {
+      "image_id": "synthetic_train_016",
+      "label": 1,
+      "n_pixels": 900,
+      "augmentation": "exposure",
+      "quality": "controlled_composite"
+    },
+    {
+      "image_id": "synthetic_train_017",
+      "label": 0,
+      "n_pixels": 900,
+      "augmentation": "original",
+      "quality": "controlled_composite"
+    },
+    {
+      "image_id": "synthetic_train_017",
+      "label": 1,
+      "n_pixels": 900,
+      "augmentation": "original",
+      "quality": "controlled_composite"
+    },
+    {
+      "image_id": "synthetic_train_017",
+      "label": 0,
+      "n_pixels": 900,
+      "augmentation": "exposure",
+      "quality": "controlled_composite"
+    },
+    {
+      "image_id": "synthetic_train_017",
+      "label": 1,
+      "n_pixels": 900,
+      "augmentation": "exposure",
+      "quality": "controlled_composite"
+    },
+    {
+      "image_id": "synthetic_train_018",
+      "label": 0,
+      "n_pixels": 900,
+      "augmentation": "original",
+      "quality": "controlled_composite"
+    },
+    {
+      "image_id": "synthetic_train_018",
+      "label": 1,
+      "n_pixels": 900,
+      "augmentation": "original",
+      "quality": "controlled_composite"
+    },
+    {
+      "image_id": "synthetic_train_018",
+      "label": 0,
+      "n_pixels": 900,
+      "augmentation": "exposure",
+      "quality": "controlled_composite"
+    },
+    {
+      "image_id": "synthetic_train_018",
+      "label": 1,
+      "n_pixels": 900,
+      "augmentation": "exposure",
+      "quality": "controlled_composite"
+    },
+    {
+      "image_id": "synthetic_train_019",
+      "label": 0,
+      "n_pixels": 900,
+      "augmentation": "original",
+      "quality": "controlled_composite"
+    },
+    {
+      "image_id": "synthetic_train_019",
+      "label": 1,
+      "n_pixels": 900,
+      "augmentation": "original",
+      "quality": "controlled_composite"
+    },
+    {
+      "image_id": "synthetic_train_019",
+      "label": 0,
+      "n_pixels": 900,
+      "augmentation": "exposure",
+      "quality": "controlled_composite"
+    },
+    {
+      "image_id": "synthetic_train_019",
+      "label": 1,
+      "n_pixels": 900,
+      "augmentation": "exposure",
+      "quality": "controlled_composite"
+    },
+    {
+      "image_id": "synthetic_train_020",
+      "label": 0,
+      "n_pixels": 900,
+      "augmentation": "original",
+      "quality": "controlled_composite"
+    },
+    {
+      "image_id": "synthetic_train_020",
+      "label": 0,
+      "n_pixels": 900,
+      "augmentation": "exposure",
+      "quality": "controlled_composite"
+    },
+    {
+      "image_id": "synthetic_train_021",
+      "label": 0,
+      "n_pixels": 900,
+      "augmentation": "original",
+      "quality": "controlled_composite"
+    },
+    {
+      "image_id": "synthetic_train_021",
+      "label": 1,
+      "n_pixels": 900,
+      "augmentation": "original",
+      "quality": "controlled_composite"
+    },
+    {
+      "image_id": "synthetic_train_021",
+      "label": 0,
+      "n_pixels": 900,
+      "augmentation": "exposure",
+      "quality": "controlled_composite"
+    },
+    {
+      "image_id": "synthetic_train_021",
+      "label": 1,
+      "n_pixels": 900,
+      "augmentation": "exposure",
+      "quality": "controlled_composite"
+    },
+    {
+      "image_id": "synthetic_train_022",
+      "label": 0,
+      "n_pixels": 900,
+      "augmentation": "original",
+      "quality": "controlled_composite"
+    },
+    {
+      "image_id": "synthetic_train_022",
+      "label": 1,
+      "n_pixels": 900,
+      "augmentation": "original",
+      "quality": "controlled_composite"
+    },
+    {
+      "image_id": "synthetic_train_022",
+      "label": 0,
+      "n_pixels": 900,
+      "augmentation": "exposure",
+      "quality": "controlled_composite"
+    },
+    {
+      "image_id": "synthetic_train_022",
+      "label": 1,
+      "n_pixels": 900,
+      "augmentation": "exposure",
+      "quality": "controlled_composite"
+    },
+    {
+      "image_id": "synthetic_train_023",
+      "label": 0,
+      "n_pixels": 900,
+      "augmentation": "original",
+      "quality": "controlled_composite"
+    },
+    {
+      "image_id": "synthetic_train_023",
+      "label": 1,
+      "n_pixels": 900,
+      "augmentation": "original",
+      "quality": "controlled_composite"
+    },
+    {
+      "image_id": "synthetic_train_023",
+      "label": 0,
+      "n_pixels": 900,
+      "augmentation": "exposure",
+      "quality": "controlled_composite"
+    },
+    {
+      "image_id": "synthetic_train_023",
+      "label": 1,
+      "n_pixels": 900,
+      "augmentation": "exposure",
+      "quality": "controlled_composite"
+    },
+    {
+      "image_id": "img033",
+      "label": 0,
+      "n_pixels": 900,
+      "augmentation": "original",
+      "quality": "explicit_background_only"
+    },
+    {
+      "image_id": "img033",
+      "label": 0,
+      "n_pixels": 900,
+      "augmentation": "exposure",
+      "quality": "explicit_background_only"
+    },
+    {
+      "image_id": "img035",
+      "label": 0,
+      "n_pixels": 900,
+      "augmentation": "original",
+      "quality": "explicit_background_only"
+    },
+    {
+      "image_id": "img035",
+      "label": 0,
+      "n_pixels": 900,
+      "augmentation": "exposure",
+      "quality": "explicit_background_only"
+    },
+    {
+      "image_id": "img047",
+      "label": 0,
+      "n_pixels": 900,
+      "augmentation": "original",
+      "quality": "explicit_background_only"
+    },
+    {
+      "image_id": "img047",
+      "label": 0,
+      "n_pixels": 900,
+      "augmentation": "exposure",
+      "quality": "explicit_background_only"
+    },
+    {
+      "image_id": "img049",
+      "label": 0,
+      "n_pixels": 900,
+      "augmentation": "original",
+      "quality": "explicit_background_only"
+    },
+    {
+      "image_id": "img049",
+      "label": 0,
+      "n_pixels": 900,
+      "augmentation": "exposure",
+      "quality": "explicit_background_only"
+    },
+    {
+      "image_id": "img050",
+      "label": 0,
+      "n_pixels": 900,
+      "augmentation": "original",
+      "quality": "explicit_background_only"
+    },
+    {
+      "image_id": "img050",
+      "label": 0,
+      "n_pixels": 900,
+      "augmentation": "exposure",
+      "quality": "explicit_background_only"
+    }
+  ],
+  "regions": [
+    {
+      "image_id": "ext011",
+      "class_name": "banane",
+      "augmentation": "original"
+    },
+    {
+      "image_id": "ext011",
+      "class_name": "banane",
+      "augmentation": "brightness_0.8"
+    },
+    {
+      "image_id": "ext011",
+      "class_name": "banane",
+      "augmentation": "brightness_1.2"
+    },
+    {
+      "image_id": "ext011",
+      "class_name": "banane",
+      "augmentation": "saturation_0.75"
+    },
+    {
+      "image_id": "ext011",
+      "class_name": "banane",
+      "augmentation": "saturation_1.25"
+    },
+    {
+      "image_id": "ext011",
+      "class_name": "banane",
+      "augmentation": "erosion"
+    },
+    {
+      "image_id": "ext011",
+      "class_name": "banane",
+      "augmentation": "dilation"
+    },
+    {
+      "image_id": "ext011",
+      "class_name": "banane",
+      "augmentation": "blur"
+    },
+    {
+      "image_id": "ext011",
+      "class_name": "autre",
+      "augmentation": "original"
+    },
+    {
+      "image_id": "ext011",
+      "class_name": "autre",
+      "augmentation": "brightness_0.8"
+    },
+    {
+      "image_id": "ext011",
+      "class_name": "autre",
+      "augmentation": "brightness_1.2"
+    },
+    {
+      "image_id": "ext011",
+      "class_name": "autre",
+      "augmentation": "saturation_0.75"
+    },
+    {
+      "image_id": "ext011",
+      "class_name": "autre",
+      "augmentation": "saturation_1.25"
+    },
+    {
+      "image_id": "ext011",
+      "class_name": "autre",
+      "augmentation": "erosion"
+    },
+    {
+      "image_id": "ext011",
+      "class_name": "autre",
+      "augmentation": "dilation"
+    },
+    {
+      "image_id": "ext011",
+      "class_name": "autre",
+      "augmentation": "blur"
+    },
+    {
+      "image_id": "ext011",
+      "class_name": "autre",
+      "augmentation": "original"
+    },
+    {
+      "image_id": "ext011",
+      "class_name": "autre",
+      "augmentation": "brightness_0.8"
+    },
+    {
+      "image_id": "ext011",
+      "class_name": "autre",
+      "augmentation": "brightness_1.2"
+    },
+    {
+      "image_id": "ext011",
+      "class_name": "autre",
+      "augmentation": "saturation_0.75"
+    },
+    {
+      "image_id": "ext011",
+      "class_name": "autre",
+      "augmentation": "saturation_1.25"
+    },
+    {
+      "image_id": "ext011",
+      "class_name": "autre",
+      "augmentation": "erosion"
+    },
+    {
+      "image_id": "ext011",
+      "class_name": "autre",
+      "augmentation": "dilation"
+    },
+    {
+      "image_id": "ext011",
+      "class_name": "autre",
+      "augmentation": "blur"
+    },
+    {
+      "image_id": "ext011",
+      "class_name": "autre",
+      "augmentation": "original"
+    },
+    {
+      "image_id": "ext011",
+      "class_name": "autre",
+      "augmentation": "brightness_0.8"
+    },
+    {
+      "image_id": "ext011",
+      "class_name": "autre",
+      "augmentation": "brightness_1.2"
+    },
+    {
+      "image_id": "ext011",
+      "class_name": "autre",
+      "augmentation": "saturation_0.75"
+    },
+    {
+      "image_id": "ext011",
+      "class_name": "autre",
+      "augmentation": "saturation_1.25"
+    },
+    {
+      "image_id": "ext011",
+      "class_name": "autre",
+      "augmentation": "erosion"
+    },
+    {
+      "image_id": "ext011",
+      "class_name": "autre",
+      "augmentation": "dilation"
+    },
+    {
+      "image_id": "ext011",
+      "class_name": "autre",
+      "augmentation": "blur"
+    },
+    {
+      "image_id": "ext011",
+      "class_name": "autre",
+      "augmentation": "original"
+    },
+    {
+      "image_id": "ext011",
+      "class_name": "autre",
+      "augmentation": "brightness_0.8"
+    },
+    {
+      "image_id": "ext011",
+      "class_name": "autre",
+      "augmentation": "brightness_1.2"
+    },
+    {
+      "image_id": "ext011",
+      "class_name": "autre",
+      "augmentation": "saturation_0.75"
+    },
+    {
+      "image_id": "ext011",
+      "class_name": "autre",
+      "augmentation": "saturation_1.25"
+    },
+    {
+      "image_id": "ext011",
+      "class_name": "autre",
+      "augmentation": "erosion"
+    },
+    {
+      "image_id": "ext011",
+      "class_name": "autre",
+      "augmentation": "dilation"
+    },
+    {
+      "image_id": "ext011",
+      "class_name": "autre",
+      "augmentation": "blur"
+    },
+    {
+      "image_id": "ext019",
+      "class_name": "poivron",
+      "augmentation": "original"
+    },
+    {
+      "image_id": "ext019",
+      "class_name": "poivron",
+      "augmentation": "brightness_0.8"
+    },
+    {
+      "image_id": "ext019",
+      "class_name": "poivron",
+      "augmentation": "brightness_1.2"
+    },
+    {
+      "image_id": "ext019",
+      "class_name": "poivron",
+      "augmentation": "saturation_0.75"
+    },
+    {
+      "image_id": "ext019",
+      "class_name": "poivron",
+      "augmentation": "saturation_1.25"
+    },
+    {
+      "image_id": "ext019",
+      "class_name": "poivron",
+      "augmentation": "erosion"
+    },
+    {
+      "image_id": "ext019",
+      "class_name": "poivron",
+      "augmentation": "dilation"
+    },
+    {
+      "image_id": "ext019",
+      "class_name": "poivron",
+      "augmentation": "blur"
+    },
+    {
+      "image_id": "ext021",
+      "class_name": "poivron",
+      "augmentation": "original"
+    },
+    {
+      "image_id": "ext021",
+      "class_name": "poivron",
+      "augmentation": "brightness_0.8"
+    },
+    {
+      "image_id": "ext021",
+      "class_name": "poivron",
+      "augmentation": "brightness_1.2"
+    },
+    {
+      "image_id": "ext021",
+      "class_name": "poivron",
+      "augmentation": "saturation_0.75"
+    },
+    {
+      "image_id": "ext021",
+      "class_name": "poivron",
+      "augmentation": "saturation_1.25"
+    },
+    {
+      "image_id": "ext021",
+      "class_name": "poivron",
+      "augmentation": "erosion"
+    },
+    {
+      "image_id": "ext021",
+      "class_name": "poivron",
+      "augmentation": "dilation"
+    },
+    {
+      "image_id": "ext021",
+      "class_name": "poivron",
+      "augmentation": "blur"
+    },
+    {
+      "image_id": "ext021",
+      "class_name": "poivron",
+      "augmentation": "original"
+    },
+    {
+      "image_id": "ext021",
+      "class_name": "poivron",
+      "augmentation": "brightness_0.8"
+    },
+    {
+      "image_id": "ext021",
+      "class_name": "poivron",
+      "augmentation": "brightness_1.2"
+    },
+    {
+      "image_id": "ext021",
+      "class_name": "poivron",
+      "augmentation": "saturation_0.75"
+    },
+    {
+      "image_id": "ext021",
+      "class_name": "poivron",
+      "augmentation": "saturation_1.25"
+    },
+    {
+      "image_id": "ext021",
+      "class_name": "poivron",
+      "augmentation": "erosion"
+    },
+    {
+      "image_id": "ext021",
+      "class_name": "poivron",
+      "augmentation": "dilation"
+    },
+    {
+      "image_id": "ext021",
+      "class_name": "poivron",
+      "augmentation": "blur"
+    },
+    {
+      "image_id": "ext018",
+      "class_name": "poivron",
+      "augmentation": "original"
+    },
+    {
+      "image_id": "ext018",
+      "class_name": "poivron",
+      "augmentation": "brightness_0.8"
+    },
+    {
+      "image_id": "ext018",
+      "class_name": "poivron",
+      "augmentation": "brightness_1.2"
+    },
+    {
+      "image_id": "ext018",
+      "class_name": "poivron",
+      "augmentation": "saturation_0.75"
+    },
+    {
+      "image_id": "ext018",
+      "class_name": "poivron",
+      "augmentation": "saturation_1.25"
+    },
+    {
+      "image_id": "ext018",
+      "class_name": "poivron",
+      "augmentation": "erosion"
+    },
+    {
+      "image_id": "ext018",
+      "class_name": "poivron",
+      "augmentation": "dilation"
+    },
+    {
+      "image_id": "ext018",
+      "class_name": "poivron",
+      "augmentation": "blur"
+    },
+    {
+      "image_id": "ext018",
+      "class_name": "poivron",
+      "augmentation": "original"
+    },
+    {
+      "image_id": "ext018",
+      "class_name": "poivron",
+      "augmentation": "brightness_0.8"
+    },
+    {
+      "image_id": "ext018",
+      "class_name": "poivron",
+      "augmentation": "brightness_1.2"
+    },
+    {
+      "image_id": "ext018",
+      "class_name": "poivron",
+      "augmentation": "saturation_0.75"
+    },
+    {
+      "image_id": "ext018",
+      "class_name": "poivron",
+      "augmentation": "saturation_1.25"
+    },
+    {
+      "image_id": "ext018",
+      "class_name": "poivron",
+      "augmentation": "erosion"
+    },
+    {
+      "image_id": "ext018",
+      "class_name": "poivron",
+      "augmentation": "dilation"
+    },
+    {
+      "image_id": "ext018",
+      "class_name": "poivron",
+      "augmentation": "blur"
+    },
+    {
+      "image_id": "ext018",
+      "class_name": "poivron",
+      "augmentation": "original"
+    },
+    {
+      "image_id": "ext018",
+      "class_name": "poivron",
+      "augmentation": "brightness_0.8"
+    },
+    {
+      "image_id": "ext018",
+      "class_name": "poivron",
+      "augmentation": "brightness_1.2"
+    },
+    {
+      "image_id": "ext018",
+      "class_name": "poivron",
+      "augmentation": "saturation_0.75"
+    },
+    {
+      "image_id": "ext018",
+      "class_name": "poivron",
+      "augmentation": "saturation_1.25"
+    },
+    {
+      "image_id": "ext018",
+      "class_name": "poivron",
+      "augmentation": "erosion"
+    },
+    {
+      "image_id": "ext018",
+      "class_name": "poivron",
+      "augmentation": "dilation"
+    },
+    {
+      "image_id": "ext018",
+      "class_name": "poivron",
+      "augmentation": "blur"
+    },
+    {
+      "image_id": "ext018",
+      "class_name": "poivron",
+      "augmentation": "original"
+    },
+    {
+      "image_id": "ext018",
+      "class_name": "poivron",
+      "augmentation": "brightness_0.8"
+    },
+    {
+      "image_id": "ext018",
+      "class_name": "poivron",
+      "augmentation": "brightness_1.2"
+    },
+    {
+      "image_id": "ext018",
+      "class_name": "poivron",
+      "augmentation": "saturation_0.75"
+    },
+    {
+      "image_id": "ext018",
+      "class_name": "poivron",
+      "augmentation": "saturation_1.25"
+    },
+    {
+      "image_id": "ext018",
+      "class_name": "poivron",
+      "augmentation": "erosion"
+    },
+    {
+      "image_id": "ext018",
+      "class_name": "poivron",
+      "augmentation": "dilation"
+    },
+    {
+      "image_id": "ext018",
+      "class_name": "poivron",
+      "augmentation": "blur"
+    },
+    {
+      "image_id": "ext018",
+      "class_name": "poivron",
+      "augmentation": "original"
+    },
+    {
+      "image_id": "ext018",
+      "class_name": "poivron",
+      "augmentation": "brightness_0.8"
+    },
+    {
+      "image_id": "ext018",
+      "class_name": "poivron",
+      "augmentation": "brightness_1.2"
+    },
+    {
+      "image_id": "ext018",
+      "class_name": "poivron",
+      "augmentation": "saturation_0.75"
+    },
+    {
+      "image_id": "ext018",
+      "class_name": "poivron",
+      "augmentation": "saturation_1.25"
+    },
+    {
+      "image_id": "ext018",
+      "class_name": "poivron",
+      "augmentation": "erosion"
+    },
+    {
+      "image_id": "ext018",
+      "class_name": "poivron",
+      "augmentation": "dilation"
+    },
+    {
+      "image_id": "ext018",
+      "class_name": "poivron",
+      "augmentation": "blur"
+    },
+    {
+      "image_id": "ext018",
+      "class_name": "autre",
+      "augmentation": "original"
+    },
+    {
+      "image_id": "ext018",
+      "class_name": "autre",
+      "augmentation": "brightness_0.8"
+    },
+    {
+      "image_id": "ext018",
+      "class_name": "autre",
+      "augmentation": "brightness_1.2"
+    },
+    {
+      "image_id": "ext018",
+      "class_name": "autre",
+      "augmentation": "saturation_0.75"
+    },
+    {
+      "image_id": "ext018",
+      "class_name": "autre",
+      "augmentation": "saturation_1.25"
+    },
+    {
+      "image_id": "ext018",
+      "class_name": "autre",
+      "augmentation": "erosion"
+    },
+    {
+      "image_id": "ext018",
+      "class_name": "autre",
+      "augmentation": "dilation"
+    },
+    {
+      "image_id": "ext018",
+      "class_name": "autre",
+      "augmentation": "blur"
+    },
+    {
+      "image_id": "ext018",
+      "class_name": "autre",
+      "augmentation": "original"
+    },
+    {
+      "image_id": "ext018",
+      "class_name": "autre",
+      "augmentation": "brightness_0.8"
+    },
+    {
+      "image_id": "ext018",
+      "class_name": "autre",
+      "augmentation": "brightness_1.2"
+    },
+    {
+      "image_id": "ext018",
+      "class_name": "autre",
+      "augmentation": "saturation_0.75"
+    },
+    {
+      "image_id": "ext018",
+      "class_name": "autre",
+      "augmentation": "saturation_1.25"
+    },
+    {
+      "image_id": "ext018",
+      "class_name": "autre",
+      "augmentation": "erosion"
+    },
+    {
+      "image_id": "ext018",
+      "class_name": "autre",
+      "augmentation": "dilation"
+    },
+    {
+      "image_id": "ext018",
+      "class_name": "autre",
+      "augmentation": "blur"
+    },
+    {
+      "image_id": "ext018",
+      "class_name": "autre",
+      "augmentation": "original"
+    },
+    {
+      "image_id": "ext018",
+      "class_name": "autre",
+      "augmentation": "brightness_0.8"
+    },
+    {
+      "image_id": "ext018",
+      "class_name": "autre",
+      "augmentation": "brightness_1.2"
+    },
+    {
+      "image_id": "ext018",
+      "class_name": "autre",
+      "augmentation": "saturation_0.75"
+    },
+    {
+      "image_id": "ext018",
+      "class_name": "autre",
+      "augmentation": "saturation_1.25"
+    },
+    {
+      "image_id": "ext018",
+      "class_name": "autre",
+      "augmentation": "erosion"
+    },
+    {
+      "image_id": "ext018",
+      "class_name": "autre",
+      "augmentation": "dilation"
+    },
+    {
+      "image_id": "ext018",
+      "class_name": "autre",
+      "augmentation": "blur"
+    },
+    {
+      "image_id": "ext018",
+      "class_name": "autre",
+      "augmentation": "original"
+    },
+    {
+      "image_id": "ext018",
+      "class_name": "autre",
+      "augmentation": "brightness_0.8"
+    },
+    {
+      "image_id": "ext018",
+      "class_name": "autre",
+      "augmentation": "brightness_1.2"
+    },
+    {
+      "image_id": "ext018",
+      "class_name": "autre",
+      "augmentation": "saturation_0.75"
+    },
+    {
+      "image_id": "ext018",
+      "class_name": "autre",
+      "augmentation": "saturation_1.25"
+    },
+    {
+      "image_id": "ext018",
+      "class_name": "autre",
+      "augmentation": "erosion"
+    },
+    {
+      "image_id": "ext018",
+      "class_name": "autre",
+      "augmentation": "dilation"
+    },
+    {
+      "image_id": "ext018",
+      "class_name": "autre",
+      "augmentation": "blur"
+    },
+    {
+      "image_id": "img005",
+      "class_name": "pomme",
+      "augmentation": "original"
+    },
+    {
+      "image_id": "img005",
+      "class_name": "pomme",
+      "augmentation": "brightness_0.8"
+    },
+    {
+      "image_id": "img005",
+      "class_name": "pomme",
+      "augmentation": "brightness_1.2"
+    },
+    {
+      "image_id": "img005",
+      "class_name": "pomme",
+      "augmentation": "saturation_0.75"
+    },
+    {
+      "image_id": "img005",
+      "class_name": "pomme",
+      "augmentation": "saturation_1.25"
+    },
+    {
+      "image_id": "img005",
+      "class_name": "pomme",
+      "augmentation": "erosion"
+    },
+    {
+      "image_id": "img005",
+      "class_name": "pomme",
+      "augmentation": "dilation"
+    },
+    {
+      "image_id": "img005",
+      "class_name": "pomme",
+      "augmentation": "blur"
+    },
+    {
+      "image_id": "img006",
+      "class_name": "pomme",
+      "augmentation": "original"
+    },
+    {
+      "image_id": "img006",
+      "class_name": "pomme",
+      "augmentation": "brightness_0.8"
+    },
+    {
+      "image_id": "img006",
+      "class_name": "pomme",
+      "augmentation": "brightness_1.2"
+    },
+    {
+      "image_id": "img006",
+      "class_name": "pomme",
+      "augmentation": "saturation_0.75"
+    },
+    {
+      "image_id": "img006",
+      "class_name": "pomme",
+      "augmentation": "saturation_1.25"
+    },
+    {
+      "image_id": "img006",
+      "class_name": "pomme",
+      "augmentation": "erosion"
+    },
+    {
+      "image_id": "img006",
+      "class_name": "pomme",
+      "augmentation": "dilation"
+    },
+    {
+      "image_id": "img006",
+      "class_name": "pomme",
+      "augmentation": "blur"
+    },
+    {
+      "image_id": "img007",
+      "class_name": "pomme",
+      "augmentation": "original"
+    },
+    {
+      "image_id": "img007",
+      "class_name": "pomme",
+      "augmentation": "brightness_0.8"
+    },
+    {
+      "image_id": "img007",
+      "class_name": "pomme",
+      "augmentation": "brightness_1.2"
+    },
+    {
+      "image_id": "img007",
+      "class_name": "pomme",
+      "augmentation": "saturation_0.75"
+    },
+    {
+      "image_id": "img007",
+      "class_name": "pomme",
+      "augmentation": "saturation_1.25"
+    },
+    {
+      "image_id": "img007",
+      "class_name": "pomme",
+      "augmentation": "erosion"
+    },
+    {
+      "image_id": "img007",
+      "class_name": "pomme",
+      "augmentation": "dilation"
+    },
+    {
+      "image_id": "img007",
+      "class_name": "pomme",
+      "augmentation": "blur"
+    },
+    {
+      "image_id": "img008",
+      "class_name": "pomme",
+      "augmentation": "original"
+    },
+    {
+      "image_id": "img008",
+      "class_name": "pomme",
+      "augmentation": "brightness_0.8"
+    },
+    {
+      "image_id": "img008",
+      "class_name": "pomme",
+      "augmentation": "brightness_1.2"
+    },
+    {
+      "image_id": "img008",
+      "class_name": "pomme",
+      "augmentation": "saturation_0.75"
+    },
+    {
+      "image_id": "img008",
+      "class_name": "pomme",
+      "augmentation": "saturation_1.25"
+    },
+    {
+      "image_id": "img008",
+      "class_name": "pomme",
+      "augmentation": "erosion"
+    },
+    {
+      "image_id": "img008",
+      "class_name": "pomme",
+      "augmentation": "dilation"
+    },
+    {
+      "image_id": "img008",
+      "class_name": "pomme",
+      "augmentation": "blur"
+    },
+    {
+      "image_id": "img009",
+      "class_name": "pomme",
+      "augmentation": "original"
+    },
+    {
+      "image_id": "img009",
+      "class_name": "pomme",
+      "augmentation": "brightness_0.8"
+    },
+    {
+      "image_id": "img009",
+      "class_name": "pomme",
+      "augmentation": "brightness_1.2"
+    },
+    {
+      "image_id": "img009",
+      "class_name": "pomme",
+      "augmentation": "saturation_0.75"
+    },
+    {
+      "image_id": "img009",
+      "class_name": "pomme",
+      "augmentation": "saturation_1.25"
+    },
+    {
+      "image_id": "img009",
+      "class_name": "pomme",
+      "augmentation": "erosion"
+    },
+    {
+      "image_id": "img009",
+      "class_name": "pomme",
+      "augmentation": "dilation"
+    },
+    {
+      "image_id": "img009",
+      "class_name": "pomme",
+      "augmentation": "blur"
+    },
+    {
+      "image_id": "img010",
+      "class_name": "pomme",
+      "augmentation": "original"
+    },
+    {
+      "image_id": "img010",
+      "class_name": "pomme",
+      "augmentation": "brightness_0.8"
+    },
+    {
+      "image_id": "img010",
+      "class_name": "pomme",
+      "augmentation": "brightness_1.2"
+    },
+    {
+      "image_id": "img010",
+      "class_name": "pomme",
+      "augmentation": "saturation_0.75"
+    },
+    {
+      "image_id": "img010",
+      "class_name": "pomme",
+      "augmentation": "saturation_1.25"
+    },
+    {
+      "image_id": "img010",
+      "class_name": "pomme",
+      "augmentation": "erosion"
+    },
+    {
+      "image_id": "img010",
+      "class_name": "pomme",
+      "augmentation": "dilation"
+    },
+    {
+      "image_id": "img010",
+      "class_name": "pomme",
+      "augmentation": "blur"
+    },
+    {
+      "image_id": "img012",
+      "class_name": "banane",
+      "augmentation": "original"
+    },
+    {
+      "image_id": "img012",
+      "class_name": "banane",
+      "augmentation": "brightness_0.8"
+    },
+    {
+      "image_id": "img012",
+      "class_name": "banane",
+      "augmentation": "brightness_1.2"
+    },
+    {
+      "image_id": "img012",
+      "class_name": "banane",
+      "augmentation": "saturation_0.75"
+    },
+    {
+      "image_id": "img012",
+      "class_name": "banane",
+      "augmentation": "saturation_1.25"
+    },
+    {
+      "image_id": "img012",
+      "class_name": "banane",
+      "augmentation": "erosion"
+    },
+    {
+      "image_id": "img012",
+      "class_name": "banane",
+      "augmentation": "dilation"
+    },
+    {
+      "image_id": "img012",
+      "class_name": "banane",
+      "augmentation": "blur"
+    },
+    {
+      "image_id": "img015",
+      "class_name": "banane",
+      "augmentation": "original"
+    },
+    {
+      "image_id": "img015",
+      "class_name": "banane",
+      "augmentation": "brightness_0.8"
+    },
+    {
+      "image_id": "img015",
+      "class_name": "banane",
+      "augmentation": "brightness_1.2"
+    },
+    {
+      "image_id": "img015",
+      "class_name": "banane",
+      "augmentation": "saturation_0.75"
+    },
+    {
+      "image_id": "img015",
+      "class_name": "banane",
+      "augmentation": "saturation_1.25"
+    },
+    {
+      "image_id": "img015",
+      "class_name": "banane",
+      "augmentation": "erosion"
+    },
+    {
+      "image_id": "img015",
+      "class_name": "banane",
+      "augmentation": "dilation"
+    },
+    {
+      "image_id": "img015",
+      "class_name": "banane",
+      "augmentation": "blur"
+    },
+    {
+      "image_id": "img016",
+      "class_name": "banane",
+      "augmentation": "original"
+    },
+    {
+      "image_id": "img016",
+      "class_name": "banane",
+      "augmentation": "brightness_0.8"
+    },
+    {
+      "image_id": "img016",
+      "class_name": "banane",
+      "augmentation": "brightness_1.2"
+    },
+    {
+      "image_id": "img016",
+      "class_name": "banane",
+      "augmentation": "saturation_0.75"
+    },
+    {
+      "image_id": "img016",
+      "class_name": "banane",
+      "augmentation": "saturation_1.25"
+    },
+    {
+      "image_id": "img016",
+      "class_name": "banane",
+      "augmentation": "erosion"
+    },
+    {
+      "image_id": "img016",
+      "class_name": "banane",
+      "augmentation": "dilation"
+    },
+    {
+      "image_id": "img016",
+      "class_name": "banane",
+      "augmentation": "blur"
+    },
+    {
+      "image_id": "img021",
+      "class_name": "poivron",
+      "augmentation": "original"
+    },
+    {
+      "image_id": "img021",
+      "class_name": "poivron",
+      "augmentation": "brightness_0.8"
+    },
+    {
+      "image_id": "img021",
+      "class_name": "poivron",
+      "augmentation": "brightness_1.2"
+    },
+    {
+      "image_id": "img021",
+      "class_name": "poivron",
+      "augmentation": "saturation_0.75"
+    },
+    {
+      "image_id": "img021",
+      "class_name": "poivron",
+      "augmentation": "saturation_1.25"
+    },
+    {
+      "image_id": "img021",
+      "class_name": "poivron",
+      "augmentation": "erosion"
+    },
+    {
+      "image_id": "img021",
+      "class_name": "poivron",
+      "augmentation": "dilation"
+    },
+    {
+      "image_id": "img021",
+      "class_name": "poivron",
+      "augmentation": "blur"
+    },
+    {
+      "image_id": "img022",
+      "class_name": "poivron",
+      "augmentation": "original"
+    },
+    {
+      "image_id": "img022",
+      "class_name": "poivron",
+      "augmentation": "brightness_0.8"
+    },
+    {
+      "image_id": "img022",
+      "class_name": "poivron",
+      "augmentation": "brightness_1.2"
+    },
+    {
+      "image_id": "img022",
+      "class_name": "poivron",
+      "augmentation": "saturation_0.75"
+    },
+    {
+      "image_id": "img022",
+      "class_name": "poivron",
+      "augmentation": "saturation_1.25"
+    },
+    {
+      "image_id": "img022",
+      "class_name": "poivron",
+      "augmentation": "erosion"
+    },
+    {
+      "image_id": "img022",
+      "class_name": "poivron",
+      "augmentation": "dilation"
+    },
+    {
+      "image_id": "img022",
+      "class_name": "poivron",
+      "augmentation": "blur"
+    },
+    {
+      "image_id": "img023",
+      "class_name": "poivron",
+      "augmentation": "original"
+    },
+    {
+      "image_id": "img023",
+      "class_name": "poivron",
+      "augmentation": "brightness_0.8"
+    },
+    {
+      "image_id": "img023",
+      "class_name": "poivron",
+      "augmentation": "brightness_1.2"
+    },
+    {
+      "image_id": "img023",
+      "class_name": "poivron",
+      "augmentation": "saturation_0.75"
+    },
+    {
+      "image_id": "img023",
+      "class_name": "poivron",
+      "augmentation": "saturation_1.25"
+    },
+    {
+      "image_id": "img023",
+      "class_name": "poivron",
+      "augmentation": "erosion"
+    },
+    {
+      "image_id": "img023",
+      "class_name": "poivron",
+      "augmentation": "dilation"
+    },
+    {
+      "image_id": "img023",
+      "class_name": "poivron",
+      "augmentation": "blur"
+    },
+    {
+      "image_id": "img027",
+      "class_name": "poivron",
+      "augmentation": "original"
+    },
+    {
+      "image_id": "img027",
+      "class_name": "poivron",
+      "augmentation": "brightness_0.8"
+    },
+    {
+      "image_id": "img027",
+      "class_name": "poivron",
+      "augmentation": "brightness_1.2"
+    },
+    {
+      "image_id": "img027",
+      "class_name": "poivron",
+      "augmentation": "saturation_0.75"
+    },
+    {
+      "image_id": "img027",
+      "class_name": "poivron",
+      "augmentation": "saturation_1.25"
+    },
+    {
+      "image_id": "img027",
+      "class_name": "poivron",
+      "augmentation": "erosion"
+    },
+    {
+      "image_id": "img027",
+      "class_name": "poivron",
+      "augmentation": "dilation"
+    },
+    {
+      "image_id": "img027",
+      "class_name": "poivron",
+      "augmentation": "blur"
+    },
+    {
+      "image_id": "img028",
+      "class_name": "poivron",
+      "augmentation": "original"
+    },
+    {
+      "image_id": "img028",
+      "class_name": "poivron",
+      "augmentation": "brightness_0.8"
+    },
+    {
+      "image_id": "img028",
+      "class_name": "poivron",
+      "augmentation": "brightness_1.2"
+    },
+    {
+      "image_id": "img028",
+      "class_name": "poivron",
+      "augmentation": "saturation_0.75"
+    },
+    {
+      "image_id": "img028",
+      "class_name": "poivron",
+      "augmentation": "saturation_1.25"
+    },
+    {
+      "image_id": "img028",
+      "class_name": "poivron",
+      "augmentation": "erosion"
+    },
+    {
+      "image_id": "img028",
+      "class_name": "poivron",
+      "augmentation": "dilation"
+    },
+    {
+      "image_id": "img028",
+      "class_name": "poivron",
+      "augmentation": "blur"
+    },
+    {
+      "image_id": "img029",
+      "class_name": "poivron",
+      "augmentation": "original"
+    },
+    {
+      "image_id": "img029",
+      "class_name": "poivron",
+      "augmentation": "brightness_0.8"
+    },
+    {
+      "image_id": "img029",
+      "class_name": "poivron",
+      "augmentation": "brightness_1.2"
+    },
+    {
+      "image_id": "img029",
+      "class_name": "poivron",
+      "augmentation": "saturation_0.75"
+    },
+    {
+      "image_id": "img029",
+      "class_name": "poivron",
+      "augmentation": "saturation_1.25"
+    },
+    {
+      "image_id": "img029",
+      "class_name": "poivron",
+      "augmentation": "erosion"
+    },
+    {
+      "image_id": "img029",
+      "class_name": "poivron",
+      "augmentation": "dilation"
+    },
+    {
+      "image_id": "img029",
+      "class_name": "poivron",
+      "augmentation": "blur"
+    },
+    {
+      "image_id": "img030",
+      "class_name": "poivron",
+      "augmentation": "original"
+    },
+    {
+      "image_id": "img030",
+      "class_name": "poivron",
+      "augmentation": "brightness_0.8"
+    },
+    {
+      "image_id": "img030",
+      "class_name": "poivron",
+      "augmentation": "brightness_1.2"
+    },
+    {
+      "image_id": "img030",
+      "class_name": "poivron",
+      "augmentation": "saturation_0.75"
+    },
+    {
+      "image_id": "img030",
+      "class_name": "poivron",
+      "augmentation": "saturation_1.25"
+    },
+    {
+      "image_id": "img030",
+      "class_name": "poivron",
+      "augmentation": "erosion"
+    },
+    {
+      "image_id": "img030",
+      "class_name": "poivron",
+      "augmentation": "dilation"
+    },
+    {
+      "image_id": "img030",
+      "class_name": "poivron",
+      "augmentation": "blur"
+    },
+    {
+      "image_id": "img032",
+      "class_name": "pomme",
+      "augmentation": "original"
+    },
+    {
+      "image_id": "img032",
+      "class_name": "pomme",
+      "augmentation": "brightness_0.8"
+    },
+    {
+      "image_id": "img032",
+      "class_name": "pomme",
+      "augmentation": "brightness_1.2"
+    },
+    {
+      "image_id": "img032",
+      "class_name": "pomme",
+      "augmentation": "saturation_0.75"
+    },
+    {
+      "image_id": "img032",
+      "class_name": "pomme",
+      "augmentation": "saturation_1.25"
+    },
+    {
+      "image_id": "img032",
+      "class_name": "pomme",
+      "augmentation": "erosion"
+    },
+    {
+      "image_id": "img032",
+      "class_name": "pomme",
+      "augmentation": "dilation"
+    },
+    {
+      "image_id": "img032",
+      "class_name": "pomme",
+      "augmentation": "blur"
+    },
+    {
+      "image_id": "img032",
+      "class_name": "autre",
+      "augmentation": "original"
+    },
+    {
+      "image_id": "img032",
+      "class_name": "autre",
+      "augmentation": "brightness_0.8"
+    },
+    {
+      "image_id": "img032",
+      "class_name": "autre",
+      "augmentation": "brightness_1.2"
+    },
+    {
+      "image_id": "img032",
+      "class_name": "autre",
+      "augmentation": "saturation_0.75"
+    },
+    {
+      "image_id": "img032",
+      "class_name": "autre",
+      "augmentation": "saturation_1.25"
+    },
+    {
+      "image_id": "img032",
+      "class_name": "autre",
+      "augmentation": "erosion"
+    },
+    {
+      "image_id": "img032",
+      "class_name": "autre",
+      "augmentation": "dilation"
+    },
+    {
+      "image_id": "img032",
+      "class_name": "autre",
+      "augmentation": "blur"
+    },
+    {
+      "image_id": "img032",
+      "class_name": "autre",
+      "augmentation": "original"
+    },
+    {
+      "image_id": "img032",
+      "class_name": "autre",
+      "augmentation": "brightness_0.8"
+    },
+    {
+      "image_id": "img032",
+      "class_name": "autre",
+      "augmentation": "brightness_1.2"
+    },
+    {
+      "image_id": "img032",
+      "class_name": "autre",
+      "augmentation": "saturation_0.75"
+    },
+    {
+      "image_id": "img032",
+      "class_name": "autre",
+      "augmentation": "saturation_1.25"
+    },
+    {
+      "image_id": "img032",
+      "class_name": "autre",
+      "augmentation": "erosion"
+    },
+    {
+      "image_id": "img032",
+      "class_name": "autre",
+      "augmentation": "dilation"
+    },
+    {
+      "image_id": "img032",
+      "class_name": "autre",
+      "augmentation": "blur"
+    },
+    {
+      "image_id": "img046",
+      "class_name": "poivron",
+      "augmentation": "original"
+    },
+    {
+      "image_id": "img046",
+      "class_name": "poivron",
+      "augmentation": "brightness_0.8"
+    },
+    {
+      "image_id": "img046",
+      "class_name": "poivron",
+      "augmentation": "brightness_1.2"
+    },
+    {
+      "image_id": "img046",
+      "class_name": "poivron",
+      "augmentation": "saturation_0.75"
+    },
+    {
+      "image_id": "img046",
+      "class_name": "poivron",
+      "augmentation": "saturation_1.25"
+    },
+    {
+      "image_id": "img046",
+      "class_name": "poivron",
+      "augmentation": "erosion"
+    },
+    {
+      "image_id": "img046",
+      "class_name": "poivron",
+      "augmentation": "dilation"
+    },
+    {
+      "image_id": "img046",
+      "class_name": "poivron",
+      "augmentation": "blur"
+    },
+    {
+      "image_id": "img046",
+      "class_name": "poivron",
+      "augmentation": "original"
+    },
+    {
+      "image_id": "img046",
+      "class_name": "poivron",
+      "augmentation": "brightness_0.8"
+    },
+    {
+      "image_id": "img046",
+      "class_name": "poivron",
+      "augmentation": "brightness_1.2"
+    },
+    {
+      "image_id": "img046",
+      "class_name": "poivron",
+      "augmentation": "saturation_0.75"
+    },
+    {
+      "image_id": "img046",
+      "class_name": "poivron",
+      "augmentation": "saturation_1.25"
+    },
+    {
+      "image_id": "img046",
+      "class_name": "poivron",
+      "augmentation": "erosion"
+    },
+    {
+      "image_id": "img046",
+      "class_name": "poivron",
+      "augmentation": "dilation"
+    },
+    {
+      "image_id": "img046",
+      "class_name": "poivron",
+      "augmentation": "blur"
+    },
+    {
+      "image_id": "img046",
+      "class_name": "poivron",
+      "augmentation": "original"
+    },
+    {
+      "image_id": "img046",
+      "class_name": "poivron",
+      "augmentation": "brightness_0.8"
+    },
+    {
+      "image_id": "img046",
+      "class_name": "poivron",
+      "augmentation": "brightness_1.2"
+    },
+    {
+      "image_id": "img046",
+      "class_name": "poivron",
+      "augmentation": "saturation_0.75"
+    },
+    {
+      "image_id": "img046",
+      "class_name": "poivron",
+      "augmentation": "saturation_1.25"
+    },
+    {
+      "image_id": "img046",
+      "class_name": "poivron",
+      "augmentation": "erosion"
+    },
+    {
+      "image_id": "img046",
+      "class_name": "poivron",
+      "augmentation": "dilation"
+    },
+    {
+      "image_id": "img046",
+      "class_name": "poivron",
+      "augmentation": "blur"
+    },
+    {
+      "image_id": "img046",
+      "class_name": "poivron",
+      "augmentation": "original"
+    },
+    {
+      "image_id": "img046",
+      "class_name": "poivron",
+      "augmentation": "brightness_0.8"
+    },
+    {
+      "image_id": "img046",
+      "class_name": "poivron",
+      "augmentation": "brightness_1.2"
+    },
+    {
+      "image_id": "img046",
+      "class_name": "poivron",
+      "augmentation": "saturation_0.75"
+    },
+    {
+      "image_id": "img046",
+      "class_name": "poivron",
+      "augmentation": "saturation_1.25"
+    },
+    {
+      "image_id": "img046",
+      "class_name": "poivron",
+      "augmentation": "erosion"
+    },
+    {
+      "image_id": "img046",
+      "class_name": "poivron",
+      "augmentation": "dilation"
+    },
+    {
+      "image_id": "img046",
+      "class_name": "poivron",
+      "augmentation": "blur"
+    },
+    {
+      "image_id": "img046",
+      "class_name": "poivron",
+      "augmentation": "original"
+    },
+    {
+      "image_id": "img046",
+      "class_name": "poivron",
+      "augmentation": "brightness_0.8"
+    },
+    {
+      "image_id": "img046",
+      "class_name": "poivron",
+      "augmentation": "brightness_1.2"
+    },
+    {
+      "image_id": "img046",
+      "class_name": "poivron",
+      "augmentation": "saturation_0.75"
+    },
+    {
+      "image_id": "img046",
+      "class_name": "poivron",
+      "augmentation": "saturation_1.25"
+    },
+    {
+      "image_id": "img046",
+      "class_name": "poivron",
+      "augmentation": "erosion"
+    },
+    {
+      "image_id": "img046",
+      "class_name": "poivron",
+      "augmentation": "dilation"
+    },
+    {
+      "image_id": "img046",
+      "class_name": "poivron",
+      "augmentation": "blur"
+    },
+    {
+      "image_id": "img046",
+      "class_name": "poivron",
+      "augmentation": "original"
+    },
+    {
+      "image_id": "img046",
+      "class_name": "poivron",
+      "augmentation": "brightness_0.8"
+    },
+    {
+      "image_id": "img046",
+      "class_name": "poivron",
+      "augmentation": "brightness_1.2"
+    },
+    {
+      "image_id": "img046",
+      "class_name": "poivron",
+      "augmentation": "saturation_0.75"
+    },
+    {
+      "image_id": "img046",
+      "class_name": "poivron",
+      "augmentation": "saturation_1.25"
+    },
+    {
+      "image_id": "img046",
+      "class_name": "poivron",
+      "augmentation": "erosion"
+    },
+    {
+      "image_id": "img046",
+      "class_name": "poivron",
+      "augmentation": "dilation"
+    },
+    {
+      "image_id": "img046",
+      "class_name": "poivron",
+      "augmentation": "blur"
+    },
+    {
+      "image_id": "img046",
+      "class_name": "poivron",
+      "augmentation": "original"
+    },
+    {
+      "image_id": "img046",
+      "class_name": "poivron",
+      "augmentation": "brightness_0.8"
+    },
+    {
+      "image_id": "img046",
+      "class_name": "poivron",
+      "augmentation": "brightness_1.2"
+    },
+    {
+      "image_id": "img046",
+      "class_name": "poivron",
+      "augmentation": "saturation_0.75"
+    },
+    {
+      "image_id": "img046",
+      "class_name": "poivron",
+      "augmentation": "saturation_1.25"
+    },
+    {
+      "image_id": "img046",
+      "class_name": "poivron",
+      "augmentation": "erosion"
+    },
+    {
+      "image_id": "img046",
+      "class_name": "poivron",
+      "augmentation": "dilation"
+    },
+    {
+      "image_id": "img046",
+      "class_name": "poivron",
+      "augmentation": "blur"
+    },
+    {
+      "image_id": "img046",
+      "class_name": "poivron",
+      "augmentation": "original"
+    },
+    {
+      "image_id": "img046",
+      "class_name": "poivron",
+      "augmentation": "brightness_0.8"
+    },
+    {
+      "image_id": "img046",
+      "class_name": "poivron",
+      "augmentation": "brightness_1.2"
+    },
+    {
+      "image_id": "img046",
+      "class_name": "poivron",
+      "augmentation": "saturation_0.75"
+    },
+    {
+      "image_id": "img046",
+      "class_name": "poivron",
+      "augmentation": "saturation_1.25"
+    },
+    {
+      "image_id": "img046",
+      "class_name": "poivron",
+      "augmentation": "erosion"
+    },
+    {
+      "image_id": "img046",
+      "class_name": "poivron",
+      "augmentation": "dilation"
+    },
+    {
+      "image_id": "img046",
+      "class_name": "poivron",
+      "augmentation": "blur"
+    },
+    {
+      "image_id": "img046",
+      "class_name": "poivron",
+      "augmentation": "original"
+    },
+    {
+      "image_id": "img046",
+      "class_name": "poivron",
+      "augmentation": "brightness_0.8"
+    },
+    {
+      "image_id": "img046",
+      "class_name": "poivron",
+      "augmentation": "brightness_1.2"
+    },
+    {
+      "image_id": "img046",
+      "class_name": "poivron",
+      "augmentation": "saturation_0.75"
+    },
+    {
+      "image_id": "img046",
+      "class_name": "poivron",
+      "augmentation": "saturation_1.25"
+    },
+    {
+      "image_id": "img046",
+      "class_name": "poivron",
+      "augmentation": "erosion"
+    },
+    {
+      "image_id": "img046",
+      "class_name": "poivron",
+      "augmentation": "dilation"
+    },
+    {
+      "image_id": "img046",
+      "class_name": "poivron",
+      "augmentation": "blur"
+    },
+    {
+      "image_id": "img046",
+      "class_name": "poivron",
+      "augmentation": "original"
+    },
+    {
+      "image_id": "img046",
+      "class_name": "poivron",
+      "augmentation": "brightness_0.8"
+    },
+    {
+      "image_id": "img046",
+      "class_name": "poivron",
+      "augmentation": "brightness_1.2"
+    },
+    {
+      "image_id": "img046",
+      "class_name": "poivron",
+      "augmentation": "saturation_0.75"
+    },
+    {
+      "image_id": "img046",
+      "class_name": "poivron",
+      "augmentation": "saturation_1.25"
+    },
+    {
+      "image_id": "img046",
+      "class_name": "poivron",
+      "augmentation": "erosion"
+    },
+    {
+      "image_id": "img046",
+      "class_name": "poivron",
+      "augmentation": "dilation"
+    },
+    {
+      "image_id": "img046",
+      "class_name": "poivron",
+      "augmentation": "blur"
+    },
+    {
+      "image_id": "img046",
+      "class_name": "poivron",
+      "augmentation": "original"
+    },
+    {
+      "image_id": "img046",
+      "class_name": "poivron",
+      "augmentation": "brightness_0.8"
+    },
+    {
+      "image_id": "img046",
+      "class_name": "poivron",
+      "augmentation": "brightness_1.2"
+    },
+    {
+      "image_id": "img046",
+      "class_name": "poivron",
+      "augmentation": "saturation_0.75"
+    },
+    {
+      "image_id": "img046",
+      "class_name": "poivron",
+      "augmentation": "saturation_1.25"
+    },
+    {
+      "image_id": "img046",
+      "class_name": "poivron",
+      "augmentation": "erosion"
+    },
+    {
+      "image_id": "img046",
+      "class_name": "poivron",
+      "augmentation": "dilation"
+    },
+    {
+      "image_id": "img046",
+      "class_name": "poivron",
+      "augmentation": "blur"
+    },
+    {
+      "image_id": "img046",
+      "class_name": "poivron",
+      "augmentation": "original"
+    },
+    {
+      "image_id": "img046",
+      "class_name": "poivron",
+      "augmentation": "brightness_0.8"
+    },
+    {
+      "image_id": "img046",
+      "class_name": "poivron",
+      "augmentation": "brightness_1.2"
+    },
+    {
+      "image_id": "img046",
+      "class_name": "poivron",
+      "augmentation": "saturation_0.75"
+    },
+    {
+      "image_id": "img046",
+      "class_name": "poivron",
+      "augmentation": "saturation_1.25"
+    },
+    {
+      "image_id": "img046",
+      "class_name": "poivron",
+      "augmentation": "erosion"
+    },
+    {
+      "image_id": "img046",
+      "class_name": "poivron",
+      "augmentation": "dilation"
+    },
+    {
+      "image_id": "img046",
+      "class_name": "poivron",
+      "augmentation": "blur"
+    },
+    {
+      "image_id": "img046",
+      "class_name": "poivron",
+      "augmentation": "original"
+    },
+    {
+      "image_id": "img046",
+      "class_name": "poivron",
+      "augmentation": "brightness_0.8"
+    },
+    {
+      "image_id": "img046",
+      "class_name": "poivron",
+      "augmentation": "brightness_1.2"
+    },
+    {
+      "image_id": "img046",
+      "class_name": "poivron",
+      "augmentation": "saturation_0.75"
+    },
+    {
+      "image_id": "img046",
+      "class_name": "poivron",
+      "augmentation": "saturation_1.25"
+    },
+    {
+      "image_id": "img046",
+      "class_name": "poivron",
+      "augmentation": "erosion"
+    },
+    {
+      "image_id": "img046",
+      "class_name": "poivron",
+      "augmentation": "dilation"
+    },
+    {
+      "image_id": "img046",
+      "class_name": "poivron",
+      "augmentation": "blur"
+    },
+    {
+      "image_id": "img046",
+      "class_name": "poivron",
+      "augmentation": "original"
+    },
+    {
+      "image_id": "img046",
+      "class_name": "poivron",
+      "augmentation": "brightness_0.8"
+    },
+    {
+      "image_id": "img046",
+      "class_name": "poivron",
+      "augmentation": "brightness_1.2"
+    },
+    {
+      "image_id": "img046",
+      "class_name": "poivron",
+      "augmentation": "saturation_0.75"
+    },
+    {
+      "image_id": "img046",
+      "class_name": "poivron",
+      "augmentation": "saturation_1.25"
+    },
+    {
+      "image_id": "img046",
+      "class_name": "poivron",
+      "augmentation": "erosion"
+    },
+    {
+      "image_id": "img046",
+      "class_name": "poivron",
+      "augmentation": "dilation"
+    },
+    {
+      "image_id": "img046",
+      "class_name": "poivron",
+      "augmentation": "blur"
+    },
+    {
+      "image_id": "img046",
+      "class_name": "poivron",
+      "augmentation": "original"
+    },
+    {
+      "image_id": "img046",
+      "class_name": "poivron",
+      "augmentation": "brightness_0.8"
+    },
+    {
+      "image_id": "img046",
+      "class_name": "poivron",
+      "augmentation": "brightness_1.2"
+    },
+    {
+      "image_id": "img046",
+      "class_name": "poivron",
+      "augmentation": "saturation_0.75"
+    },
+    {
+      "image_id": "img046",
+      "class_name": "poivron",
+      "augmentation": "saturation_1.25"
+    },
+    {
+      "image_id": "img046",
+      "class_name": "poivron",
+      "augmentation": "erosion"
+    },
+    {
+      "image_id": "img046",
+      "class_name": "poivron",
+      "augmentation": "dilation"
+    },
+    {
+      "image_id": "img046",
+      "class_name": "poivron",
+      "augmentation": "blur"
+    },
+    {
+      "image_id": "img046",
+      "class_name": "poivron",
+      "augmentation": "original"
+    },
+    {
+      "image_id": "img046",
+      "class_name": "poivron",
+      "augmentation": "brightness_0.8"
+    },
+    {
+      "image_id": "img046",
+      "class_name": "poivron",
+      "augmentation": "brightness_1.2"
+    },
+    {
+      "image_id": "img046",
+      "class_name": "poivron",
+      "augmentation": "saturation_0.75"
+    },
+    {
+      "image_id": "img046",
+      "class_name": "poivron",
+      "augmentation": "saturation_1.25"
+    },
+    {
+      "image_id": "img046",
+      "class_name": "poivron",
+      "augmentation": "erosion"
+    },
+    {
+      "image_id": "img046",
+      "class_name": "poivron",
+      "augmentation": "dilation"
+    },
+    {
+      "image_id": "img046",
+      "class_name": "poivron",
+      "augmentation": "blur"
+    },
+    {
+      "image_id": "img046",
+      "class_name": "poivron",
+      "augmentation": "original"
+    },
+    {
+      "image_id": "img046",
+      "class_name": "poivron",
+      "augmentation": "brightness_0.8"
+    },
+    {
+      "image_id": "img046",
+      "class_name": "poivron",
+      "augmentation": "brightness_1.2"
+    },
+    {
+      "image_id": "img046",
+      "class_name": "poivron",
+      "augmentation": "saturation_0.75"
+    },
+    {
+      "image_id": "img046",
+      "class_name": "poivron",
+      "augmentation": "saturation_1.25"
+    },
+    {
+      "image_id": "img046",
+      "class_name": "poivron",
+      "augmentation": "erosion"
+    },
+    {
+      "image_id": "img046",
+      "class_name": "poivron",
+      "augmentation": "dilation"
+    },
+    {
+      "image_id": "img046",
+      "class_name": "poivron",
+      "augmentation": "blur"
+    },
+    {
+      "image_id": "img046",
+      "class_name": "poivron",
+      "augmentation": "original"
+    },
+    {
+      "image_id": "img046",
+      "class_name": "poivron",
+      "augmentation": "brightness_0.8"
+    },
+    {
+      "image_id": "img046",
+      "class_name": "poivron",
+      "augmentation": "brightness_1.2"
+    },
+    {
+      "image_id": "img046",
+      "class_name": "poivron",
+      "augmentation": "saturation_0.75"
+    },
+    {
+      "image_id": "img046",
+      "class_name": "poivron",
+      "augmentation": "saturation_1.25"
+    },
+    {
+      "image_id": "img046",
+      "class_name": "poivron",
+      "augmentation": "erosion"
+    },
+    {
+      "image_id": "img046",
+      "class_name": "poivron",
+      "augmentation": "dilation"
+    },
+    {
+      "image_id": "img046",
+      "class_name": "poivron",
+      "augmentation": "blur"
+    },
+    {
+      "image_id": "img046",
+      "class_name": "poivron",
+      "augmentation": "original"
+    },
+    {
+      "image_id": "img046",
+      "class_name": "poivron",
+      "augmentation": "brightness_0.8"
+    },
+    {
+      "image_id": "img046",
+      "class_name": "poivron",
+      "augmentation": "brightness_1.2"
+    },
+    {
+      "image_id": "img046",
+      "class_name": "poivron",
+      "augmentation": "saturation_0.75"
+    },
+    {
+      "image_id": "img046",
+      "class_name": "poivron",
+      "augmentation": "saturation_1.25"
+    },
+    {
+      "image_id": "img046",
+      "class_name": "poivron",
+      "augmentation": "erosion"
+    },
+    {
+      "image_id": "img046",
+      "class_name": "poivron",
+      "augmentation": "dilation"
+    },
+    {
+      "image_id": "img046",
+      "class_name": "poivron",
+      "augmentation": "blur"
+    },
+    {
+      "image_id": "img046",
+      "class_name": "poivron",
+      "augmentation": "original"
+    },
+    {
+      "image_id": "img046",
+      "class_name": "poivron",
+      "augmentation": "brightness_0.8"
+    },
+    {
+      "image_id": "img046",
+      "class_name": "poivron",
+      "augmentation": "brightness_1.2"
+    },
+    {
+      "image_id": "img046",
+      "class_name": "poivron",
+      "augmentation": "saturation_0.75"
+    },
+    {
+      "image_id": "img046",
+      "class_name": "poivron",
+      "augmentation": "saturation_1.25"
+    },
+    {
+      "image_id": "img046",
+      "class_name": "poivron",
+      "augmentation": "erosion"
+    },
+    {
+      "image_id": "img046",
+      "class_name": "poivron",
+      "augmentation": "dilation"
+    },
+    {
+      "image_id": "img046",
+      "class_name": "poivron",
+      "augmentation": "blur"
+    },
+    {
+      "image_id": "img046",
+      "class_name": "poivron",
+      "augmentation": "original"
+    },
+    {
+      "image_id": "img046",
+      "class_name": "poivron",
+      "augmentation": "brightness_0.8"
+    },
+    {
+      "image_id": "img046",
+      "class_name": "poivron",
+      "augmentation": "brightness_1.2"
+    },
+    {
+      "image_id": "img046",
+      "class_name": "poivron",
+      "augmentation": "saturation_0.75"
+    },
+    {
+      "image_id": "img046",
+      "class_name": "poivron",
+      "augmentation": "saturation_1.25"
+    },
+    {
+      "image_id": "img046",
+      "class_name": "poivron",
+      "augmentation": "erosion"
+    },
+    {
+      "image_id": "img046",
+      "class_name": "poivron",
+      "augmentation": "dilation"
+    },
+    {
+      "image_id": "img046",
+      "class_name": "poivron",
+      "augmentation": "blur"
+    },
+    {
+      "image_id": "img046",
+      "class_name": "poivron",
+      "augmentation": "original"
+    },
+    {
+      "image_id": "img046",
+      "class_name": "poivron",
+      "augmentation": "brightness_0.8"
+    },
+    {
+      "image_id": "img046",
+      "class_name": "poivron",
+      "augmentation": "brightness_1.2"
+    },
+    {
+      "image_id": "img046",
+      "class_name": "poivron",
+      "augmentation": "saturation_0.75"
+    },
+    {
+      "image_id": "img046",
+      "class_name": "poivron",
+      "augmentation": "saturation_1.25"
+    },
+    {
+      "image_id": "img046",
+      "class_name": "poivron",
+      "augmentation": "erosion"
+    },
+    {
+      "image_id": "img046",
+      "class_name": "poivron",
+      "augmentation": "dilation"
+    },
+    {
+      "image_id": "img046",
+      "class_name": "poivron",
+      "augmentation": "blur"
+    },
+    {
+      "image_id": "img046",
+      "class_name": "poivron",
+      "augmentation": "original"
+    },
+    {
+      "image_id": "img046",
+      "class_name": "poivron",
+      "augmentation": "brightness_0.8"
+    },
+    {
+      "image_id": "img046",
+      "class_name": "poivron",
+      "augmentation": "brightness_1.2"
+    },
+    {
+      "image_id": "img046",
+      "class_name": "poivron",
+      "augmentation": "saturation_0.75"
+    },
+    {
+      "image_id": "img046",
+      "class_name": "poivron",
+      "augmentation": "saturation_1.25"
+    },
+    {
+      "image_id": "img046",
+      "class_name": "poivron",
+      "augmentation": "erosion"
+    },
+    {
+      "image_id": "img046",
+      "class_name": "poivron",
+      "augmentation": "dilation"
+    },
+    {
+      "image_id": "img046",
+      "class_name": "poivron",
+      "augmentation": "blur"
+    },
+    {
+      "image_id": "img046",
+      "class_name": "poivron",
+      "augmentation": "original"
+    },
+    {
+      "image_id": "img046",
+      "class_name": "poivron",
+      "augmentation": "brightness_0.8"
+    },
+    {
+      "image_id": "img046",
+      "class_name": "poivron",
+      "augmentation": "brightness_1.2"
+    },
+    {
+      "image_id": "img046",
+      "class_name": "poivron",
+      "augmentation": "saturation_0.75"
+    },
+    {
+      "image_id": "img046",
+      "class_name": "poivron",
+      "augmentation": "saturation_1.25"
+    },
+    {
+      "image_id": "img046",
+      "class_name": "poivron",
+      "augmentation": "erosion"
+    },
+    {
+      "image_id": "img046",
+      "class_name": "poivron",
+      "augmentation": "dilation"
+    },
+    {
+      "image_id": "img046",
+      "class_name": "poivron",
+      "augmentation": "blur"
+    },
+    {
+      "image_id": "img046",
+      "class_name": "poivron",
+      "augmentation": "original"
+    },
+    {
+      "image_id": "img046",
+      "class_name": "poivron",
+      "augmentation": "brightness_0.8"
+    },
+    {
+      "image_id": "img046",
+      "class_name": "poivron",
+      "augmentation": "brightness_1.2"
+    },
+    {
+      "image_id": "img046",
+      "class_name": "poivron",
+      "augmentation": "saturation_0.75"
+    },
+    {
+      "image_id": "img046",
+      "class_name": "poivron",
+      "augmentation": "saturation_1.25"
+    },
+    {
+      "image_id": "img046",
+      "class_name": "poivron",
+      "augmentation": "erosion"
+    },
+    {
+      "image_id": "img046",
+      "class_name": "poivron",
+      "augmentation": "dilation"
+    },
+    {
+      "image_id": "img046",
+      "class_name": "poivron",
+      "augmentation": "blur"
+    },
+    {
+      "image_id": "img046",
+      "class_name": "poivron",
+      "augmentation": "original"
+    },
+    {
+      "image_id": "img046",
+      "class_name": "poivron",
+      "augmentation": "brightness_0.8"
+    },
+    {
+      "image_id": "img046",
+      "class_name": "poivron",
+      "augmentation": "brightness_1.2"
+    },
+    {
+      "image_id": "img046",
+      "class_name": "poivron",
+      "augmentation": "saturation_0.75"
+    },
+    {
+      "image_id": "img046",
+      "class_name": "poivron",
+      "augmentation": "saturation_1.25"
+    },
+    {
+      "image_id": "img046",
+      "class_name": "poivron",
+      "augmentation": "erosion"
+    },
+    {
+      "image_id": "img046",
+      "class_name": "poivron",
+      "augmentation": "dilation"
+    },
+    {
+      "image_id": "img046",
+      "class_name": "poivron",
+      "augmentation": "blur"
+    },
+    {
+      "image_id": "img046",
+      "class_name": "poivron",
+      "augmentation": "original"
+    },
+    {
+      "image_id": "img046",
+      "class_name": "poivron",
+      "augmentation": "brightness_0.8"
+    },
+    {
+      "image_id": "img046",
+      "class_name": "poivron",
+      "augmentation": "brightness_1.2"
+    },
+    {
+      "image_id": "img046",
+      "class_name": "poivron",
+      "augmentation": "saturation_0.75"
+    },
+    {
+      "image_id": "img046",
+      "class_name": "poivron",
+      "augmentation": "saturation_1.25"
+    },
+    {
+      "image_id": "img046",
+      "class_name": "poivron",
+      "augmentation": "erosion"
+    },
+    {
+      "image_id": "img046",
+      "class_name": "poivron",
+      "augmentation": "dilation"
+    },
+    {
+      "image_id": "img046",
+      "class_name": "poivron",
+      "augmentation": "blur"
+    },
+    {
+      "image_id": "img046",
+      "class_name": "poivron",
+      "augmentation": "original"
+    },
+    {
+      "image_id": "img046",
+      "class_name": "poivron",
+      "augmentation": "brightness_0.8"
+    },
+    {
+      "image_id": "img046",
+      "class_name": "poivron",
+      "augmentation": "brightness_1.2"
+    },
+    {
+      "image_id": "img046",
+      "class_name": "poivron",
+      "augmentation": "saturation_0.75"
+    },
+    {
+      "image_id": "img046",
+      "class_name": "poivron",
+      "augmentation": "saturation_1.25"
+    },
+    {
+      "image_id": "img046",
+      "class_name": "poivron",
+      "augmentation": "erosion"
+    },
+    {
+      "image_id": "img046",
+      "class_name": "poivron",
+      "augmentation": "dilation"
+    },
+    {
+      "image_id": "img046",
+      "class_name": "poivron",
+      "augmentation": "blur"
+    },
+    {
+      "image_id": "ext001",
+      "class_name": "pomme",
+      "augmentation": "original"
+    },
+    {
+      "image_id": "ext001",
+      "class_name": "pomme",
+      "augmentation": "brightness_0.8"
+    },
+    {
+      "image_id": "ext001",
+      "class_name": "pomme",
+      "augmentation": "brightness_1.2"
+    },
+    {
+      "image_id": "ext001",
+      "class_name": "pomme",
+      "augmentation": "saturation_0.75"
+    },
+    {
+      "image_id": "ext001",
+      "class_name": "pomme",
+      "augmentation": "saturation_1.25"
+    },
+    {
+      "image_id": "ext001",
+      "class_name": "pomme",
+      "augmentation": "erosion"
+    },
+    {
+      "image_id": "ext001",
+      "class_name": "pomme",
+      "augmentation": "dilation"
+    },
+    {
+      "image_id": "ext001",
+      "class_name": "pomme",
+      "augmentation": "blur"
+    },
+    {
+      "image_id": "ext001",
+      "class_name": "pomme",
+      "augmentation": "original"
+    },
+    {
+      "image_id": "ext001",
+      "class_name": "pomme",
+      "augmentation": "brightness_0.8"
+    },
+    {
+      "image_id": "ext001",
+      "class_name": "pomme",
+      "augmentation": "brightness_1.2"
+    },
+    {
+      "image_id": "ext001",
+      "class_name": "pomme",
+      "augmentation": "saturation_0.75"
+    },
+    {
+      "image_id": "ext001",
+      "class_name": "pomme",
+      "augmentation": "saturation_1.25"
+    },
+    {
+      "image_id": "ext001",
+      "class_name": "pomme",
+      "augmentation": "erosion"
+    },
+    {
+      "image_id": "ext001",
+      "class_name": "pomme",
+      "augmentation": "dilation"
+    },
+    {
+      "image_id": "ext001",
+      "class_name": "pomme",
+      "augmentation": "blur"
+    },
+    {
+      "image_id": "ext001",
+      "class_name": "pomme",
+      "augmentation": "original"
+    },
+    {
+      "image_id": "ext001",
+      "class_name": "pomme",
+      "augmentation": "brightness_0.8"
+    },
+    {
+      "image_id": "ext001",
+      "class_name": "pomme",
+      "augmentation": "brightness_1.2"
+    },
+    {
+      "image_id": "ext001",
+      "class_name": "pomme",
+      "augmentation": "saturation_0.75"
+    },
+    {
+      "image_id": "ext001",
+      "class_name": "pomme",
+      "augmentation": "saturation_1.25"
+    },
+    {
+      "image_id": "ext001",
+      "class_name": "pomme",
+      "augmentation": "erosion"
+    },
+    {
+      "image_id": "ext001",
+      "class_name": "pomme",
+      "augmentation": "dilation"
+    },
+    {
+      "image_id": "ext001",
+      "class_name": "pomme",
+      "augmentation": "blur"
+    },
+    {
+      "image_id": "ext003",
+      "class_name": "pomme",
+      "augmentation": "original"
+    },
+    {
+      "image_id": "ext003",
+      "class_name": "pomme",
+      "augmentation": "brightness_0.8"
+    },
+    {
+      "image_id": "ext003",
+      "class_name": "pomme",
+      "augmentation": "brightness_1.2"
+    },
+    {
+      "image_id": "ext003",
+      "class_name": "pomme",
+      "augmentation": "saturation_0.75"
+    },
+    {
+      "image_id": "ext003",
+      "class_name": "pomme",
+      "augmentation": "saturation_1.25"
+    },
+    {
+      "image_id": "ext003",
+      "class_name": "pomme",
+      "augmentation": "erosion"
+    },
+    {
+      "image_id": "ext003",
+      "class_name": "pomme",
+      "augmentation": "dilation"
+    },
+    {
+      "image_id": "ext003",
+      "class_name": "pomme",
+      "augmentation": "blur"
+    },
+    {
+      "image_id": "ext003",
+      "class_name": "pomme",
+      "augmentation": "original"
+    },
+    {
+      "image_id": "ext003",
+      "class_name": "pomme",
+      "augmentation": "brightness_0.8"
+    },
+    {
+      "image_id": "ext003",
+      "class_name": "pomme",
+      "augmentation": "brightness_1.2"
+    },
+    {
+      "image_id": "ext003",
+      "class_name": "pomme",
+      "augmentation": "saturation_0.75"
+    },
+    {
+      "image_id": "ext003",
+      "class_name": "pomme",
+      "augmentation": "saturation_1.25"
+    },
+    {
+      "image_id": "ext003",
+      "class_name": "pomme",
+      "augmentation": "erosion"
+    },
+    {
+      "image_id": "ext003",
+      "class_name": "pomme",
+      "augmentation": "dilation"
+    },
+    {
+      "image_id": "ext003",
+      "class_name": "pomme",
+      "augmentation": "blur"
+    },
+    {
+      "image_id": "ext003",
+      "class_name": "pomme",
+      "augmentation": "original"
+    },
+    {
+      "image_id": "ext003",
+      "class_name": "pomme",
+      "augmentation": "brightness_0.8"
+    },
+    {
+      "image_id": "ext003",
+      "class_name": "pomme",
+      "augmentation": "brightness_1.2"
+    },
+    {
+      "image_id": "ext003",
+      "class_name": "pomme",
+      "augmentation": "saturation_0.75"
+    },
+    {
+      "image_id": "ext003",
+      "class_name": "pomme",
+      "augmentation": "saturation_1.25"
+    },
+    {
+      "image_id": "ext003",
+      "class_name": "pomme",
+      "augmentation": "erosion"
+    },
+    {
+      "image_id": "ext003",
+      "class_name": "pomme",
+      "augmentation": "dilation"
+    },
+    {
+      "image_id": "ext003",
+      "class_name": "pomme",
+      "augmentation": "blur"
+    },
+    {
+      "image_id": "ext003",
+      "class_name": "pomme",
+      "augmentation": "original"
+    },
+    {
+      "image_id": "ext003",
+      "class_name": "pomme",
+      "augmentation": "brightness_0.8"
+    },
+    {
+      "image_id": "ext003",
+      "class_name": "pomme",
+      "augmentation": "brightness_1.2"
+    },
+    {
+      "image_id": "ext003",
+      "class_name": "pomme",
+      "augmentation": "saturation_0.75"
+    },
+    {
+      "image_id": "ext003",
+      "class_name": "pomme",
+      "augmentation": "saturation_1.25"
+    },
+    {
+      "image_id": "ext003",
+      "class_name": "pomme",
+      "augmentation": "erosion"
+    },
+    {
+      "image_id": "ext003",
+      "class_name": "pomme",
+      "augmentation": "dilation"
+    },
+    {
+      "image_id": "ext003",
+      "class_name": "pomme",
+      "augmentation": "blur"
+    },
+    {
+      "image_id": "ext003",
+      "class_name": "pomme",
+      "augmentation": "original"
+    },
+    {
+      "image_id": "ext003",
+      "class_name": "pomme",
+      "augmentation": "brightness_0.8"
+    },
+    {
+      "image_id": "ext003",
+      "class_name": "pomme",
+      "augmentation": "brightness_1.2"
+    },
+    {
+      "image_id": "ext003",
+      "class_name": "pomme",
+      "augmentation": "saturation_0.75"
+    },
+    {
+      "image_id": "ext003",
+      "class_name": "pomme",
+      "augmentation": "saturation_1.25"
+    },
+    {
+      "image_id": "ext003",
+      "class_name": "pomme",
+      "augmentation": "erosion"
+    },
+    {
+      "image_id": "ext003",
+      "class_name": "pomme",
+      "augmentation": "dilation"
+    },
+    {
+      "image_id": "ext003",
+      "class_name": "pomme",
+      "augmentation": "blur"
+    },
+    {
+      "image_id": "ext003",
+      "class_name": "pomme",
+      "augmentation": "original"
+    },
+    {
+      "image_id": "ext003",
+      "class_name": "pomme",
+      "augmentation": "brightness_0.8"
+    },
+    {
+      "image_id": "ext003",
+      "class_name": "pomme",
+      "augmentation": "brightness_1.2"
+    },
+    {
+      "image_id": "ext003",
+      "class_name": "pomme",
+      "augmentation": "saturation_0.75"
+    },
+    {
+      "image_id": "ext003",
+      "class_name": "pomme",
+      "augmentation": "saturation_1.25"
+    },
+    {
+      "image_id": "ext003",
+      "class_name": "pomme",
+      "augmentation": "erosion"
+    },
+    {
+      "image_id": "ext003",
+      "class_name": "pomme",
+      "augmentation": "dilation"
+    },
+    {
+      "image_id": "ext003",
+      "class_name": "pomme",
+      "augmentation": "blur"
+    },
+    {
+      "image_id": "ext010",
+      "class_name": "banane",
+      "augmentation": "original"
+    },
+    {
+      "image_id": "ext010",
+      "class_name": "banane",
+      "augmentation": "brightness_0.8"
+    },
+    {
+      "image_id": "ext010",
+      "class_name": "banane",
+      "augmentation": "brightness_1.2"
+    },
+    {
+      "image_id": "ext010",
+      "class_name": "banane",
+      "augmentation": "saturation_0.75"
+    },
+    {
+      "image_id": "ext010",
+      "class_name": "banane",
+      "augmentation": "saturation_1.25"
+    },
+    {
+      "image_id": "ext010",
+      "class_name": "banane",
+      "augmentation": "erosion"
+    },
+    {
+      "image_id": "ext010",
+      "class_name": "banane",
+      "augmentation": "dilation"
+    },
+    {
+      "image_id": "ext010",
+      "class_name": "banane",
+      "augmentation": "blur"
+    },
+    {
+      "image_id": "ext014",
+      "class_name": "banane",
+      "augmentation": "original"
+    },
+    {
+      "image_id": "ext014",
+      "class_name": "banane",
+      "augmentation": "brightness_0.8"
+    },
+    {
+      "image_id": "ext014",
+      "class_name": "banane",
+      "augmentation": "brightness_1.2"
+    },
+    {
+      "image_id": "ext014",
+      "class_name": "banane",
+      "augmentation": "saturation_0.75"
+    },
+    {
+      "image_id": "ext014",
+      "class_name": "banane",
+      "augmentation": "saturation_1.25"
+    },
+    {
+      "image_id": "ext014",
+      "class_name": "banane",
+      "augmentation": "erosion"
+    },
+    {
+      "image_id": "ext014",
+      "class_name": "banane",
+      "augmentation": "dilation"
+    },
+    {
+      "image_id": "ext014",
+      "class_name": "banane",
+      "augmentation": "blur"
+    },
+    {
+      "image_id": "ext014",
+      "class_name": "banane",
+      "augmentation": "original"
+    },
+    {
+      "image_id": "ext014",
+      "class_name": "banane",
+      "augmentation": "brightness_0.8"
+    },
+    {
+      "image_id": "ext014",
+      "class_name": "banane",
+      "augmentation": "brightness_1.2"
+    },
+    {
+      "image_id": "ext014",
+      "class_name": "banane",
+      "augmentation": "saturation_0.75"
+    },
+    {
+      "image_id": "ext014",
+      "class_name": "banane",
+      "augmentation": "saturation_1.25"
+    },
+    {
+      "image_id": "ext014",
+      "class_name": "banane",
+      "augmentation": "erosion"
+    },
+    {
+      "image_id": "ext014",
+      "class_name": "banane",
+      "augmentation": "dilation"
+    },
+    {
+      "image_id": "ext014",
+      "class_name": "banane",
+      "augmentation": "blur"
+    },
+    {
+      "image_id": "ext014",
+      "class_name": "banane",
+      "augmentation": "original"
+    },
+    {
+      "image_id": "ext014",
+      "class_name": "banane",
+      "augmentation": "brightness_0.8"
+    },
+    {
+      "image_id": "ext014",
+      "class_name": "banane",
+      "augmentation": "brightness_1.2"
+    },
+    {
+      "image_id": "ext014",
+      "class_name": "banane",
+      "augmentation": "saturation_0.75"
+    },
+    {
+      "image_id": "ext014",
+      "class_name": "banane",
+      "augmentation": "saturation_1.25"
+    },
+    {
+      "image_id": "ext014",
+      "class_name": "banane",
+      "augmentation": "erosion"
+    },
+    {
+      "image_id": "ext014",
+      "class_name": "banane",
+      "augmentation": "dilation"
+    },
+    {
+      "image_id": "ext014",
+      "class_name": "banane",
+      "augmentation": "blur"
+    },
+    {
+      "image_id": "ext023",
+      "class_name": "poivron",
+      "augmentation": "original"
+    },
+    {
+      "image_id": "ext023",
+      "class_name": "poivron",
+      "augmentation": "brightness_0.8"
+    },
+    {
+      "image_id": "ext023",
+      "class_name": "poivron",
+      "augmentation": "brightness_1.2"
+    },
+    {
+      "image_id": "ext023",
+      "class_name": "poivron",
+      "augmentation": "saturation_0.75"
+    },
+    {
+      "image_id": "ext023",
+      "class_name": "poivron",
+      "augmentation": "saturation_1.25"
+    },
+    {
+      "image_id": "ext023",
+      "class_name": "poivron",
+      "augmentation": "erosion"
+    },
+    {
+      "image_id": "ext023",
+      "class_name": "poivron",
+      "augmentation": "dilation"
+    },
+    {
+      "image_id": "ext023",
+      "class_name": "poivron",
+      "augmentation": "blur"
+    },
+    {
+      "image_id": "ext023",
+      "class_name": "poivron",
+      "augmentation": "original"
+    },
+    {
+      "image_id": "ext023",
+      "class_name": "poivron",
+      "augmentation": "brightness_0.8"
+    },
+    {
+      "image_id": "ext023",
+      "class_name": "poivron",
+      "augmentation": "brightness_1.2"
+    },
+    {
+      "image_id": "ext023",
+      "class_name": "poivron",
+      "augmentation": "saturation_0.75"
+    },
+    {
+      "image_id": "ext023",
+      "class_name": "poivron",
+      "augmentation": "saturation_1.25"
+    },
+    {
+      "image_id": "ext023",
+      "class_name": "poivron",
+      "augmentation": "erosion"
+    },
+    {
+      "image_id": "ext023",
+      "class_name": "poivron",
+      "augmentation": "dilation"
+    },
+    {
+      "image_id": "ext023",
+      "class_name": "poivron",
+      "augmentation": "blur"
+    },
+    {
+      "image_id": "ext023",
+      "class_name": "poivron",
+      "augmentation": "original"
+    },
+    {
+      "image_id": "ext023",
+      "class_name": "poivron",
+      "augmentation": "brightness_0.8"
+    },
+    {
+      "image_id": "ext023",
+      "class_name": "poivron",
+      "augmentation": "brightness_1.2"
+    },
+    {
+      "image_id": "ext023",
+      "class_name": "poivron",
+      "augmentation": "saturation_0.75"
+    },
+    {
+      "image_id": "ext023",
+      "class_name": "poivron",
+      "augmentation": "saturation_1.25"
+    },
+    {
+      "image_id": "ext023",
+      "class_name": "poivron",
+      "augmentation": "erosion"
+    },
+    {
+      "image_id": "ext023",
+      "class_name": "poivron",
+      "augmentation": "dilation"
+    },
+    {
+      "image_id": "ext023",
+      "class_name": "poivron",
+      "augmentation": "blur"
+    },
+    {
+      "image_id": "ext024",
+      "class_name": "poivron",
+      "augmentation": "original"
+    },
+    {
+      "image_id": "ext024",
+      "class_name": "poivron",
+      "augmentation": "brightness_0.8"
+    },
+    {
+      "image_id": "ext024",
+      "class_name": "poivron",
+      "augmentation": "brightness_1.2"
+    },
+    {
+      "image_id": "ext024",
+      "class_name": "poivron",
+      "augmentation": "saturation_0.75"
+    },
+    {
+      "image_id": "ext024",
+      "class_name": "poivron",
+      "augmentation": "saturation_1.25"
+    },
+    {
+      "image_id": "ext024",
+      "class_name": "poivron",
+      "augmentation": "erosion"
+    },
+    {
+      "image_id": "ext024",
+      "class_name": "poivron",
+      "augmentation": "dilation"
+    },
+    {
+      "image_id": "ext024",
+      "class_name": "poivron",
+      "augmentation": "blur"
+    },
+    {
+      "image_id": "ext024",
+      "class_name": "poivron",
+      "augmentation": "original"
+    },
+    {
+      "image_id": "ext024",
+      "class_name": "poivron",
+      "augmentation": "brightness_0.8"
+    },
+    {
+      "image_id": "ext024",
+      "class_name": "poivron",
+      "augmentation": "brightness_1.2"
+    },
+    {
+      "image_id": "ext024",
+      "class_name": "poivron",
+      "augmentation": "saturation_0.75"
+    },
+    {
+      "image_id": "ext024",
+      "class_name": "poivron",
+      "augmentation": "saturation_1.25"
+    },
+    {
+      "image_id": "ext024",
+      "class_name": "poivron",
+      "augmentation": "erosion"
+    },
+    {
+      "image_id": "ext024",
+      "class_name": "poivron",
+      "augmentation": "dilation"
+    },
+    {
+      "image_id": "ext024",
+      "class_name": "poivron",
+      "augmentation": "blur"
+    },
+    {
+      "image_id": "ext024",
+      "class_name": "poivron",
+      "augmentation": "original"
+    },
+    {
+      "image_id": "ext024",
+      "class_name": "poivron",
+      "augmentation": "brightness_0.8"
+    },
+    {
+      "image_id": "ext024",
+      "class_name": "poivron",
+      "augmentation": "brightness_1.2"
+    },
+    {
+      "image_id": "ext024",
+      "class_name": "poivron",
+      "augmentation": "saturation_0.75"
+    },
+    {
+      "image_id": "ext024",
+      "class_name": "poivron",
+      "augmentation": "saturation_1.25"
+    },
+    {
+      "image_id": "ext024",
+      "class_name": "poivron",
+      "augmentation": "erosion"
+    },
+    {
+      "image_id": "ext024",
+      "class_name": "poivron",
+      "augmentation": "dilation"
+    },
+    {
+      "image_id": "ext024",
+      "class_name": "poivron",
+      "augmentation": "blur"
+    },
+    {
+      "image_id": "synthetic_train_001",
+      "class_name": "banane",
+      "augmentation": "original"
+    },
+    {
+      "image_id": "synthetic_train_001",
+      "class_name": "banane",
+      "augmentation": "brightness_0.8"
+    },
+    {
+      "image_id": "synthetic_train_001",
+      "class_name": "banane",
+      "augmentation": "brightness_1.2"
+    },
+    {
+      "image_id": "synthetic_train_001",
+      "class_name": "banane",
+      "augmentation": "saturation_0.75"
+    },
+    {
+      "image_id": "synthetic_train_001",
+      "class_name": "banane",
+      "augmentation": "saturation_1.25"
+    },
+    {
+      "image_id": "synthetic_train_001",
+      "class_name": "banane",
+      "augmentation": "erosion"
+    },
+    {
+      "image_id": "synthetic_train_001",
+      "class_name": "banane",
+      "augmentation": "dilation"
+    },
+    {
+      "image_id": "synthetic_train_001",
+      "class_name": "banane",
+      "augmentation": "blur"
+    },
+    {
+      "image_id": "synthetic_train_001",
+      "class_name": "poivron",
+      "augmentation": "original"
+    },
+    {
+      "image_id": "synthetic_train_001",
+      "class_name": "poivron",
+      "augmentation": "brightness_0.8"
+    },
+    {
+      "image_id": "synthetic_train_001",
+      "class_name": "poivron",
+      "augmentation": "brightness_1.2"
+    },
+    {
+      "image_id": "synthetic_train_001",
+      "class_name": "poivron",
+      "augmentation": "saturation_0.75"
+    },
+    {
+      "image_id": "synthetic_train_001",
+      "class_name": "poivron",
+      "augmentation": "saturation_1.25"
+    },
+    {
+      "image_id": "synthetic_train_001",
+      "class_name": "poivron",
+      "augmentation": "erosion"
+    },
+    {
+      "image_id": "synthetic_train_001",
+      "class_name": "poivron",
+      "augmentation": "dilation"
+    },
+    {
+      "image_id": "synthetic_train_001",
+      "class_name": "poivron",
+      "augmentation": "blur"
+    },
+    {
+      "image_id": "synthetic_train_001",
+      "class_name": "pomme",
+      "augmentation": "original"
+    },
+    {
+      "image_id": "synthetic_train_001",
+      "class_name": "pomme",
+      "augmentation": "brightness_0.8"
+    },
+    {
+      "image_id": "synthetic_train_001",
+      "class_name": "pomme",
+      "augmentation": "brightness_1.2"
+    },
+    {
+      "image_id": "synthetic_train_001",
+      "class_name": "pomme",
+      "augmentation": "saturation_0.75"
+    },
+    {
+      "image_id": "synthetic_train_001",
+      "class_name": "pomme",
+      "augmentation": "saturation_1.25"
+    },
+    {
+      "image_id": "synthetic_train_001",
+      "class_name": "pomme",
+      "augmentation": "erosion"
+    },
+    {
+      "image_id": "synthetic_train_001",
+      "class_name": "pomme",
+      "augmentation": "dilation"
+    },
+    {
+      "image_id": "synthetic_train_001",
+      "class_name": "pomme",
+      "augmentation": "blur"
+    },
+    {
+      "image_id": "synthetic_train_002",
+      "class_name": "banane",
+      "augmentation": "original"
+    },
+    {
+      "image_id": "synthetic_train_002",
+      "class_name": "banane",
+      "augmentation": "brightness_0.8"
+    },
+    {
+      "image_id": "synthetic_train_002",
+      "class_name": "banane",
+      "augmentation": "brightness_1.2"
+    },
+    {
+      "image_id": "synthetic_train_002",
+      "class_name": "banane",
+      "augmentation": "saturation_0.75"
+    },
+    {
+      "image_id": "synthetic_train_002",
+      "class_name": "banane",
+      "augmentation": "saturation_1.25"
+    },
+    {
+      "image_id": "synthetic_train_002",
+      "class_name": "banane",
+      "augmentation": "erosion"
+    },
+    {
+      "image_id": "synthetic_train_002",
+      "class_name": "banane",
+      "augmentation": "dilation"
+    },
+    {
+      "image_id": "synthetic_train_002",
+      "class_name": "banane",
+      "augmentation": "blur"
+    },
+    {
+      "image_id": "synthetic_train_002",
+      "class_name": "pomme",
+      "augmentation": "original"
+    },
+    {
+      "image_id": "synthetic_train_002",
+      "class_name": "pomme",
+      "augmentation": "brightness_0.8"
+    },
+    {
+      "image_id": "synthetic_train_002",
+      "class_name": "pomme",
+      "augmentation": "brightness_1.2"
+    },
+    {
+      "image_id": "synthetic_train_002",
+      "class_name": "pomme",
+      "augmentation": "saturation_0.75"
+    },
+    {
+      "image_id": "synthetic_train_002",
+      "class_name": "pomme",
+      "augmentation": "saturation_1.25"
+    },
+    {
+      "image_id": "synthetic_train_002",
+      "class_name": "pomme",
+      "augmentation": "erosion"
+    },
+    {
+      "image_id": "synthetic_train_002",
+      "class_name": "pomme",
+      "augmentation": "dilation"
+    },
+    {
+      "image_id": "synthetic_train_002",
+      "class_name": "pomme",
+      "augmentation": "blur"
+    },
+    {
+      "image_id": "synthetic_train_002",
+      "class_name": "pomme",
+      "augmentation": "original"
+    },
+    {
+      "image_id": "synthetic_train_002",
+      "class_name": "pomme",
+      "augmentation": "brightness_0.8"
+    },
+    {
+      "image_id": "synthetic_train_002",
+      "class_name": "pomme",
+      "augmentation": "brightness_1.2"
+    },
+    {
+      "image_id": "synthetic_train_002",
+      "class_name": "pomme",
+      "augmentation": "saturation_0.75"
+    },
+    {
+      "image_id": "synthetic_train_002",
+      "class_name": "pomme",
+      "augmentation": "saturation_1.25"
+    },
+    {
+      "image_id": "synthetic_train_002",
+      "class_name": "pomme",
+      "augmentation": "erosion"
+    },
+    {
+      "image_id": "synthetic_train_002",
+      "class_name": "pomme",
+      "augmentation": "dilation"
+    },
+    {
+      "image_id": "synthetic_train_002",
+      "class_name": "pomme",
+      "augmentation": "blur"
+    },
+    {
+      "image_id": "synthetic_train_002",
+      "class_name": "banane",
+      "augmentation": "original"
+    },
+    {
+      "image_id": "synthetic_train_002",
+      "class_name": "banane",
+      "augmentation": "brightness_0.8"
+    },
+    {
+      "image_id": "synthetic_train_002",
+      "class_name": "banane",
+      "augmentation": "brightness_1.2"
+    },
+    {
+      "image_id": "synthetic_train_002",
+      "class_name": "banane",
+      "augmentation": "saturation_0.75"
+    },
+    {
+      "image_id": "synthetic_train_002",
+      "class_name": "banane",
+      "augmentation": "saturation_1.25"
+    },
+    {
+      "image_id": "synthetic_train_002",
+      "class_name": "banane",
+      "augmentation": "erosion"
+    },
+    {
+      "image_id": "synthetic_train_002",
+      "class_name": "banane",
+      "augmentation": "dilation"
+    },
+    {
+      "image_id": "synthetic_train_002",
+      "class_name": "banane",
+      "augmentation": "blur"
+    },
+    {
+      "image_id": "synthetic_train_003",
+      "class_name": "banane",
+      "augmentation": "original"
+    },
+    {
+      "image_id": "synthetic_train_003",
+      "class_name": "banane",
+      "augmentation": "brightness_0.8"
+    },
+    {
+      "image_id": "synthetic_train_003",
+      "class_name": "banane",
+      "augmentation": "brightness_1.2"
+    },
+    {
+      "image_id": "synthetic_train_003",
+      "class_name": "banane",
+      "augmentation": "saturation_0.75"
+    },
+    {
+      "image_id": "synthetic_train_003",
+      "class_name": "banane",
+      "augmentation": "saturation_1.25"
+    },
+    {
+      "image_id": "synthetic_train_003",
+      "class_name": "banane",
+      "augmentation": "erosion"
+    },
+    {
+      "image_id": "synthetic_train_003",
+      "class_name": "banane",
+      "augmentation": "dilation"
+    },
+    {
+      "image_id": "synthetic_train_003",
+      "class_name": "banane",
+      "augmentation": "blur"
+    },
+    {
+      "image_id": "synthetic_train_003",
+      "class_name": "pomme",
+      "augmentation": "original"
+    },
+    {
+      "image_id": "synthetic_train_003",
+      "class_name": "pomme",
+      "augmentation": "brightness_0.8"
+    },
+    {
+      "image_id": "synthetic_train_003",
+      "class_name": "pomme",
+      "augmentation": "brightness_1.2"
+    },
+    {
+      "image_id": "synthetic_train_003",
+      "class_name": "pomme",
+      "augmentation": "saturation_0.75"
+    },
+    {
+      "image_id": "synthetic_train_003",
+      "class_name": "pomme",
+      "augmentation": "saturation_1.25"
+    },
+    {
+      "image_id": "synthetic_train_003",
+      "class_name": "pomme",
+      "augmentation": "erosion"
+    },
+    {
+      "image_id": "synthetic_train_003",
+      "class_name": "pomme",
+      "augmentation": "dilation"
+    },
+    {
+      "image_id": "synthetic_train_003",
+      "class_name": "pomme",
+      "augmentation": "blur"
+    },
+    {
+      "image_id": "synthetic_train_004",
+      "class_name": "poivron",
+      "augmentation": "original"
+    },
+    {
+      "image_id": "synthetic_train_004",
+      "class_name": "poivron",
+      "augmentation": "brightness_0.8"
+    },
+    {
+      "image_id": "synthetic_train_004",
+      "class_name": "poivron",
+      "augmentation": "brightness_1.2"
+    },
+    {
+      "image_id": "synthetic_train_004",
+      "class_name": "poivron",
+      "augmentation": "saturation_0.75"
+    },
+    {
+      "image_id": "synthetic_train_004",
+      "class_name": "poivron",
+      "augmentation": "saturation_1.25"
+    },
+    {
+      "image_id": "synthetic_train_004",
+      "class_name": "poivron",
+      "augmentation": "erosion"
+    },
+    {
+      "image_id": "synthetic_train_004",
+      "class_name": "poivron",
+      "augmentation": "dilation"
+    },
+    {
+      "image_id": "synthetic_train_004",
+      "class_name": "poivron",
+      "augmentation": "blur"
+    },
+    {
+      "image_id": "synthetic_train_004",
+      "class_name": "banane",
+      "augmentation": "original"
+    },
+    {
+      "image_id": "synthetic_train_004",
+      "class_name": "banane",
+      "augmentation": "brightness_0.8"
+    },
+    {
+      "image_id": "synthetic_train_004",
+      "class_name": "banane",
+      "augmentation": "brightness_1.2"
+    },
+    {
+      "image_id": "synthetic_train_004",
+      "class_name": "banane",
+      "augmentation": "saturation_0.75"
+    },
+    {
+      "image_id": "synthetic_train_004",
+      "class_name": "banane",
+      "augmentation": "saturation_1.25"
+    },
+    {
+      "image_id": "synthetic_train_004",
+      "class_name": "banane",
+      "augmentation": "erosion"
+    },
+    {
+      "image_id": "synthetic_train_004",
+      "class_name": "banane",
+      "augmentation": "dilation"
+    },
+    {
+      "image_id": "synthetic_train_004",
+      "class_name": "banane",
+      "augmentation": "blur"
+    },
+    {
+      "image_id": "synthetic_train_004",
+      "class_name": "poivron",
+      "augmentation": "original"
+    },
+    {
+      "image_id": "synthetic_train_004",
+      "class_name": "poivron",
+      "augmentation": "brightness_0.8"
+    },
+    {
+      "image_id": "synthetic_train_004",
+      "class_name": "poivron",
+      "augmentation": "brightness_1.2"
+    },
+    {
+      "image_id": "synthetic_train_004",
+      "class_name": "poivron",
+      "augmentation": "saturation_0.75"
+    },
+    {
+      "image_id": "synthetic_train_004",
+      "class_name": "poivron",
+      "augmentation": "saturation_1.25"
+    },
+    {
+      "image_id": "synthetic_train_004",
+      "class_name": "poivron",
+      "augmentation": "erosion"
+    },
+    {
+      "image_id": "synthetic_train_004",
+      "class_name": "poivron",
+      "augmentation": "dilation"
+    },
+    {
+      "image_id": "synthetic_train_004",
+      "class_name": "poivron",
+      "augmentation": "blur"
+    },
+    {
+      "image_id": "synthetic_train_004",
+      "class_name": "poivron",
+      "augmentation": "original"
+    },
+    {
+      "image_id": "synthetic_train_004",
+      "class_name": "poivron",
+      "augmentation": "brightness_0.8"
+    },
+    {
+      "image_id": "synthetic_train_004",
+      "class_name": "poivron",
+      "augmentation": "brightness_1.2"
+    },
+    {
+      "image_id": "synthetic_train_004",
+      "class_name": "poivron",
+      "augmentation": "saturation_0.75"
+    },
+    {
+      "image_id": "synthetic_train_004",
+      "class_name": "poivron",
+      "augmentation": "saturation_1.25"
+    },
+    {
+      "image_id": "synthetic_train_004",
+      "class_name": "poivron",
+      "augmentation": "erosion"
+    },
+    {
+      "image_id": "synthetic_train_004",
+      "class_name": "poivron",
+      "augmentation": "dilation"
+    },
+    {
+      "image_id": "synthetic_train_004",
+      "class_name": "poivron",
+      "augmentation": "blur"
+    },
+    {
+      "image_id": "synthetic_train_006",
+      "class_name": "poivron",
+      "augmentation": "original"
+    },
+    {
+      "image_id": "synthetic_train_006",
+      "class_name": "poivron",
+      "augmentation": "brightness_0.8"
+    },
+    {
+      "image_id": "synthetic_train_006",
+      "class_name": "poivron",
+      "augmentation": "brightness_1.2"
+    },
+    {
+      "image_id": "synthetic_train_006",
+      "class_name": "poivron",
+      "augmentation": "saturation_0.75"
+    },
+    {
+      "image_id": "synthetic_train_006",
+      "class_name": "poivron",
+      "augmentation": "saturation_1.25"
+    },
+    {
+      "image_id": "synthetic_train_006",
+      "class_name": "poivron",
+      "augmentation": "erosion"
+    },
+    {
+      "image_id": "synthetic_train_006",
+      "class_name": "poivron",
+      "augmentation": "dilation"
+    },
+    {
+      "image_id": "synthetic_train_006",
+      "class_name": "poivron",
+      "augmentation": "blur"
+    },
+    {
+      "image_id": "synthetic_train_006",
+      "class_name": "pomme",
+      "augmentation": "original"
+    },
+    {
+      "image_id": "synthetic_train_006",
+      "class_name": "pomme",
+      "augmentation": "brightness_0.8"
+    },
+    {
+      "image_id": "synthetic_train_006",
+      "class_name": "pomme",
+      "augmentation": "brightness_1.2"
+    },
+    {
+      "image_id": "synthetic_train_006",
+      "class_name": "pomme",
+      "augmentation": "saturation_0.75"
+    },
+    {
+      "image_id": "synthetic_train_006",
+      "class_name": "pomme",
+      "augmentation": "saturation_1.25"
+    },
+    {
+      "image_id": "synthetic_train_006",
+      "class_name": "pomme",
+      "augmentation": "erosion"
+    },
+    {
+      "image_id": "synthetic_train_006",
+      "class_name": "pomme",
+      "augmentation": "dilation"
+    },
+    {
+      "image_id": "synthetic_train_006",
+      "class_name": "pomme",
+      "augmentation": "blur"
+    },
+    {
+      "image_id": "synthetic_train_006",
+      "class_name": "poivron",
+      "augmentation": "original"
+    },
+    {
+      "image_id": "synthetic_train_006",
+      "class_name": "poivron",
+      "augmentation": "brightness_0.8"
+    },
+    {
+      "image_id": "synthetic_train_006",
+      "class_name": "poivron",
+      "augmentation": "brightness_1.2"
+    },
+    {
+      "image_id": "synthetic_train_006",
+      "class_name": "poivron",
+      "augmentation": "saturation_0.75"
+    },
+    {
+      "image_id": "synthetic_train_006",
+      "class_name": "poivron",
+      "augmentation": "saturation_1.25"
+    },
+    {
+      "image_id": "synthetic_train_006",
+      "class_name": "poivron",
+      "augmentation": "erosion"
+    },
+    {
+      "image_id": "synthetic_train_006",
+      "class_name": "poivron",
+      "augmentation": "dilation"
+    },
+    {
+      "image_id": "synthetic_train_006",
+      "class_name": "poivron",
+      "augmentation": "blur"
+    },
+    {
+      "image_id": "synthetic_train_006",
+      "class_name": "poivron",
+      "augmentation": "original"
+    },
+    {
+      "image_id": "synthetic_train_006",
+      "class_name": "poivron",
+      "augmentation": "brightness_0.8"
+    },
+    {
+      "image_id": "synthetic_train_006",
+      "class_name": "poivron",
+      "augmentation": "brightness_1.2"
+    },
+    {
+      "image_id": "synthetic_train_006",
+      "class_name": "poivron",
+      "augmentation": "saturation_0.75"
+    },
+    {
+      "image_id": "synthetic_train_006",
+      "class_name": "poivron",
+      "augmentation": "saturation_1.25"
+    },
+    {
+      "image_id": "synthetic_train_006",
+      "class_name": "poivron",
+      "augmentation": "erosion"
+    },
+    {
+      "image_id": "synthetic_train_006",
+      "class_name": "poivron",
+      "augmentation": "dilation"
+    },
+    {
+      "image_id": "synthetic_train_006",
+      "class_name": "poivron",
+      "augmentation": "blur"
+    },
+    {
+      "image_id": "synthetic_train_006",
+      "class_name": "banane",
+      "augmentation": "original"
+    },
+    {
+      "image_id": "synthetic_train_006",
+      "class_name": "banane",
+      "augmentation": "brightness_0.8"
+    },
+    {
+      "image_id": "synthetic_train_006",
+      "class_name": "banane",
+      "augmentation": "brightness_1.2"
+    },
+    {
+      "image_id": "synthetic_train_006",
+      "class_name": "banane",
+      "augmentation": "saturation_0.75"
+    },
+    {
+      "image_id": "synthetic_train_006",
+      "class_name": "banane",
+      "augmentation": "saturation_1.25"
+    },
+    {
+      "image_id": "synthetic_train_006",
+      "class_name": "banane",
+      "augmentation": "erosion"
+    },
+    {
+      "image_id": "synthetic_train_006",
+      "class_name": "banane",
+      "augmentation": "dilation"
+    },
+    {
+      "image_id": "synthetic_train_006",
+      "class_name": "banane",
+      "augmentation": "blur"
+    },
+    {
+      "image_id": "synthetic_train_007",
+      "class_name": "pomme",
+      "augmentation": "original"
+    },
+    {
+      "image_id": "synthetic_train_007",
+      "class_name": "pomme",
+      "augmentation": "brightness_0.8"
+    },
+    {
+      "image_id": "synthetic_train_007",
+      "class_name": "pomme",
+      "augmentation": "brightness_1.2"
+    },
+    {
+      "image_id": "synthetic_train_007",
+      "class_name": "pomme",
+      "augmentation": "saturation_0.75"
+    },
+    {
+      "image_id": "synthetic_train_007",
+      "class_name": "pomme",
+      "augmentation": "saturation_1.25"
+    },
+    {
+      "image_id": "synthetic_train_007",
+      "class_name": "pomme",
+      "augmentation": "erosion"
+    },
+    {
+      "image_id": "synthetic_train_007",
+      "class_name": "pomme",
+      "augmentation": "dilation"
+    },
+    {
+      "image_id": "synthetic_train_007",
+      "class_name": "pomme",
+      "augmentation": "blur"
+    },
+    {
+      "image_id": "synthetic_train_007",
+      "class_name": "banane",
+      "augmentation": "original"
+    },
+    {
+      "image_id": "synthetic_train_007",
+      "class_name": "banane",
+      "augmentation": "brightness_0.8"
+    },
+    {
+      "image_id": "synthetic_train_007",
+      "class_name": "banane",
+      "augmentation": "brightness_1.2"
+    },
+    {
+      "image_id": "synthetic_train_007",
+      "class_name": "banane",
+      "augmentation": "saturation_0.75"
+    },
+    {
+      "image_id": "synthetic_train_007",
+      "class_name": "banane",
+      "augmentation": "saturation_1.25"
+    },
+    {
+      "image_id": "synthetic_train_007",
+      "class_name": "banane",
+      "augmentation": "erosion"
+    },
+    {
+      "image_id": "synthetic_train_007",
+      "class_name": "banane",
+      "augmentation": "dilation"
+    },
+    {
+      "image_id": "synthetic_train_007",
+      "class_name": "banane",
+      "augmentation": "blur"
+    },
+    {
+      "image_id": "synthetic_train_007",
+      "class_name": "poivron",
+      "augmentation": "original"
+    },
+    {
+      "image_id": "synthetic_train_007",
+      "class_name": "poivron",
+      "augmentation": "brightness_0.8"
+    },
+    {
+      "image_id": "synthetic_train_007",
+      "class_name": "poivron",
+      "augmentation": "brightness_1.2"
+    },
+    {
+      "image_id": "synthetic_train_007",
+      "class_name": "poivron",
+      "augmentation": "saturation_0.75"
+    },
+    {
+      "image_id": "synthetic_train_007",
+      "class_name": "poivron",
+      "augmentation": "saturation_1.25"
+    },
+    {
+      "image_id": "synthetic_train_007",
+      "class_name": "poivron",
+      "augmentation": "erosion"
+    },
+    {
+      "image_id": "synthetic_train_007",
+      "class_name": "poivron",
+      "augmentation": "dilation"
+    },
+    {
+      "image_id": "synthetic_train_007",
+      "class_name": "poivron",
+      "augmentation": "blur"
+    },
+    {
+      "image_id": "synthetic_train_007",
+      "class_name": "banane",
+      "augmentation": "original"
+    },
+    {
+      "image_id": "synthetic_train_007",
+      "class_name": "banane",
+      "augmentation": "brightness_0.8"
+    },
+    {
+      "image_id": "synthetic_train_007",
+      "class_name": "banane",
+      "augmentation": "brightness_1.2"
+    },
+    {
+      "image_id": "synthetic_train_007",
+      "class_name": "banane",
+      "augmentation": "saturation_0.75"
+    },
+    {
+      "image_id": "synthetic_train_007",
+      "class_name": "banane",
+      "augmentation": "saturation_1.25"
+    },
+    {
+      "image_id": "synthetic_train_007",
+      "class_name": "banane",
+      "augmentation": "erosion"
+    },
+    {
+      "image_id": "synthetic_train_007",
+      "class_name": "banane",
+      "augmentation": "dilation"
+    },
+    {
+      "image_id": "synthetic_train_007",
+      "class_name": "banane",
+      "augmentation": "blur"
+    },
+    {
+      "image_id": "synthetic_train_008",
+      "class_name": "poivron",
+      "augmentation": "original"
+    },
+    {
+      "image_id": "synthetic_train_008",
+      "class_name": "poivron",
+      "augmentation": "brightness_0.8"
+    },
+    {
+      "image_id": "synthetic_train_008",
+      "class_name": "poivron",
+      "augmentation": "brightness_1.2"
+    },
+    {
+      "image_id": "synthetic_train_008",
+      "class_name": "poivron",
+      "augmentation": "saturation_0.75"
+    },
+    {
+      "image_id": "synthetic_train_008",
+      "class_name": "poivron",
+      "augmentation": "saturation_1.25"
+    },
+    {
+      "image_id": "synthetic_train_008",
+      "class_name": "poivron",
+      "augmentation": "erosion"
+    },
+    {
+      "image_id": "synthetic_train_008",
+      "class_name": "poivron",
+      "augmentation": "dilation"
+    },
+    {
+      "image_id": "synthetic_train_008",
+      "class_name": "poivron",
+      "augmentation": "blur"
+    },
+    {
+      "image_id": "synthetic_train_008",
+      "class_name": "poivron",
+      "augmentation": "original"
+    },
+    {
+      "image_id": "synthetic_train_008",
+      "class_name": "poivron",
+      "augmentation": "brightness_0.8"
+    },
+    {
+      "image_id": "synthetic_train_008",
+      "class_name": "poivron",
+      "augmentation": "brightness_1.2"
+    },
+    {
+      "image_id": "synthetic_train_008",
+      "class_name": "poivron",
+      "augmentation": "saturation_0.75"
+    },
+    {
+      "image_id": "synthetic_train_008",
+      "class_name": "poivron",
+      "augmentation": "saturation_1.25"
+    },
+    {
+      "image_id": "synthetic_train_008",
+      "class_name": "poivron",
+      "augmentation": "erosion"
+    },
+    {
+      "image_id": "synthetic_train_008",
+      "class_name": "poivron",
+      "augmentation": "dilation"
+    },
+    {
+      "image_id": "synthetic_train_008",
+      "class_name": "poivron",
+      "augmentation": "blur"
+    },
+    {
+      "image_id": "synthetic_train_008",
+      "class_name": "poivron",
+      "augmentation": "original"
+    },
+    {
+      "image_id": "synthetic_train_008",
+      "class_name": "poivron",
+      "augmentation": "brightness_0.8"
+    },
+    {
+      "image_id": "synthetic_train_008",
+      "class_name": "poivron",
+      "augmentation": "brightness_1.2"
+    },
+    {
+      "image_id": "synthetic_train_008",
+      "class_name": "poivron",
+      "augmentation": "saturation_0.75"
+    },
+    {
+      "image_id": "synthetic_train_008",
+      "class_name": "poivron",
+      "augmentation": "saturation_1.25"
+    },
+    {
+      "image_id": "synthetic_train_008",
+      "class_name": "poivron",
+      "augmentation": "erosion"
+    },
+    {
+      "image_id": "synthetic_train_008",
+      "class_name": "poivron",
+      "augmentation": "dilation"
+    },
+    {
+      "image_id": "synthetic_train_008",
+      "class_name": "poivron",
+      "augmentation": "blur"
+    },
+    {
+      "image_id": "synthetic_train_009",
+      "class_name": "banane",
+      "augmentation": "original"
+    },
+    {
+      "image_id": "synthetic_train_009",
+      "class_name": "banane",
+      "augmentation": "brightness_0.8"
+    },
+    {
+      "image_id": "synthetic_train_009",
+      "class_name": "banane",
+      "augmentation": "brightness_1.2"
+    },
+    {
+      "image_id": "synthetic_train_009",
+      "class_name": "banane",
+      "augmentation": "saturation_0.75"
+    },
+    {
+      "image_id": "synthetic_train_009",
+      "class_name": "banane",
+      "augmentation": "saturation_1.25"
+    },
+    {
+      "image_id": "synthetic_train_009",
+      "class_name": "banane",
+      "augmentation": "erosion"
+    },
+    {
+      "image_id": "synthetic_train_009",
+      "class_name": "banane",
+      "augmentation": "dilation"
+    },
+    {
+      "image_id": "synthetic_train_009",
+      "class_name": "banane",
+      "augmentation": "blur"
+    },
+    {
+      "image_id": "synthetic_train_009",
+      "class_name": "pomme",
+      "augmentation": "original"
+    },
+    {
+      "image_id": "synthetic_train_009",
+      "class_name": "pomme",
+      "augmentation": "brightness_0.8"
+    },
+    {
+      "image_id": "synthetic_train_009",
+      "class_name": "pomme",
+      "augmentation": "brightness_1.2"
+    },
+    {
+      "image_id": "synthetic_train_009",
+      "class_name": "pomme",
+      "augmentation": "saturation_0.75"
+    },
+    {
+      "image_id": "synthetic_train_009",
+      "class_name": "pomme",
+      "augmentation": "saturation_1.25"
+    },
+    {
+      "image_id": "synthetic_train_009",
+      "class_name": "pomme",
+      "augmentation": "erosion"
+    },
+    {
+      "image_id": "synthetic_train_009",
+      "class_name": "pomme",
+      "augmentation": "dilation"
+    },
+    {
+      "image_id": "synthetic_train_009",
+      "class_name": "pomme",
+      "augmentation": "blur"
+    },
+    {
+      "image_id": "synthetic_train_009",
+      "class_name": "pomme",
+      "augmentation": "original"
+    },
+    {
+      "image_id": "synthetic_train_009",
+      "class_name": "pomme",
+      "augmentation": "brightness_0.8"
+    },
+    {
+      "image_id": "synthetic_train_009",
+      "class_name": "pomme",
+      "augmentation": "brightness_1.2"
+    },
+    {
+      "image_id": "synthetic_train_009",
+      "class_name": "pomme",
+      "augmentation": "saturation_0.75"
+    },
+    {
+      "image_id": "synthetic_train_009",
+      "class_name": "pomme",
+      "augmentation": "saturation_1.25"
+    },
+    {
+      "image_id": "synthetic_train_009",
+      "class_name": "pomme",
+      "augmentation": "erosion"
+    },
+    {
+      "image_id": "synthetic_train_009",
+      "class_name": "pomme",
+      "augmentation": "dilation"
+    },
+    {
+      "image_id": "synthetic_train_009",
+      "class_name": "pomme",
+      "augmentation": "blur"
+    },
+    {
+      "image_id": "synthetic_train_009",
+      "class_name": "poivron",
+      "augmentation": "original"
+    },
+    {
+      "image_id": "synthetic_train_009",
+      "class_name": "poivron",
+      "augmentation": "brightness_0.8"
+    },
+    {
+      "image_id": "synthetic_train_009",
+      "class_name": "poivron",
+      "augmentation": "brightness_1.2"
+    },
+    {
+      "image_id": "synthetic_train_009",
+      "class_name": "poivron",
+      "augmentation": "saturation_0.75"
+    },
+    {
+      "image_id": "synthetic_train_009",
+      "class_name": "poivron",
+      "augmentation": "saturation_1.25"
+    },
+    {
+      "image_id": "synthetic_train_009",
+      "class_name": "poivron",
+      "augmentation": "erosion"
+    },
+    {
+      "image_id": "synthetic_train_009",
+      "class_name": "poivron",
+      "augmentation": "dilation"
+    },
+    {
+      "image_id": "synthetic_train_009",
+      "class_name": "poivron",
+      "augmentation": "blur"
+    },
+    {
+      "image_id": "synthetic_train_011",
+      "class_name": "pomme",
+      "augmentation": "original"
+    },
+    {
+      "image_id": "synthetic_train_011",
+      "class_name": "pomme",
+      "augmentation": "brightness_0.8"
+    },
+    {
+      "image_id": "synthetic_train_011",
+      "class_name": "pomme",
+      "augmentation": "brightness_1.2"
+    },
+    {
+      "image_id": "synthetic_train_011",
+      "class_name": "pomme",
+      "augmentation": "saturation_0.75"
+    },
+    {
+      "image_id": "synthetic_train_011",
+      "class_name": "pomme",
+      "augmentation": "saturation_1.25"
+    },
+    {
+      "image_id": "synthetic_train_011",
+      "class_name": "pomme",
+      "augmentation": "erosion"
+    },
+    {
+      "image_id": "synthetic_train_011",
+      "class_name": "pomme",
+      "augmentation": "dilation"
+    },
+    {
+      "image_id": "synthetic_train_011",
+      "class_name": "pomme",
+      "augmentation": "blur"
+    },
+    {
+      "image_id": "synthetic_train_011",
+      "class_name": "poivron",
+      "augmentation": "original"
+    },
+    {
+      "image_id": "synthetic_train_011",
+      "class_name": "poivron",
+      "augmentation": "brightness_0.8"
+    },
+    {
+      "image_id": "synthetic_train_011",
+      "class_name": "poivron",
+      "augmentation": "brightness_1.2"
+    },
+    {
+      "image_id": "synthetic_train_011",
+      "class_name": "poivron",
+      "augmentation": "saturation_0.75"
+    },
+    {
+      "image_id": "synthetic_train_011",
+      "class_name": "poivron",
+      "augmentation": "saturation_1.25"
+    },
+    {
+      "image_id": "synthetic_train_011",
+      "class_name": "poivron",
+      "augmentation": "erosion"
+    },
+    {
+      "image_id": "synthetic_train_011",
+      "class_name": "poivron",
+      "augmentation": "dilation"
+    },
+    {
+      "image_id": "synthetic_train_011",
+      "class_name": "poivron",
+      "augmentation": "blur"
+    },
+    {
+      "image_id": "synthetic_train_011",
+      "class_name": "banane",
+      "augmentation": "original"
+    },
+    {
+      "image_id": "synthetic_train_011",
+      "class_name": "banane",
+      "augmentation": "brightness_0.8"
+    },
+    {
+      "image_id": "synthetic_train_011",
+      "class_name": "banane",
+      "augmentation": "brightness_1.2"
+    },
+    {
+      "image_id": "synthetic_train_011",
+      "class_name": "banane",
+      "augmentation": "saturation_0.75"
+    },
+    {
+      "image_id": "synthetic_train_011",
+      "class_name": "banane",
+      "augmentation": "saturation_1.25"
+    },
+    {
+      "image_id": "synthetic_train_011",
+      "class_name": "banane",
+      "augmentation": "erosion"
+    },
+    {
+      "image_id": "synthetic_train_011",
+      "class_name": "banane",
+      "augmentation": "dilation"
+    },
+    {
+      "image_id": "synthetic_train_011",
+      "class_name": "banane",
+      "augmentation": "blur"
+    },
+    {
+      "image_id": "synthetic_train_012",
+      "class_name": "pomme",
+      "augmentation": "original"
+    },
+    {
+      "image_id": "synthetic_train_012",
+      "class_name": "pomme",
+      "augmentation": "brightness_0.8"
+    },
+    {
+      "image_id": "synthetic_train_012",
+      "class_name": "pomme",
+      "augmentation": "brightness_1.2"
+    },
+    {
+      "image_id": "synthetic_train_012",
+      "class_name": "pomme",
+      "augmentation": "saturation_0.75"
+    },
+    {
+      "image_id": "synthetic_train_012",
+      "class_name": "pomme",
+      "augmentation": "saturation_1.25"
+    },
+    {
+      "image_id": "synthetic_train_012",
+      "class_name": "pomme",
+      "augmentation": "erosion"
+    },
+    {
+      "image_id": "synthetic_train_012",
+      "class_name": "pomme",
+      "augmentation": "dilation"
+    },
+    {
+      "image_id": "synthetic_train_012",
+      "class_name": "pomme",
+      "augmentation": "blur"
+    },
+    {
+      "image_id": "synthetic_train_012",
+      "class_name": "banane",
+      "augmentation": "original"
+    },
+    {
+      "image_id": "synthetic_train_012",
+      "class_name": "banane",
+      "augmentation": "brightness_0.8"
+    },
+    {
+      "image_id": "synthetic_train_012",
+      "class_name": "banane",
+      "augmentation": "brightness_1.2"
+    },
+    {
+      "image_id": "synthetic_train_012",
+      "class_name": "banane",
+      "augmentation": "saturation_0.75"
+    },
+    {
+      "image_id": "synthetic_train_012",
+      "class_name": "banane",
+      "augmentation": "saturation_1.25"
+    },
+    {
+      "image_id": "synthetic_train_012",
+      "class_name": "banane",
+      "augmentation": "erosion"
+    },
+    {
+      "image_id": "synthetic_train_012",
+      "class_name": "banane",
+      "augmentation": "dilation"
+    },
+    {
+      "image_id": "synthetic_train_012",
+      "class_name": "banane",
+      "augmentation": "blur"
+    },
+    {
+      "image_id": "synthetic_train_012",
+      "class_name": "banane",
+      "augmentation": "original"
+    },
+    {
+      "image_id": "synthetic_train_012",
+      "class_name": "banane",
+      "augmentation": "brightness_0.8"
+    },
+    {
+      "image_id": "synthetic_train_012",
+      "class_name": "banane",
+      "augmentation": "brightness_1.2"
+    },
+    {
+      "image_id": "synthetic_train_012",
+      "class_name": "banane",
+      "augmentation": "saturation_0.75"
+    },
+    {
+      "image_id": "synthetic_train_012",
+      "class_name": "banane",
+      "augmentation": "saturation_1.25"
+    },
+    {
+      "image_id": "synthetic_train_012",
+      "class_name": "banane",
+      "augmentation": "erosion"
+    },
+    {
+      "image_id": "synthetic_train_012",
+      "class_name": "banane",
+      "augmentation": "dilation"
+    },
+    {
+      "image_id": "synthetic_train_012",
+      "class_name": "banane",
+      "augmentation": "blur"
+    },
+    {
+      "image_id": "synthetic_train_013",
+      "class_name": "pomme",
+      "augmentation": "original"
+    },
+    {
+      "image_id": "synthetic_train_013",
+      "class_name": "pomme",
+      "augmentation": "brightness_0.8"
+    },
+    {
+      "image_id": "synthetic_train_013",
+      "class_name": "pomme",
+      "augmentation": "brightness_1.2"
+    },
+    {
+      "image_id": "synthetic_train_013",
+      "class_name": "pomme",
+      "augmentation": "saturation_0.75"
+    },
+    {
+      "image_id": "synthetic_train_013",
+      "class_name": "pomme",
+      "augmentation": "saturation_1.25"
+    },
+    {
+      "image_id": "synthetic_train_013",
+      "class_name": "pomme",
+      "augmentation": "erosion"
+    },
+    {
+      "image_id": "synthetic_train_013",
+      "class_name": "pomme",
+      "augmentation": "dilation"
+    },
+    {
+      "image_id": "synthetic_train_013",
+      "class_name": "pomme",
+      "augmentation": "blur"
+    },
+    {
+      "image_id": "synthetic_train_013",
+      "class_name": "banane",
+      "augmentation": "original"
+    },
+    {
+      "image_id": "synthetic_train_013",
+      "class_name": "banane",
+      "augmentation": "brightness_0.8"
+    },
+    {
+      "image_id": "synthetic_train_013",
+      "class_name": "banane",
+      "augmentation": "brightness_1.2"
+    },
+    {
+      "image_id": "synthetic_train_013",
+      "class_name": "banane",
+      "augmentation": "saturation_0.75"
+    },
+    {
+      "image_id": "synthetic_train_013",
+      "class_name": "banane",
+      "augmentation": "saturation_1.25"
+    },
+    {
+      "image_id": "synthetic_train_013",
+      "class_name": "banane",
+      "augmentation": "erosion"
+    },
+    {
+      "image_id": "synthetic_train_013",
+      "class_name": "banane",
+      "augmentation": "dilation"
+    },
+    {
+      "image_id": "synthetic_train_013",
+      "class_name": "banane",
+      "augmentation": "blur"
+    },
+    {
+      "image_id": "synthetic_train_014",
+      "class_name": "banane",
+      "augmentation": "original"
+    },
+    {
+      "image_id": "synthetic_train_014",
+      "class_name": "banane",
+      "augmentation": "brightness_0.8"
+    },
+    {
+      "image_id": "synthetic_train_014",
+      "class_name": "banane",
+      "augmentation": "brightness_1.2"
+    },
+    {
+      "image_id": "synthetic_train_014",
+      "class_name": "banane",
+      "augmentation": "saturation_0.75"
+    },
+    {
+      "image_id": "synthetic_train_014",
+      "class_name": "banane",
+      "augmentation": "saturation_1.25"
+    },
+    {
+      "image_id": "synthetic_train_014",
+      "class_name": "banane",
+      "augmentation": "erosion"
+    },
+    {
+      "image_id": "synthetic_train_014",
+      "class_name": "banane",
+      "augmentation": "dilation"
+    },
+    {
+      "image_id": "synthetic_train_014",
+      "class_name": "banane",
+      "augmentation": "blur"
+    },
+    {
+      "image_id": "synthetic_train_014",
+      "class_name": "poivron",
+      "augmentation": "original"
+    },
+    {
+      "image_id": "synthetic_train_014",
+      "class_name": "poivron",
+      "augmentation": "brightness_0.8"
+    },
+    {
+      "image_id": "synthetic_train_014",
+      "class_name": "poivron",
+      "augmentation": "brightness_1.2"
+    },
+    {
+      "image_id": "synthetic_train_014",
+      "class_name": "poivron",
+      "augmentation": "saturation_0.75"
+    },
+    {
+      "image_id": "synthetic_train_014",
+      "class_name": "poivron",
+      "augmentation": "saturation_1.25"
+    },
+    {
+      "image_id": "synthetic_train_014",
+      "class_name": "poivron",
+      "augmentation": "erosion"
+    },
+    {
+      "image_id": "synthetic_train_014",
+      "class_name": "poivron",
+      "augmentation": "dilation"
+    },
+    {
+      "image_id": "synthetic_train_014",
+      "class_name": "poivron",
+      "augmentation": "blur"
+    },
+    {
+      "image_id": "synthetic_train_016",
+      "class_name": "pomme",
+      "augmentation": "original"
+    },
+    {
+      "image_id": "synthetic_train_016",
+      "class_name": "pomme",
+      "augmentation": "brightness_0.8"
+    },
+    {
+      "image_id": "synthetic_train_016",
+      "class_name": "pomme",
+      "augmentation": "brightness_1.2"
+    },
+    {
+      "image_id": "synthetic_train_016",
+      "class_name": "pomme",
+      "augmentation": "saturation_0.75"
+    },
+    {
+      "image_id": "synthetic_train_016",
+      "class_name": "pomme",
+      "augmentation": "saturation_1.25"
+    },
+    {
+      "image_id": "synthetic_train_016",
+      "class_name": "pomme",
+      "augmentation": "erosion"
+    },
+    {
+      "image_id": "synthetic_train_016",
+      "class_name": "pomme",
+      "augmentation": "dilation"
+    },
+    {
+      "image_id": "synthetic_train_016",
+      "class_name": "pomme",
+      "augmentation": "blur"
+    },
+    {
+      "image_id": "synthetic_train_016",
+      "class_name": "pomme",
+      "augmentation": "original"
+    },
+    {
+      "image_id": "synthetic_train_016",
+      "class_name": "pomme",
+      "augmentation": "brightness_0.8"
+    },
+    {
+      "image_id": "synthetic_train_016",
+      "class_name": "pomme",
+      "augmentation": "brightness_1.2"
+    },
+    {
+      "image_id": "synthetic_train_016",
+      "class_name": "pomme",
+      "augmentation": "saturation_0.75"
+    },
+    {
+      "image_id": "synthetic_train_016",
+      "class_name": "pomme",
+      "augmentation": "saturation_1.25"
+    },
+    {
+      "image_id": "synthetic_train_016",
+      "class_name": "pomme",
+      "augmentation": "erosion"
+    },
+    {
+      "image_id": "synthetic_train_016",
+      "class_name": "pomme",
+      "augmentation": "dilation"
+    },
+    {
+      "image_id": "synthetic_train_016",
+      "class_name": "pomme",
+      "augmentation": "blur"
+    },
+    {
+      "image_id": "synthetic_train_016",
+      "class_name": "pomme",
+      "augmentation": "original"
+    },
+    {
+      "image_id": "synthetic_train_016",
+      "class_name": "pomme",
+      "augmentation": "brightness_0.8"
+    },
+    {
+      "image_id": "synthetic_train_016",
+      "class_name": "pomme",
+      "augmentation": "brightness_1.2"
+    },
+    {
+      "image_id": "synthetic_train_016",
+      "class_name": "pomme",
+      "augmentation": "saturation_0.75"
+    },
+    {
+      "image_id": "synthetic_train_016",
+      "class_name": "pomme",
+      "augmentation": "saturation_1.25"
+    },
+    {
+      "image_id": "synthetic_train_016",
+      "class_name": "pomme",
+      "augmentation": "erosion"
+    },
+    {
+      "image_id": "synthetic_train_016",
+      "class_name": "pomme",
+      "augmentation": "dilation"
+    },
+    {
+      "image_id": "synthetic_train_016",
+      "class_name": "pomme",
+      "augmentation": "blur"
+    },
+    {
+      "image_id": "synthetic_train_016",
+      "class_name": "pomme",
+      "augmentation": "original"
+    },
+    {
+      "image_id": "synthetic_train_016",
+      "class_name": "pomme",
+      "augmentation": "brightness_0.8"
+    },
+    {
+      "image_id": "synthetic_train_016",
+      "class_name": "pomme",
+      "augmentation": "brightness_1.2"
+    },
+    {
+      "image_id": "synthetic_train_016",
+      "class_name": "pomme",
+      "augmentation": "saturation_0.75"
+    },
+    {
+      "image_id": "synthetic_train_016",
+      "class_name": "pomme",
+      "augmentation": "saturation_1.25"
+    },
+    {
+      "image_id": "synthetic_train_016",
+      "class_name": "pomme",
+      "augmentation": "erosion"
+    },
+    {
+      "image_id": "synthetic_train_016",
+      "class_name": "pomme",
+      "augmentation": "dilation"
+    },
+    {
+      "image_id": "synthetic_train_016",
+      "class_name": "pomme",
+      "augmentation": "blur"
+    },
+    {
+      "image_id": "synthetic_train_017",
+      "class_name": "pomme",
+      "augmentation": "original"
+    },
+    {
+      "image_id": "synthetic_train_017",
+      "class_name": "pomme",
+      "augmentation": "brightness_0.8"
+    },
+    {
+      "image_id": "synthetic_train_017",
+      "class_name": "pomme",
+      "augmentation": "brightness_1.2"
+    },
+    {
+      "image_id": "synthetic_train_017",
+      "class_name": "pomme",
+      "augmentation": "saturation_0.75"
+    },
+    {
+      "image_id": "synthetic_train_017",
+      "class_name": "pomme",
+      "augmentation": "saturation_1.25"
+    },
+    {
+      "image_id": "synthetic_train_017",
+      "class_name": "pomme",
+      "augmentation": "erosion"
+    },
+    {
+      "image_id": "synthetic_train_017",
+      "class_name": "pomme",
+      "augmentation": "dilation"
+    },
+    {
+      "image_id": "synthetic_train_017",
+      "class_name": "pomme",
+      "augmentation": "blur"
+    },
+    {
+      "image_id": "synthetic_train_017",
+      "class_name": "poivron",
+      "augmentation": "original"
+    },
+    {
+      "image_id": "synthetic_train_017",
+      "class_name": "poivron",
+      "augmentation": "brightness_0.8"
+    },
+    {
+      "image_id": "synthetic_train_017",
+      "class_name": "poivron",
+      "augmentation": "brightness_1.2"
+    },
+    {
+      "image_id": "synthetic_train_017",
+      "class_name": "poivron",
+      "augmentation": "saturation_0.75"
+    },
+    {
+      "image_id": "synthetic_train_017",
+      "class_name": "poivron",
+      "augmentation": "saturation_1.25"
+    },
+    {
+      "image_id": "synthetic_train_017",
+      "class_name": "poivron",
+      "augmentation": "erosion"
+    },
+    {
+      "image_id": "synthetic_train_017",
+      "class_name": "poivron",
+      "augmentation": "dilation"
+    },
+    {
+      "image_id": "synthetic_train_017",
+      "class_name": "poivron",
+      "augmentation": "blur"
+    },
+    {
+      "image_id": "synthetic_train_018",
+      "class_name": "poivron",
+      "augmentation": "original"
+    },
+    {
+      "image_id": "synthetic_train_018",
+      "class_name": "poivron",
+      "augmentation": "brightness_0.8"
+    },
+    {
+      "image_id": "synthetic_train_018",
+      "class_name": "poivron",
+      "augmentation": "brightness_1.2"
+    },
+    {
+      "image_id": "synthetic_train_018",
+      "class_name": "poivron",
+      "augmentation": "saturation_0.75"
+    },
+    {
+      "image_id": "synthetic_train_018",
+      "class_name": "poivron",
+      "augmentation": "saturation_1.25"
+    },
+    {
+      "image_id": "synthetic_train_018",
+      "class_name": "poivron",
+      "augmentation": "erosion"
+    },
+    {
+      "image_id": "synthetic_train_018",
+      "class_name": "poivron",
+      "augmentation": "dilation"
+    },
+    {
+      "image_id": "synthetic_train_018",
+      "class_name": "poivron",
+      "augmentation": "blur"
+    },
+    {
+      "image_id": "synthetic_train_018",
+      "class_name": "banane",
+      "augmentation": "original"
+    },
+    {
+      "image_id": "synthetic_train_018",
+      "class_name": "banane",
+      "augmentation": "brightness_0.8"
+    },
+    {
+      "image_id": "synthetic_train_018",
+      "class_name": "banane",
+      "augmentation": "brightness_1.2"
+    },
+    {
+      "image_id": "synthetic_train_018",
+      "class_name": "banane",
+      "augmentation": "saturation_0.75"
+    },
+    {
+      "image_id": "synthetic_train_018",
+      "class_name": "banane",
+      "augmentation": "saturation_1.25"
+    },
+    {
+      "image_id": "synthetic_train_018",
+      "class_name": "banane",
+      "augmentation": "erosion"
+    },
+    {
+      "image_id": "synthetic_train_018",
+      "class_name": "banane",
+      "augmentation": "dilation"
+    },
+    {
+      "image_id": "synthetic_train_018",
+      "class_name": "banane",
+      "augmentation": "blur"
+    },
+    {
+      "image_id": "synthetic_train_018",
+      "class_name": "banane",
+      "augmentation": "original"
+    },
+    {
+      "image_id": "synthetic_train_018",
+      "class_name": "banane",
+      "augmentation": "brightness_0.8"
+    },
+    {
+      "image_id": "synthetic_train_018",
+      "class_name": "banane",
+      "augmentation": "brightness_1.2"
+    },
+    {
+      "image_id": "synthetic_train_018",
+      "class_name": "banane",
+      "augmentation": "saturation_0.75"
+    },
+    {
+      "image_id": "synthetic_train_018",
+      "class_name": "banane",
+      "augmentation": "saturation_1.25"
+    },
+    {
+      "image_id": "synthetic_train_018",
+      "class_name": "banane",
+      "augmentation": "erosion"
+    },
+    {
+      "image_id": "synthetic_train_018",
+      "class_name": "banane",
+      "augmentation": "dilation"
+    },
+    {
+      "image_id": "synthetic_train_018",
+      "class_name": "banane",
+      "augmentation": "blur"
+    },
+    {
+      "image_id": "synthetic_train_019",
+      "class_name": "pomme",
+      "augmentation": "original"
+    },
+    {
+      "image_id": "synthetic_train_019",
+      "class_name": "pomme",
+      "augmentation": "brightness_0.8"
+    },
+    {
+      "image_id": "synthetic_train_019",
+      "class_name": "pomme",
+      "augmentation": "brightness_1.2"
+    },
+    {
+      "image_id": "synthetic_train_019",
+      "class_name": "pomme",
+      "augmentation": "saturation_0.75"
+    },
+    {
+      "image_id": "synthetic_train_019",
+      "class_name": "pomme",
+      "augmentation": "saturation_1.25"
+    },
+    {
+      "image_id": "synthetic_train_019",
+      "class_name": "pomme",
+      "augmentation": "erosion"
+    },
+    {
+      "image_id": "synthetic_train_019",
+      "class_name": "pomme",
+      "augmentation": "dilation"
+    },
+    {
+      "image_id": "synthetic_train_019",
+      "class_name": "pomme",
+      "augmentation": "blur"
+    },
+    {
+      "image_id": "synthetic_train_019",
+      "class_name": "poivron",
+      "augmentation": "original"
+    },
+    {
+      "image_id": "synthetic_train_019",
+      "class_name": "poivron",
+      "augmentation": "brightness_0.8"
+    },
+    {
+      "image_id": "synthetic_train_019",
+      "class_name": "poivron",
+      "augmentation": "brightness_1.2"
+    },
+    {
+      "image_id": "synthetic_train_019",
+      "class_name": "poivron",
+      "augmentation": "saturation_0.75"
+    },
+    {
+      "image_id": "synthetic_train_019",
+      "class_name": "poivron",
+      "augmentation": "saturation_1.25"
+    },
+    {
+      "image_id": "synthetic_train_019",
+      "class_name": "poivron",
+      "augmentation": "erosion"
+    },
+    {
+      "image_id": "synthetic_train_019",
+      "class_name": "poivron",
+      "augmentation": "dilation"
+    },
+    {
+      "image_id": "synthetic_train_019",
+      "class_name": "poivron",
+      "augmentation": "blur"
+    },
+    {
+      "image_id": "synthetic_train_019",
+      "class_name": "pomme",
+      "augmentation": "original"
+    },
+    {
+      "image_id": "synthetic_train_019",
+      "class_name": "pomme",
+      "augmentation": "brightness_0.8"
+    },
+    {
+      "image_id": "synthetic_train_019",
+      "class_name": "pomme",
+      "augmentation": "brightness_1.2"
+    },
+    {
+      "image_id": "synthetic_train_019",
+      "class_name": "pomme",
+      "augmentation": "saturation_0.75"
+    },
+    {
+      "image_id": "synthetic_train_019",
+      "class_name": "pomme",
+      "augmentation": "saturation_1.25"
+    },
+    {
+      "image_id": "synthetic_train_019",
+      "class_name": "pomme",
+      "augmentation": "erosion"
+    },
+    {
+      "image_id": "synthetic_train_019",
+      "class_name": "pomme",
+      "augmentation": "dilation"
+    },
+    {
+      "image_id": "synthetic_train_019",
+      "class_name": "pomme",
+      "augmentation": "blur"
+    },
+    {
+      "image_id": "synthetic_train_019",
+      "class_name": "poivron",
+      "augmentation": "original"
+    },
+    {
+      "image_id": "synthetic_train_019",
+      "class_name": "poivron",
+      "augmentation": "brightness_0.8"
+    },
+    {
+      "image_id": "synthetic_train_019",
+      "class_name": "poivron",
+      "augmentation": "brightness_1.2"
+    },
+    {
+      "image_id": "synthetic_train_019",
+      "class_name": "poivron",
+      "augmentation": "saturation_0.75"
+    },
+    {
+      "image_id": "synthetic_train_019",
+      "class_name": "poivron",
+      "augmentation": "saturation_1.25"
+    },
+    {
+      "image_id": "synthetic_train_019",
+      "class_name": "poivron",
+      "augmentation": "erosion"
+    },
+    {
+      "image_id": "synthetic_train_019",
+      "class_name": "poivron",
+      "augmentation": "dilation"
+    },
+    {
+      "image_id": "synthetic_train_019",
+      "class_name": "poivron",
+      "augmentation": "blur"
+    },
+    {
+      "image_id": "synthetic_train_021",
+      "class_name": "banane",
+      "augmentation": "original"
+    },
+    {
+      "image_id": "synthetic_train_021",
+      "class_name": "banane",
+      "augmentation": "brightness_0.8"
+    },
+    {
+      "image_id": "synthetic_train_021",
+      "class_name": "banane",
+      "augmentation": "brightness_1.2"
+    },
+    {
+      "image_id": "synthetic_train_021",
+      "class_name": "banane",
+      "augmentation": "saturation_0.75"
+    },
+    {
+      "image_id": "synthetic_train_021",
+      "class_name": "banane",
+      "augmentation": "saturation_1.25"
+    },
+    {
+      "image_id": "synthetic_train_021",
+      "class_name": "banane",
+      "augmentation": "erosion"
+    },
+    {
+      "image_id": "synthetic_train_021",
+      "class_name": "banane",
+      "augmentation": "dilation"
+    },
+    {
+      "image_id": "synthetic_train_021",
+      "class_name": "banane",
+      "augmentation": "blur"
+    },
+    {
+      "image_id": "synthetic_train_021",
+      "class_name": "pomme",
+      "augmentation": "original"
+    },
+    {
+      "image_id": "synthetic_train_021",
+      "class_name": "pomme",
+      "augmentation": "brightness_0.8"
+    },
+    {
+      "image_id": "synthetic_train_021",
+      "class_name": "pomme",
+      "augmentation": "brightness_1.2"
+    },
+    {
+      "image_id": "synthetic_train_021",
+      "class_name": "pomme",
+      "augmentation": "saturation_0.75"
+    },
+    {
+      "image_id": "synthetic_train_021",
+      "class_name": "pomme",
+      "augmentation": "saturation_1.25"
+    },
+    {
+      "image_id": "synthetic_train_021",
+      "class_name": "pomme",
+      "augmentation": "erosion"
+    },
+    {
+      "image_id": "synthetic_train_021",
+      "class_name": "pomme",
+      "augmentation": "dilation"
+    },
+    {
+      "image_id": "synthetic_train_021",
+      "class_name": "pomme",
+      "augmentation": "blur"
+    },
+    {
+      "image_id": "synthetic_train_022",
+      "class_name": "banane",
+      "augmentation": "original"
+    },
+    {
+      "image_id": "synthetic_train_022",
+      "class_name": "banane",
+      "augmentation": "brightness_0.8"
+    },
+    {
+      "image_id": "synthetic_train_022",
+      "class_name": "banane",
+      "augmentation": "brightness_1.2"
+    },
+    {
+      "image_id": "synthetic_train_022",
+      "class_name": "banane",
+      "augmentation": "saturation_0.75"
+    },
+    {
+      "image_id": "synthetic_train_022",
+      "class_name": "banane",
+      "augmentation": "saturation_1.25"
+    },
+    {
+      "image_id": "synthetic_train_022",
+      "class_name": "banane",
+      "augmentation": "erosion"
+    },
+    {
+      "image_id": "synthetic_train_022",
+      "class_name": "banane",
+      "augmentation": "dilation"
+    },
+    {
+      "image_id": "synthetic_train_022",
+      "class_name": "banane",
+      "augmentation": "blur"
+    },
+    {
+      "image_id": "synthetic_train_022",
+      "class_name": "poivron",
+      "augmentation": "original"
+    },
+    {
+      "image_id": "synthetic_train_022",
+      "class_name": "poivron",
+      "augmentation": "brightness_0.8"
+    },
+    {
+      "image_id": "synthetic_train_022",
+      "class_name": "poivron",
+      "augmentation": "brightness_1.2"
+    },
+    {
+      "image_id": "synthetic_train_022",
+      "class_name": "poivron",
+      "augmentation": "saturation_0.75"
+    },
+    {
+      "image_id": "synthetic_train_022",
+      "class_name": "poivron",
+      "augmentation": "saturation_1.25"
+    },
+    {
+      "image_id": "synthetic_train_022",
+      "class_name": "poivron",
+      "augmentation": "erosion"
+    },
+    {
+      "image_id": "synthetic_train_022",
+      "class_name": "poivron",
+      "augmentation": "dilation"
+    },
+    {
+      "image_id": "synthetic_train_022",
+      "class_name": "poivron",
+      "augmentation": "blur"
+    },
+    {
+      "image_id": "synthetic_train_022",
+      "class_name": "poivron",
+      "augmentation": "original"
+    },
+    {
+      "image_id": "synthetic_train_022",
+      "class_name": "poivron",
+      "augmentation": "brightness_0.8"
+    },
+    {
+      "image_id": "synthetic_train_022",
+      "class_name": "poivron",
+      "augmentation": "brightness_1.2"
+    },
+    {
+      "image_id": "synthetic_train_022",
+      "class_name": "poivron",
+      "augmentation": "saturation_0.75"
+    },
+    {
+      "image_id": "synthetic_train_022",
+      "class_name": "poivron",
+      "augmentation": "saturation_1.25"
+    },
+    {
+      "image_id": "synthetic_train_022",
+      "class_name": "poivron",
+      "augmentation": "erosion"
+    },
+    {
+      "image_id": "synthetic_train_022",
+      "class_name": "poivron",
+      "augmentation": "dilation"
+    },
+    {
+      "image_id": "synthetic_train_022",
+      "class_name": "poivron",
+      "augmentation": "blur"
+    },
+    {
+      "image_id": "synthetic_train_023",
+      "class_name": "banane",
+      "augmentation": "original"
+    },
+    {
+      "image_id": "synthetic_train_023",
+      "class_name": "banane",
+      "augmentation": "brightness_0.8"
+    },
+    {
+      "image_id": "synthetic_train_023",
+      "class_name": "banane",
+      "augmentation": "brightness_1.2"
+    },
+    {
+      "image_id": "synthetic_train_023",
+      "class_name": "banane",
+      "augmentation": "saturation_0.75"
+    },
+    {
+      "image_id": "synthetic_train_023",
+      "class_name": "banane",
+      "augmentation": "saturation_1.25"
+    },
+    {
+      "image_id": "synthetic_train_023",
+      "class_name": "banane",
+      "augmentation": "erosion"
+    },
+    {
+      "image_id": "synthetic_train_023",
+      "class_name": "banane",
+      "augmentation": "dilation"
+    },
+    {
+      "image_id": "synthetic_train_023",
+      "class_name": "banane",
+      "augmentation": "blur"
+    },
+    {
+      "image_id": "synthetic_train_023",
+      "class_name": "banane",
+      "augmentation": "original"
+    },
+    {
+      "image_id": "synthetic_train_023",
+      "class_name": "banane",
+      "augmentation": "brightness_0.8"
+    },
+    {
+      "image_id": "synthetic_train_023",
+      "class_name": "banane",
+      "augmentation": "brightness_1.2"
+    },
+    {
+      "image_id": "synthetic_train_023",
+      "class_name": "banane",
+      "augmentation": "saturation_0.75"
+    },
+    {
+      "image_id": "synthetic_train_023",
+      "class_name": "banane",
+      "augmentation": "saturation_1.25"
+    },
+    {
+      "image_id": "synthetic_train_023",
+      "class_name": "banane",
+      "augmentation": "erosion"
+    },
+    {
+      "image_id": "synthetic_train_023",
+      "class_name": "banane",
+      "augmentation": "dilation"
+    },
+    {
+      "image_id": "synthetic_train_023",
+      "class_name": "banane",
+      "augmentation": "blur"
+    },
+    {
+      "image_id": "synthetic_train_023",
+      "class_name": "poivron",
+      "augmentation": "original"
+    },
+    {
+      "image_id": "synthetic_train_023",
+      "class_name": "poivron",
+      "augmentation": "brightness_0.8"
+    },
+    {
+      "image_id": "synthetic_train_023",
+      "class_name": "poivron",
+      "augmentation": "brightness_1.2"
+    },
+    {
+      "image_id": "synthetic_train_023",
+      "class_name": "poivron",
+      "augmentation": "saturation_0.75"
+    },
+    {
+      "image_id": "synthetic_train_023",
+      "class_name": "poivron",
+      "augmentation": "saturation_1.25"
+    },
+    {
+      "image_id": "synthetic_train_023",
+      "class_name": "poivron",
+      "augmentation": "erosion"
+    },
+    {
+      "image_id": "synthetic_train_023",
+      "class_name": "poivron",
+      "augmentation": "dilation"
+    },
+    {
+      "image_id": "synthetic_train_023",
+      "class_name": "poivron",
+      "augmentation": "blur"
+    },
+    {
+      "image_id": "img033",
+      "class_name": "autre",
+      "augmentation": "original"
+    },
+    {
+      "image_id": "img033",
+      "class_name": "autre",
+      "augmentation": "brightness_0.8"
+    },
+    {
+      "image_id": "img033",
+      "class_name": "autre",
+      "augmentation": "brightness_1.2"
+    },
+    {
+      "image_id": "img033",
+      "class_name": "autre",
+      "augmentation": "saturation_0.75"
+    },
+    {
+      "image_id": "img033",
+      "class_name": "autre",
+      "augmentation": "saturation_1.25"
+    },
+    {
+      "image_id": "img033",
+      "class_name": "autre",
+      "augmentation": "erosion"
+    },
+    {
+      "image_id": "img033",
+      "class_name": "autre",
+      "augmentation": "dilation"
+    },
+    {
+      "image_id": "img033",
+      "class_name": "autre",
+      "augmentation": "blur"
+    },
+    {
+      "image_id": "img035",
+      "class_name": "autre",
+      "augmentation": "original"
+    },
+    {
+      "image_id": "img035",
+      "class_name": "autre",
+      "augmentation": "brightness_0.8"
+    },
+    {
+      "image_id": "img035",
+      "class_name": "autre",
+      "augmentation": "brightness_1.2"
+    },
+    {
+      "image_id": "img035",
+      "class_name": "autre",
+      "augmentation": "saturation_0.75"
+    },
+    {
+      "image_id": "img035",
+      "class_name": "autre",
+      "augmentation": "saturation_1.25"
+    },
+    {
+      "image_id": "img035",
+      "class_name": "autre",
+      "augmentation": "erosion"
+    },
+    {
+      "image_id": "img035",
+      "class_name": "autre",
+      "augmentation": "dilation"
+    },
+    {
+      "image_id": "img035",
+      "class_name": "autre",
+      "augmentation": "blur"
+    },
+    {
+      "image_id": "img047",
+      "class_name": "autre",
+      "augmentation": "original"
+    },
+    {
+      "image_id": "img047",
+      "class_name": "autre",
+      "augmentation": "brightness_0.8"
+    },
+    {
+      "image_id": "img047",
+      "class_name": "autre",
+      "augmentation": "brightness_1.2"
+    },
+    {
+      "image_id": "img047",
+      "class_name": "autre",
+      "augmentation": "saturation_0.75"
+    },
+    {
+      "image_id": "img047",
+      "class_name": "autre",
+      "augmentation": "saturation_1.25"
+    },
+    {
+      "image_id": "img047",
+      "class_name": "autre",
+      "augmentation": "erosion"
+    },
+    {
+      "image_id": "img047",
+      "class_name": "autre",
+      "augmentation": "dilation"
+    },
+    {
+      "image_id": "img047",
+      "class_name": "autre",
+      "augmentation": "blur"
+    },
+    {
+      "image_id": "img049",
+      "class_name": "autre",
+      "augmentation": "original"
+    },
+    {
+      "image_id": "img049",
+      "class_name": "autre",
+      "augmentation": "brightness_0.8"
+    },
+    {
+      "image_id": "img049",
+      "class_name": "autre",
+      "augmentation": "brightness_1.2"
+    },
+    {
+      "image_id": "img049",
+      "class_name": "autre",
+      "augmentation": "saturation_0.75"
+    },
+    {
+      "image_id": "img049",
+      "class_name": "autre",
+      "augmentation": "saturation_1.25"
+    },
+    {
+      "image_id": "img049",
+      "class_name": "autre",
+      "augmentation": "erosion"
+    },
+    {
+      "image_id": "img049",
+      "class_name": "autre",
+      "augmentation": "dilation"
+    },
+    {
+      "image_id": "img049",
+      "class_name": "autre",
+      "augmentation": "blur"
+    },
+    {
+      "image_id": "img050",
+      "class_name": "autre",
+      "augmentation": "original"
+    },
+    {
+      "image_id": "img050",
+      "class_name": "autre",
+      "augmentation": "brightness_0.8"
+    },
+    {
+      "image_id": "img050",
+      "class_name": "autre",
+      "augmentation": "brightness_1.2"
+    },
+    {
+      "image_id": "img050",
+      "class_name": "autre",
+      "augmentation": "saturation_0.75"
+    },
+    {
+      "image_id": "img050",
+      "class_name": "autre",
+      "augmentation": "saturation_1.25"
+    },
+    {
+      "image_id": "img050",
+      "class_name": "autre",
+      "augmentation": "erosion"
+    },
+    {
+      "image_id": "img050",
+      "class_name": "autre",
+      "augmentation": "dilation"
+    },
+    {
+      "image_id": "img050",
+      "class_name": "autre",
+      "augmentation": "blur"
+    }
+  ],
+  "source_sha256": "3f63093c67d9e8ae91ae5fc20e1976c81cdd27d3a85059acac6945c031567742",
+  "protocol_sha256": "686f95740372ffd18e4db40a187723e9bf31d38f0eb90375161c1b69372d442a",
+  "source_scenes": {
+    "train": [
+      "day:20180204",
+      "day:20180712",
+      "day:20220916",
+      "day:20260223",
+      "day:20260704",
+      "day:20260721",
+      "day:20261028",
+      "day:20261030",
+      "scene:banane_1",
+      "scene:banane_4",
+      "scene:poivron_orange",
+      "scene:poivron_red",
+      "scene:poivron_yellow",
+      "scene:pomme_braeburn",
+      "scene:pomme_granny",
+      "scene:pomme_pink_lady"
+    ],
+    "validation": [
+      "day:20260615",
+      "scene:banane_3",
+      "scene:poivron_green",
+      "scene:pomme_red"
+    ],
+    "test": [
+      "day:20180616",
+      "day:20260222",
+      "scene:banane_red",
+      "scene:kaggle_chili_fond_simple",
+      "scene:pomme_golden"
+    ]
+  },
+  "independent_test": false
+}
