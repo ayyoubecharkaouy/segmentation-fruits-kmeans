@@ -48,7 +48,7 @@ def update(root=ROOT):
                      f'{number(row.loc["HSV_circulaire", "mse_rgb_mean"])} | {number(row.loc["Lab", "mse_rgb_mean"])} |')
     lines.extend(['', '![Comparaison moyenne des 24 nouvelles photos](results/additional_comparison/internal_comparison.png)', '',
         '**Évaluation des masques :** seules les annotations dont l’acceptation est enregistrée '
-        f'dans le journal de revue sont utilisées, soit **{n_refs} images** : '
+        f'dans le journal de revue sont utilisées, soit **{n_refs} images** : ' +
         ', '.join(f'`{image_id}`' for image_id in protocol['approved_mask_ids']) + '. '
         'La règle est identique pour les douze configurations : groupe majoritaire sur la bande '
         'périphérique de 2 % considéré comme fond. Le masque manuel sert uniquement à mesurer '
