@@ -13,16 +13,17 @@
 \definecolor{teal}{HTML}{007F78}
 \definecolor{pale}{HTML}{EFF4F7}
 \hypersetup{colorlinks=true,urlcolor=teal,linkcolor=navy,
-  pdftitle={Segmentation de fruits en supermarche : K-means et espaces couleur},
+  pdftitle={Segmentation de fruits : K-means et reconnaissance experimentale},
   pdfauthor={Ayyoub ECHARKAOUY},pdfsubject={Mini-projet de vision par ordinateur}}
 \graphicspath{{results/figures/}{results/robustness/}}
 \input{report/robustness_results.tex}
 \input{report/additional_results.tex}
+\input{report/recognition_results.tex}
 \pagestyle{fancy}
 \fancyhf{}
 \fancyhead[L]{\small\sffamily\color{navy}VISION PAR ORDINATEUR}
 \fancyhead[R]{\small\sffamily Projet 2 -- Rapport de synthèse}
-\fancyfoot[L]{\footnotesize\href{https://github.com/ayyoubecharkaouy/fruit-segmentation-kmeans}{Code et résultats : dépôt GitHub}}
+\fancyfoot[L]{\footnotesize\href{https://github.com/ayyoubecharkaouy/segmentation-fruits-kmeans}{Code et résultats : dépôt GitHub}}
 \fancyfoot[R]{\footnotesize\thepage/\pageref*{LastPage}}
 \renewcommand{\headrulewidth}{0.4pt}
 \renewcommand{\footrulewidth}{0pt}
@@ -48,9 +49,9 @@
 {\sffamily\color{navy}\fontsize{22}{25}\selectfont\bfseries
 Segmentation de fruits\\en supermarché\par}
 \vspace{3pt}
-{\large\sffamily K-means, espaces couleur et stabilité des résultats\par}
+{\large\sffamily K-means, espaces couleur et reconnaissance expérimentale\par}
 \vspace{4pt}
-{\small Ayyoub \textsc{Echarkaouy} \hfill 8 décembre 2026}
+{\small Ayyoub \textsc{Echarkaouy} \hfill État au \ReportAsOf}
 \vspace{2pt}
 
 \section{Objectif et données}
@@ -58,6 +59,9 @@ Ce projet compare la segmentation de pommes, bananes et poivrons par K-means
 en \textbf{RGB, HSV circulaire et Lab}, pour $K=3$ à $6$. L'étude mesure
 la qualité des masques fruit/fond, l'effet du nombre de groupes et la stabilité
 entre graines, sur des images simples et des scènes de marché.
+Une extension supervisée tente de nommer les régions ; sa généralisation reste
+insuffisante. Les résultats historiques de segmentation et les diagnostics
+actuels de reconnaissance sont distingués.
 
 \begingroup\centering
 \captionof{table}{Inventaire du jeu initial de l'étude K-means.}
@@ -188,20 +192,21 @@ au contour ne suffit pas à séparer les pommes du feuillage.}
 comprennent quatre fonds blancs et une scène sur fond sombre, sans piment
 ni végétation. Ces résultats ne démontrent pas une robustesse en scène complexe.}
 
+\resultbox{\small\textbf{Complément : \AdditionalImages{} photos, \AdditionalConfigurations{} configurations.}
+Sur \AdditionalAcceptedRefs{} références approximatives acceptées, les meilleures IoU par image
+sont \AdditionalAppleIoU{} (\texttt{ext003}) et \AdditionalBananaIoU{} (\texttt{ext010}).
+Ces maxima sont exploratoires, sans sélection puis test indépendant.}
+
 \clearpage
 
 \section{Stabilité et amélioration du fond}
 \textbf{Cinq graines (0, 1, 7, 21, 42)} donnent 600 partitions et 1\,800 masques
-sur les 10 images de mise au point, avec les mêmes paramètres K-means.
-La référence commune de \texttt{img051} conserve les 32 polygones de pommes
-et ajoute 12 polygones de bananes visibles. Les résultats initiaux sont archivés.
-
-La variante multigroupe retient les groupes occupant chacun au moins
-10\,\% de la bande et de chromaticité Lab moyenne $C^*\leq12$.
-Il faut au moins deux candidats, incluant le groupe majoritaire, et conserver
-au moins un autre groupe. Seules leurs composantes reliées au bord réel, avec
-huit voisins, deviennent fond. Sinon, la règle initiale s'applique.
-Ces seuils heuristiques sont communs aux trois espaces.
+sur les 10 images de mise au point. La référence révisée de \texttt{img051}
+ajoute 12 polygones de bananes aux 32 de pommes ; les scores initiaux sont conservés.
+La règle multigroupe retient les groupes occupant au moins 10\,\% de la bande,
+avec $C^*\leq12$, si au moins deux candidats incluent le groupe majoritaire
+et laissent un autre groupe. Seules leurs composantes à huit voisins reliées
+au bord deviennent fond ; sinon, la règle initiale s'applique.
 
 \begingroup\centering
 \captionof{table}{\StudySpace{}, $K=\StudyK$ : moyenne des graines par image, puis des \StudyNImages{} images.
@@ -217,39 +222,60 @@ L'écart-type est calculé entre graines par image, puis moyenné.}
 \end{tabular}
 \par\endgroup
 La meilleure moyenne retient \textbf{\StudySpace{}, $K=\StudyK$ et les fonds neutres connectés}.
-Lab, $K=3$, reste proche (IoU 0,8189) ; cet écart ne démontre pas une supériorité
-générale de $K=4$. La graine d'utilisation est fixée à 42.
+Lab, $K=3$, reste proche (IoU 0,8189). La réévaluation des cinq anciennes
+références donne \StudyRetrospectiveIoU{} d'IoU et \StudyRetrospectiveDice{} de Dice ;
+elle est rétrospective, sans nouveau test indépendant.
 
 \begingroup\centering
-\includegraphics[width=0.83\linewidth]{stability.png}
+\includegraphics[width=0.65\linewidth]{stability.png}
 \captionof{figure}{Stabilité : ARI des quatre autres graines par rapport à 42,
 et variation IoU avec la règle des fonds neutres. Un ARI élevé indique des
 groupes reproductibles, sans garantir la justesse du masque.}
 \label{fig:stability}
 \par\endgroup
 
+\section{Application et reconnaissance expérimentale}
+Streamlit compare les douze configurations et exporte images, cartes et mesures.
+Les cartes de groupes ont des couleurs arbitraires, sans signification de catégorie.
+L'extension utilise couleur, forme et texture, avec des classifieurs entraînés localement.
+Le choix par défaut est \textbf{Indices équilibrés}, avec abstention pour des régions
+éloignées des supports appris. Les régions indéterminées restent dans le JSON,
+sans étiquette ni contour sur l'image. Le candidat \textbf{Objets complets} reste séparé.
+
+Le protocole de reconnaissance répartit \RecTrain{} images en apprentissage,
+\RecValidation{} en validation et \RecTest{} en test, par scènes distinctes.
+\textbf{\RecExtraRegions{} régions revues sur \RecExtraImages{} photos supplémentaires}
+enrichissent l'apprentissage du candidat ; leurs annotations ne sont pas exhaustives.
+Trois photos d'une séance commune avec la validation sont exclues.
+Après sélection, une version séparée utilise apprentissage et validation
+(\RecRefitRegions{} régions augmentées), sans ajustement sur le test.
+
 \begingroup\centering
-\includegraphics[width=0.86\linewidth]{img055_background_comparison.png}
-\captionof{figure}{Même partition Lab, $K=3$, graine 42 : la règle multigroupe
-retire plusieurs nuances du fond gris et améliore le masque du piment.}
-\label{fig:background}
+\captionof{table}{F1 macro par catégorie et boîte (IoU $\geq0,5$), sans comparaison avec l'IoU de masque.}
+\label{tab:recognition}
+\footnotesize
+\begin{tabular}{lrr}
+\toprule
+\textbf{Version} & \textbf{9 compositions} & \textbf{4 photos simples}\\
+\midrule
+\RecDiagnosticRows
+\bottomrule
+\end{tabular}
 \par\endgroup
+L'abstention réduit les faux positifs de \RecRawFP{} à \RecGuardedFP{} sur les treize images,
+mais écarte aussi des fruits corrects. Ces scènes ont déjà servi aux diagnostics ;
+aucune scène naturelle complexe exhaustivement annotée n'est disponible.
+Les compositions ne remplacent pas des photographies naturelles indépendantes.
 
-\section{Conclusion et limites}
-Le choix des groupes de fond est décisif : à \StudySpace{}, $K=\StudyK$,
-l'IoU de mise au point passe de \StudyBaselineIoU{} à \StudyIoU{} sur les mêmes
-références. La végétation reste un échec. Les cinq anciennes références donnent
-\StudyRetrospectiveIoU{} d'IoU et \StudyRetrospectiveDice{} de Dice, en réévaluation
-rétrospective sur cinq graines. Elles ne constituent pas un nouveau test indépendant.
-
-\resultbox{\small\textbf{Complément : \AdditionalImages{} nouvelles photos, \AdditionalConfigurations{} configurations.}
-Sur \AdditionalAcceptedRefs{} références approximatives acceptées, les meilleures IoU par image
-sont \AdditionalAppleIoU{} (\texttt{ext003}) et \AdditionalBananaIoU{} (\texttt{ext010}).
-Ce bilan est exploratoire ; l'indépendance des scènes reste à confirmer.}
+\resultbox{\small\textbf{Bilan.} L'étude comparative K-means est réalisée ; la végétation
+reste difficile. La reconnaissance des trois catégories et le comptage restent insuffisants :
+des bananes ou pommes reçoivent encore l'étiquette poivron. Un score élevé ne garantit
+pas une catégorie correcte ; les tests techniques ne prouvent pas la généralisation.}
 
 \vspace{2pt}
 {\footnotesize\textbf{Sources.}
-Résultats : \texttt{results/tables/} et \texttt{results/robustness/}.
+Rapport détaillé : \texttt{RAPPORT\_PROJET.md}.
+Résultats : \texttt{results/tables/}, \texttt{results/robustness/} et \texttt{results/recognition/}.
 Données : \href{https://github.com/fruits-360/fruits-360-100x100}{Fruits-360 simple},
 \href{https://github.com/fruits-360/fruits-360-multi}{Fruits-360 multi} et
 \href{https://www.kaggle.com/datasets/mdwaqarazam/agricultural-crops-image-classification}{Kaggle Agricultural crops},

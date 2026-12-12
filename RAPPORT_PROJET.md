@@ -1,6 +1,6 @@
 # Rapport — Segmentation et reconnaissance de fruits
 
-Étude K-means et extension de reconnaissance supervisée — résultats disponibles au 8 décembre 2026.
+Étude K-means et extension de reconnaissance supervisée — état du projet au 12 décembre 2026.
 
 ## 1. Objectif et périmètre
 
@@ -8,7 +8,7 @@ Dans le contexte d'une caisse automatique, reconnaître des produits sans code-b
 
 Trois représentations sont comparées avec K-means : **RGB, HSV circulaire et Lab**, pour **K = 3, 4, 5 et 6**. Les questions étudiées sont l'effet de l'espace couleur, l'effet du nombre de groupes et les limites liées au fond et à l'éclairage.
 
-La partie K-means produit des groupes de pixels et un masque binaire « produit / fond ». Les numéros de groupes sont arbitraires et peuvent changer d'une expérience à l'autre. L'étude initiale est présentée dans les sections 2 à 6 ; la section 7 ajoute les répétitions entre graines et une règle de fond révisée. **Une extension supervisée attribue les catégories pomme, banane et poivron aux régions localisées** ; son protocole et ses limites sont décrits dans les annexes A et B.
+La partie K-means produit des groupes de pixels et un masque binaire « produit / fond ». Les numéros de groupes sont arbitraires et peuvent changer d'une expérience à l'autre. L'étude initiale est présentée dans les sections 2 à 6 ; la section 7 ajoute les répétitions entre graines et une règle de fond révisée. **Une extension supervisée tente d'attribuer les catégories pomme, banane et poivron aux régions localisées**. Les annexes A et B conservent ses prototypes historiques ; l'annexe C décrit l'application, les modèles et les diagnostics actuels. La reconnaissance fiable des trois catégories sur des images externes n'est pas acquise.
 
 ## 2. Données, partitions et annotations
 
@@ -305,7 +305,7 @@ Les trois représentations et K = 3 à 6 donnent **288 configurations** à grain
 
 ![Comparaison moyenne des 24 nouvelles photos](results/additional_comparison/internal_comparison.png)
 
-`ext002`**Évaluation des masques :** seules les annotations dont l’acceptation est enregistrée dans le journal de revue sont utilisées, soit **3 images** : , `ext003`**Évaluation des masques :** seules les annotations dont l’acceptation est enregistrée dans le journal de revue sont utilisées, soit **3 images** : , `ext010`. La règle est identique pour les douze configurations : groupe majoritaire sur la bande périphérique de 2 % considéré comme fond. Le masque manuel sert uniquement à mesurer l’IoU et le Dice, jamais à sélectionner les groupes retirés.
+**Évaluation des masques :** seules les annotations dont l’acceptation est enregistrée dans le journal de revue sont utilisées, soit **3 images** : `ext002`, `ext003`, `ext010`. La règle est identique pour les douze configurations : groupe majoritaire sur la bande périphérique de 2 % considéré comme fond. Le masque manuel sert uniquement à mesurer l’IoU et le Dice, jamais à sélectionner les groupes retirés.
 
 | Image | Configuration donnant la plus grande IoU sur cette image | IoU | Dice |
 | --- | --- | ---: | ---: |
@@ -389,7 +389,7 @@ Le protocole initial atteint une IoU finale moyenne de **0,9485** et un Dice moy
 
 La précision des polygones, notamment pour les tiges, les reflets et les zones très fines, peut aussi modifier les scores. L'exemple `img001` exclut la tige dans sa référence ; une convention détaillée et une vérification de sa cohérence sur toutes les annotations renforceraient l'évaluation. Les profils absents, les changements de domaine et les licences non renseignées des ajouts sont également des limites de ce jeu de données.
 
-La priorité restante est d'évaluer la configuration figée sur de nouvelles scènes annotées, sans adapter les seuils à leurs résultats. Le protocole et le dossier de collecte sont prêts ; cette évaluation attend des photos indépendantes. L'extension de reconnaissance décrite ci-dessous ajoute une classification, avec un protocole distinct et des limites de localisation et de généralisation.
+La priorité restante est d'évaluer la configuration figée sur de nouvelles scènes annotées, sans adapter les seuils à leurs résultats. Le protocole et le dossier de collecte sont prêts ; cette évaluation attend des photos indépendantes. L'étude comparative demandée est réalisée, mais ses scores de masque ne démontrent ni la reconnaissance ni le comptage des fruits. Les annexes A et B ci-dessous conservent les résultats historiques de classification ; l'annexe C présente l'état actuel et les échecs de généralisation.
 
 ## Annexe A. Reconnaissance supervisée : premier prototype
 
@@ -462,13 +462,13 @@ Ces images n'ont pas servi à ajuster les poids du modèle. Elles ont cependant 
 
 ### A.4. Conservation du premier prototype
 
-Le modèle, son inventaire et les résultats de cette première expérience sont conservés dans [before_region_correction](results/recognition/before_region_correction). L'option `--method legacy` de l'apprentissage reproduit cette famille de classifieurs. La version active est décrite dans la section suivante.
+Le modèle, son inventaire et les résultats de cette première expérience sont conservés dans [before_region_correction](results/recognition/before_region_correction). L'option `--method legacy` de l'apprentissage reproduit cette famille de classifieurs. La première révision est décrite dans l'annexe B ; l'état actuel figure dans l'annexe C.
 
-## Annexe B. Reconnaissance révisée par régions
+## Annexe B. Prototype historique révisé par régions
 
 ### B.1. Méthode et données
 
-La version active, [region_recognition.py](src/region_recognition.py), utilise les bibliothèques du projet et des classifieurs entraînés localement. Aucun modèle préentraîné, détecteur téléchargé ou service distant n'est utilisé.
+Le prototype historique révisé, [region_recognition.py](src/region_recognition.py), utilise les bibliothèques du projet et des classifieurs entraînés localement. Aucun modèle préentraîné, détecteur téléchargé ou service distant n'est utilisé. Les mesures de cette annexe décrivent les exports historiques conservés dans `results/recognition/region_correction/` ; elles ne mesurent pas les modèles proposés aujourd'hui par défaut dans l'application.
 
 La localisation conserve les composantes initiales sur fond uniforme. Sur fond hétérogène, K-means Lab avec K = 6 propose des régions de couleur ; des teintes voisines peuvent être réunies. Un watershed de la transformée de distance sépare certaines composantes irrégulières reliées par des passages étroits. Le SVM décrit et classe chaque proposition. Une forêt de rejet fruit/fond et une suppression des boîtes redondantes complètent ce traitement. Les centres K-means sont calculés dans chaque photo d'inférence sans catégorie ni masque de référence.
 
@@ -476,7 +476,7 @@ Une erreur de signe dans l'alignement a été corrigée : il faut tourner de l'o
 
 Les 100 régions positives proviennent toujours de 36 images. Le fichier [background_regions.json](data/recognition/background_regions.json) ajoute des zones négatives inspectées dans sept anciennes images. Cinq de ces images deviennent de nouvelles sources d'apprentissage : le protocole compte désormais 41 images, avec les partitions historiques de segmentation conservées. Les coins des images simples fournissent également des fonds, après exclusion du fruit et de son voisinage. Les régions non annotées des scènes complexes ne sont pas automatiquement déclarées négatives.
 
-Le rejet utilise 58 caractéristiques couleur/LBP. Ses variantes d'éclairage, saturation, netteté et contour restent avec leur scène pendant la validation. Le seuil maximise l'exactitude équilibrée sur les prédictions tenues à l'écart. Ce rejet peut supprimer des fruits ; il n'est appliqué qu'aux scènes complexes.
+Le rejet utilise 58 caractéristiques couleur/LBP. Ses variantes d'éclairage, saturation, netteté et contour restent avec leur scène pendant la validation. Le seuil maximise l'exactitude équilibrée sur les prédictions tenues à l'écart. Les révisions ultérieures l'appliquent également aux propositions séparées sur fond uniforme : le contrôle est désactivé uniquement pour le mode `uniform_border_components`. Le score de catégorie et, lorsque le rejet est actif, le score de premier plan et leur produit doivent satisfaire leurs seuils. Les doublons sont comparés sur les masques ; un contour individuel est conservé par région retenue.
 
 ### B.2. Validation et choix du prototype
 
@@ -491,7 +491,7 @@ La validation exclut un `scene_id` entier à chaque tour. La règle de catégori
 
 C = 0,3 confond les pommes de l'exemple externe à fond simple avec des poivrons, malgré son meilleur score entre scènes. C = 1 a été retenu pour le prototype après examen des deux photos de diagnostic. Leurs pixels ne servent pas à ajuster les poids des classifieurs, mais ces photos participent au choix de la méthode. Elles ne constituent donc pas un test indépendant. L'option `--classifier auto` reproduit une sélection fondée uniquement sur le F1 entre scènes.
 
-Les paramètres, empreintes des inventaires et versions des bibliothèques figurent dans [fruit_classifier.json](models/fruit_classifier.json). Les tableaux actifs sont enregistrés dans [region_correction](results/recognition/region_correction). Les scores probabilistes internes du SVM ne sont pas validés comme probabilités de réussite sur des scènes externes.
+Les paramètres, empreintes des inventaires et versions des bibliothèques figurent dans [fruit_classifier.json](models/fruit_classifier.json). Les tableaux de ce prototype sont enregistrés dans [region_correction](results/recognition/region_correction). Les scores probabilistes internes du SVM ne sont pas validés comme probabilités de réussite sur des scènes externes.
 
 ### B.3. Diagnostic sur les deux photos
 
@@ -501,7 +501,7 @@ Sur la photo simple, les neuf objets sont localisés. Huit reçoivent la bonne c
 
 Sur la scène complexe, plusieurs pommes sont désormais reconnues, ainsi que des bananes et des poivrons. Les trois catégories attendues sont présentes dans les sorties. Le résultat reste imparfait : orange, oignon, tomates ou éléments du décor peuvent être étiquetés comme poivrons ; certains objets sont partiels, fusionnés ou absents. Cette image ne possède pas de référence exhaustive par objet : aucune précision de détection globale n'est affirmée pour cette scène. La présence correcte des trois catégories ne valide pas chaque boîte.
 
-Les images actives sont [test_img001](results/recognition/user_tests/test_img001_recognition.png) et [test_img002](results/recognition/user_tests/test_img002_recognition.png). Le bilan détaillé est disponible dans [evaluation_summary.json](results/recognition/region_correction/evaluation_summary.json). Les résultats restent exploratoires et limités par la diversité des scènes, le petit nombre de données et l'absence d'exemples négatifs représentatifs de nombreux autres produits.
+Les images de ce diagnostic historique sont [test_img001](results/recognition/user_tests/test_img001_recognition.png) et [test_img002](results/recognition/user_tests/test_img002_recognition.png). Le bilan détaillé est disponible dans [evaluation_summary.json](results/recognition/region_correction/evaluation_summary.json). Les résultats restent exploratoires et limités par la diversité des scènes, le petit nombre de données et l'absence d'exemples négatifs représentatifs de nombreux autres produits. Les observations plus récentes et les modèles de l'application sont rapportés séparément dans l'annexe C.
 
 ### B.4. Exécution
 
@@ -514,3 +514,70 @@ python scripts/compare_recognition.py
 ```
 
 Les images et les JSON sont générés par les prédictions du modèle, sans correction manuelle de leurs étiquettes. Les expériences comparatives K-means des sections précédentes et leurs scores IoU/Dice restent inchangés.
+
+<!-- CURRENT_RECOGNITION_START -->
+## Annexe C. État actuel : application et reconnaissance expérimentale
+
+Synchronisation documentaire du **12 décembre 2026**, à partir des exports existants. Aucun nouvel entraînement ni nouveau score n’est produit par cette synchronisation.
+
+### C.1. Application et modèles disponibles
+
+L’application [streamlit_app.py](streamlit_app.py) compare RGB, HSV circulaire et Lab pour K = 3 à 6, sur une ou plusieurs photos JPG, PNG ou WebP. Les reconstructions utilisent les moyennes RGB des groupes ; les cartes de groupes utilisent des couleurs arbitraires. Une couleur de carte ne représente pas un nom de fruit.
+
+L’extension de reconnaissance est activable séparément. Le choix par défaut, lorsqu’il est disponible, est **Indices équilibrés** (`models/fruit_balanced.joblib`) : forme, couleur et texture sont standardisées puis contribuent à poids égal à la distance du SVM. **Historique**, **Par scènes (candidat)** et **Objets complets (candidat)** restent proposés séparément. Ces modèles sont entraînés localement, sans détecteur préentraîné ni service distant.
+
+L’abstention du modèle équilibré compare une région aux supports appris de sa catégorie. Le seuil est le quantile 99 % des distances au plus proche autre support de même catégorie, calculé sur les seuls supports d’apprentissage. Une région rejetée reste indéterminée dans le JSON et n’est pas tracée sur l’image annotée. Son nombre est indiqué sous l’image ; il ne compte pas des fruits reconnus. Les contours cyan représentent les régions retenues. Les scores ne garantissent pas la justesse des étiquettes.
+
+### C.2. Partitions, enrichissement et réentraînement
+
+Le [protocole par scènes](data/recognition_benchmark/protocol.json) répartit 41 images en **24 d’apprentissage, 8 de validation et 9 de test**. Il est distinct des partitions de segmentation. Les scènes et les doublons exacts ne traversent pas les partitions. Des compositions contrôlées utilisent uniquement les sources de leur partition. La validation contient trois photos réelles complètement annotées et neuf compositions ; le diagnostic réservé en contient quatre et neuf. Aucune scène réelle complexe ne dispose encore d’une référence exhaustive acceptée permettant une évaluation complète des faux positifs.
+
+`ext001`Le candidat « Objets complets » ajoute **22 régions positives revues sur 8 photos déjà présentes** parmi les 24 photos supplémentaires : , `ext003`Le candidat « Objets complets » ajoute **22 régions positives revues sur 8 photos déjà présentes** parmi les 24 photos supplémentaires : , `ext010`Le candidat « Objets complets » ajoute **22 régions positives revues sur 8 photos déjà présentes** parmi les 24 photos supplémentaires : , `ext011`Le candidat « Objets complets » ajoute **22 régions positives revues sur 8 photos déjà présentes** parmi les 24 photos supplémentaires : , `ext014`Le candidat « Objets complets » ajoute **22 régions positives revues sur 8 photos déjà présentes** parmi les 24 photos supplémentaires : , `ext021`Le candidat « Objets complets » ajoute **22 régions positives revues sur 8 photos déjà présentes** parmi les 24 photos supplémentaires : , `ext023`Le candidat « Objets complets » ajoute **22 régions positives revues sur 8 photos déjà présentes** parmi les 24 photos supplémentaires : , `ext024`. La revue est conservée dans [training_positive_reviews.json](data/recognition_benchmark/training_positive_reviews.json). Les contours restent approximatifs ; la revue ne déclare pas les images exhaustivement annotées. 10 régions dont le contour visible a été contrôlé contribuent aussi aux positifs du modèle de région complète. Les pixels non annotés de ces photos ne deviennent pas automatiquement des négatifs. Les huit photos sont signalées comme utilisées pour l’apprentissage dans l’inventaire externe ; elles ne constituent donc pas un futur test indépendant de reconnaissance.
+
+`ext012`, `ext015` et `ext016` sont exclues de cet ajout : leur séance de prise de vue est partagée avec `img051` de validation. Les contrôles vérifient les fichiers, les annotations, les pixels et les séances. Les partitions et résultats historiques K-means restent inchangés.
+
+Les propositions d’objets combinent noyaux chromatiques, séparation géométrique et groupes K-means. Le modèle de région complète apprend à rejeter fragments et fusions. La sélection exige d’abord au moins une détection correcte par catégorie sur les références réelles de validation, puis maximise le F1 macro du domaine le plus faible. Les variantes comparent aussi les faux positifs et le classement des doublons.
+
+La configuration retenue est `balanced_1_hybrid_objects0.4_area0.0`, avec un score de sélection de **0,633**. Elle utilise 1 072 régions augmentées d’apprentissage. Après sélection, une version distincte est réentraînée sur apprentissage et validation, soit **1 560 régions augmentées**. Le test n’est pas utilisé pour ajuster ses poids. Les anciens scores de validation ne mesurent pas cette version réentraînée. Le candidat Streamlit utilise `models/fruit_objects_refit.joblib` s’il existe, sinon `models/fruit_objects.joblib` ; il n’est pas le choix par défaut.
+
+### C.3. Diagnostics actuels et limites
+
+Les valeurs suivantes sont des **F1 macro de détection par catégorie et boîte**, avec appariement à IoU ≥ 0,5. Elles ne sont pas des IoU de masque ni des pourcentages de fruits correctement reconnus. Chaque domaine est présenté séparément.
+
+| Modèle et décision | 9 compositions contrôlées | 4 photos réelles simples |
+| --- | ---: | ---: |
+| Indices équilibrés, sans abstention | 0,422 | 0,333 |
+| Indices équilibrés, avec abstention | 0,256 | 0,333 |
+| Objets complets, sélection | 0,333 | 0,333 |
+| Objets complets, réentraînement | 0,327 | 0,333 |
+
+L’abstention du modèle équilibré réduit les faux positifs de **16 à 2** sur l’ensemble des treize images du diagnostic, mais écarte aussi des détections correctes : le rappel et le F1 peuvent diminuer. Une amélioration de validation ne prouve donc pas une meilleure reconnaissance sur des images externes.
+
+Sur les quatre photos réelles réservées, le modèle réentraîné reconnaît la pomme de référence, mais ne produit aucun appariement correct pour les bananes et poivrons. Sur l’ancienne photo externe propre contenant une pomme et une banane, il reconnaît la pomme et attribue encore poivron à la banane. Des captures de scènes ou d’illustrations montrent aussi des fusions, des fragments et des étiquettes erronées. Les captures déjà annotées servent au diagnostic visuel, pas à mesurer la précision sur les originaux.
+
+**La reconnaissance fiable des trois catégories reste insuffisante, de même que le comptage individuel.** Les scènes réservées ont déjà été consultées pendant le développement ; ce bilan ne constitue pas un nouveau test indépendant. Les neuf compositions ne remplacent pas des photographies naturelles complexes. Les anciens résultats favorables des annexes A et B ne doivent pas être attribués aux modèles actuels. Les tests techniques contrôlent le programme, pas sa précision générale.
+
+Les exports et empreintes sont dans [balanced_cues](results/recognition/balanced_cues/evaluation_audit.json), [complete_objects](results/recognition/complete_objects/selection.json) et [refit](results/recognition/complete_objects/refit/audit.json). Le [bilan détaillé](results/recognition/complete_objects/README.md) conserve les choix, les résultats et les échecs.
+
+### C.4. Reproduction et synchronisation documentaire
+
+La comparaison K-means et ses règles de fond sont reproduites avec les commandes de la section 8. Pour l’extension, avec l’environnement du projet activé :
+
+```bash
+python -m streamlit run streamlit_app.py
+python scripts/compare_balanced_recognition.py
+python scripts/evaluate_balanced_recognition.py
+python scripts/train_object_recognition.py
+python scripts/train_object_recognition.py --refit-train-validation
+```
+
+Pour synchroniser les chiffres des rapports à partir des exports déjà calculés, sans réentraîner :
+
+```bash
+python scripts/summarize_additional_comparison.py
+python scripts/sync_current_report.py --as-of 2026-12-12
+make -C report
+```
+
+Le PDF reste une synthèse de trois pages. Le présent rapport conserve les détails et les résultats historiques.
+<!-- CURRENT_RECOGNITION_END -->

@@ -84,7 +84,7 @@ La commande compare les trois espaces pour K = 3 à 6 sur chaque photo de `data/
 
 Les scores IoU/Dice utilisent uniquement les annotations acceptées visuellement, avec la même règle initiale de fond majoritaire au contour de 2 %. Les propositions en attente restent exclues de ces scores. Cette comparaison est exploratoire : les contours sont approximatifs et l'indépendance des scènes n'est pas certifiée. Elle n'ajuste pas la configuration figée.
 
-Dans Streamlit, choisir **« Bilan des nouvelles images »** dans la barre latérale pour consulter la synthèse, sélectionner une photo et télécharger les mesures regroupées. Les scores et les comparaisons de masques ne sont affichés que pour les références acceptées. Pour actualiser le rapport après le calcul : `python scripts/summarize_additional_comparison.py`, puis `make -C report`.
+Dans Streamlit, choisir **« Bilan des nouvelles images »** dans la barre latérale pour consulter la synthèse, sélectionner une photo et télécharger les mesures regroupées. Les scores et les comparaisons de masques ne sont affichés que pour les références acceptées. Pour actualiser le rapport après le calcul : `python scripts/summarize_additional_comparison.py`, `python scripts/sync_current_report.py`, puis `make -C report`. La synchronisation vérifie les empreintes et lit les exports existants ; elle ne réentraîne pas les modèles. L’option `--as-of YYYY-MM-DD` permet de fixer la date documentaire.
 
 ## Étude de stabilité et amélioration du fond
 
